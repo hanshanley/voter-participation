@@ -1,10 +1,99 @@
 from datetime import datetime, timedelta, timezone
+import io
+import json
 from urllib.parse import parse_qs, urlsplit
 from urllib.error import HTTPError
 
 import pytest
 
 from scripts import automatic_health as health
+
+
+def response(value, **headers):
+    result = io.BytesIO(json.dumps(value).encode())
+    result.headers = headers
+    return result
+
+
+def test_source_evidence_uses_scoped_authentication_when_available(monkeypatch):
+    monkeypatch.setenv("GH_TOKEN", "synthetic-test-token")
+    calls = []
+
+    def available(request, *, timeout):
+        calls.append(request)
+        return response({"current": True})
+
+    monkeypatch.setattr(health, "urlopen", available)
+    path = f"repos/{health.SOURCE}/contents/latest.json?ref={'a' * 40}"
+    assert health.api(path, raw=True) == {"current": True}
+    assert len(calls) == 1
+    assert calls[0].get_header("Authorization") == "Bearer synthetic-test-token"
+    assert calls[0].get_header("Accept") == "application/vnd.github.raw+json"
+    with pytest.raises(ValueError, match="read-only"):
+        health.api(path, method="POST", body={"not": "allowed"})
+
+
+@pytest.mark.parametrize("status,headers,anonymous", [
+    (403, {}, True), (404, {}, True),
+    (403, {"X-RateLimit-Remaining": "0"}, False), (500, {}, False),
+])
+def test_source_permission_fallback_does_not_hide_throttles_or_other_errors(
+        monkeypatch, status, headers, anonymous):
+    monkeypatch.setenv("GH_TOKEN", "synthetic-test-token")
+    calls = []
+
+    def available(request, *, timeout):
+        calls.append(request.get_header("Authorization"))
+        if len(calls) == 1:
+            raise HTTPError(request.full_url, status, "Unavailable", headers, None)
+        return response({"public": True})
+
+    monkeypatch.setattr(health, "urlopen", available)
+    if anonymous:
+        assert health.api(f"repos/{health.SOURCE}/git/ref/tags/results-data") == {"public": True}
+        assert calls == ["Bearer synthetic-test-token", None]
+    else:
+        with pytest.raises(HTTPError):
+            health.api(f"repos/{health.SOURCE}/git/ref/tags/results-data")
+        assert calls == ["Bearer synthetic-test-token"]
+
+
+@pytest.mark.parametrize("outcome", ["public", "private", "changed_size", "not_rate_limited"])
+def test_throttled_release_requires_anonymous_exact_complete_asset(monkeypatch, outcome):
+    monkeypatch.setenv("GH_TOKEN", "synthetic-test-token")
+    active = {"version": "c" * 64}
+    endpoint, release = downloadable_runtime(active)
+    calls, sleeps = [], []
+    monkeypatch.setattr(health.time, "sleep", sleeps.append)
+
+    def available(request, *, timeout):
+        calls.append((request.full_url, request.get_method(), request.get_header("Authorization")))
+        if len(calls) == 1:
+            headers = {} if outcome == "not_rate_limited" else {"X-RateLimit-Remaining": "0"}
+            raise HTTPError(request.full_url, 403, "Forbidden", headers, None)
+        if len(calls) == 2:
+            return response(release)
+        assert request.full_url == active["complete_download"]["url"]
+        assert request.get_method() == "HEAD" and request.get_header("Authorization") is None
+        if outcome == "private":
+            raise HTTPError(request.full_url, 404, "Not Found", {}, None)
+        return response({}, **{"Content-Length": "235" if outcome == "changed_size" else "234"})
+
+    monkeypatch.setattr(health, "urlopen", available)
+    if outcome == "not_rate_limited":
+        with pytest.raises(HTTPError):
+            health.complete_download_status(active, health.api)
+        assert len(calls) == 1
+    elif outcome == "changed_size":
+        with pytest.raises(ValueError, match="Anonymous complete ZIP size"):
+            health.complete_download_status(active, health.api)
+    else:
+        assert health.complete_download_status(active, health.api) == (
+            "verified" if outcome == "public" else "release_not_public")
+    assert not sleeps
+    assert calls[0][2] is None
+    if len(calls) > 1:
+        assert calls[1][2] == "Bearer synthetic-test-token"
 
 
 @pytest.mark.parametrize("http_status,reason,headers,exit_code", [

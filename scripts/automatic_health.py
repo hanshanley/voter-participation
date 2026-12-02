@@ -39,14 +39,39 @@ def clock(value):
 
 
 def api(path, method="GET", body=None, raw=False):
-    public = path.startswith((f"repos/{SOURCE}/", f"repos/{WEBSITE}/releases/tags/automatic-participation-"))
-    if public:
+    source = path.startswith(f"repos/{SOURCE}/")
+    release = path.startswith(f"repos/{WEBSITE}/releases/tags/automatic-participation-")
+    if source or release:
         if method != "GET" or body is not None:
             raise ValueError("Public evidence requests are read-only")
-        # The website's Actions token is confined to the website repository.
-        headers = {"Accept": "application/vnd.github.raw+json"} if raw else {}
-        with urlopen(Request("https://api.github.com/" + path, headers=headers), timeout=30) as response:
-            return json.load(response)
+        token = os.environ.get("GH_TOKEN")
+        if source and token:
+            try:
+                return public_json(path, raw=raw, token=token)
+            except HTTPError as error:
+                if error.code not in (403, 404) or is_rate_limited(error):
+                    raise
+                error.close()
+        try:
+            return public_json(path, raw=raw)
+        except HTTPError as error:
+            if not release or not token or not is_rate_limited(error):
+                raise
+            error.close()
+        evidence = public_json(path, raw=raw, token=token)
+        tag = path.rsplit("/", 1)[1]
+        if not re.fullmatch(r"automatic-participation-[a-f0-9]{64}", tag):
+            raise ValueError("Invalid public participation release tag")
+        url = f"https://github.com/{WEBSITE}/releases/download/{tag}/complete-analysis.zip"
+        # Authenticated metadata alone cannot prove that the complete ZIP is public.
+        with urlopen(Request(url, method="HEAD"), timeout=30) as response:
+            size = response.headers.get("Content-Length")
+        assets = [asset for asset in evidence.get("assets", [])
+                  if asset.get("name") == "complete-analysis.zip"]
+        if (len(assets) != 1 or not str(size).isdigit()
+                or int(size) != assets[0].get("size")):
+            raise ValueError("Anonymous complete ZIP size differs from release metadata")
+        return evidence
     args = ["gh", "api", "--method", method, path]
     if body is not None:
         args += ["--input", "-"]
@@ -55,6 +80,14 @@ def api(path, method="GET", body=None, raw=False):
     return json.loads(subprocess.run(
         args, input=json.dumps(body) if body is not None else None,
         text=True, stdout=subprocess.PIPE, check=True, timeout=60).stdout)
+
+
+def public_json(path, *, raw=False, token=None):
+    headers = {"Accept": "application/vnd.github.raw+json"} if raw else {}
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    with urlopen(Request("https://api.github.com/" + path, headers=headers), timeout=30) as response:
+        return json.load(response)
 
 
 def is_rate_limited(error):
