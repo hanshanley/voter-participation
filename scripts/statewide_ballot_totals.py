@@ -63,6 +63,8 @@ CT_PARENT = {"ID": "108", "BC": "1,150,127", "PR": "775 of 776 (99.87%)", "RV": 
 OR_FEED = "OR-registered-395ba5d378c8d69d"
 OR_DISPLAY_URL = "https://results.oregonvotes.gov/?ID=39"
 OR_BASELINE_ID = "20e024e22223bce619b8d76b6d468c52"
+AL_BASELINE_ID = "75b888dec3e32bc1c0be232ab06b65d8"
+AL_BASELINE_PIN = {"bytes": 4947, "sha256": "523c855b6694eebb45266791da5d21decb02c96ca7375762ce9e8b64c7a7e522"}
 NC_BASELINE_ID = "723967930e4366f2cf9c150b1fe976d0"
 ND_BASELINE_ID = "4f4e246b7a458ae250add2fb372b2765"
 ND_ELECTION_NIGHT_URL = "https://www.sos.nd.gov/news/398-voter-turnout-north-dakota-general-election"
@@ -1648,6 +1650,9 @@ def project(files, snapshot, nc_retained_original=None, ohio_retained_original=N
                     row = observation(code, before, retained=True)
         reporting = current["snapshot"]["reporting"]
         mirrors = [item for item in reporting if item["state_code"] == code]
+        initial_al = (code == "AL" and previous is None and len(mirrors) == 1
+                      and pin(encoded(rows.get(AL_BASELINE_ID))) == AL_BASELINE_PIN
+                      and mirrors[0] == rows[AL_BASELINE_ID]["source"]["fields"]["native_record"])
         initial_sc = (code == "SC" and previous is None and len(mirrors) == 1
                       and mirrors[0].get("review_id") == "participation-native-declarations-20261113-02"
                       and mirrors[0].get("source_url") == profile["url"]
@@ -1689,7 +1694,7 @@ def project(files, snapshot, nc_retained_original=None, ohio_retained_original=N
         if nd_retained and not initial_nd:
             continue
         require(len(mirrors) <= 1 and (not mirrors or previous is not None
-                and mirrors[0] == previous["view"] or initial_sc or initial_or or initial_nc or initial_nd),
+                and mirrors[0] == previous["view"] or initial_al or initial_sc or initial_or or initial_nc or initial_nd),
                 "Statewide ballot display preimage changed")
         if previous is None:
             require(code != "WY" or pin(result[path]) == profile["initial_shard"],

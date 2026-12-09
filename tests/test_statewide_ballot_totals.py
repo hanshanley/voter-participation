@@ -130,6 +130,32 @@ def test_alabama_official_control_is_a_separate_statewide_observation_and_retain
     assert "UF benchmark" in " ".join(observed["quality"]["notes"])
     assert out["other-file"] == files["other-file"]
     assert out["states/WY.json.gz"] == files["states/WY.json.gz"]
+    old_mirror = {"state_code": "AL", "ballots": 669, "denominator": 6700}
+    old_record = copy.deepcopy(observed)
+    old_record["id"] = totals.AL_BASELINE_ID
+    old_record["source"]["fields"]["native_record"] = old_mirror
+    old_record["count"]["value"] = 669
+    monkeypatch.setattr(totals, "AL_BASELINE_PIN", pin(encoded(old_record)))
+    prior = dict(files)
+    prior_shard = copy.deepcopy(shard)
+    prior_shard["records"] = [old_record]
+    prior["states/AL.json.gz"] = totals.compressed(prior_shard)
+    prior_index = json.loads(prior["index.json"])
+    prior_index["states"]["AL"].update(pin(prior["states/AL.json.gz"]), records=1)
+    prior["index.json"] = encoded(prior_index)
+    prior_current = json.loads(gzip.decompress(prior["current.json.gz"]))
+    prior_current["snapshot"]["reporting"] = [old_mirror]
+    prior["current.json.gz"] = totals.compressed(prior_current)
+    superseded, _ = totals.project(prior, snap)
+    from scripts import supported_analytical_release as release
+    admin = {r["observation_id"]: r for r in release.administrative(superseded)}
+    assert admin[totals.AL_BASELINE_ID]["source_count"] == 669
+    assert admin[totals.AL_BASELINE_ID]["superseded_by_observation_id"] == observed["id"]
+    assert admin[observed["id"]]["superseded_by_observation_id"] is None
+    prior_current["snapshot"]["reporting"][0]["ballots"] = 668
+    prior["current.json.gz"] = totals.compressed(prior_current)
+    with pytest.raises(ValueError, match="Statewide ballot display preimage changed"):
+        totals.project(prior, snap)
     retained, _ = totals.project(out, {"granular_sources": {}})
     kept, = json.loads(gzip.decompress(retained["states/AL.json.gz"]))["records"]
     assert kept["count"] == observed["count"] and kept["view"]["status"] == "retained_after_failure"

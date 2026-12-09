@@ -88,14 +88,14 @@ def administrative(files):
     from scripts.results_county_frame import SUMMIT_PREDECESSOR, SUSSEX_PREDECESSOR
     from scripts.results_pdf_county_parent import SUMMIT_FEED, SUSSEX_FEED
     from scripts.results_turnout_history import GA_FEED
-    from scripts.statewide_ballot_totals import NC_BASELINE_ID, ND_BASELINE_ID, OR_BASELINE_ID, identity as statewide_id
+    from scripts.statewide_ballot_totals import AL_BASELINE_ID, NC_BASELINE_ID, ND_BASELINE_ID, OR_BASELINE_ID, identity as statewide_id
 
     index = decoded(files, "index.json")
     rows = []
     for state, declaration in sorted(index["states"].items()):
         shard = decoded(files, declaration["file"])
         records = shard["records"]
-        legacy = {"NC": NC_BASELINE_ID, "ND": ND_BASELINE_ID, "OR": OR_BASELINE_ID}
+        legacy = {"AL": AL_BASELINE_ID, "NC": NC_BASELINE_ID, "ND": ND_BASELINE_ID, "OR": OR_BASELINE_ID}
         successor = statewide_id(state) if state in legacy and any(
             record["id"] == statewide_id(state) for record in records) else None
         superseded = {legacy[state]: successor} if successor else {}
