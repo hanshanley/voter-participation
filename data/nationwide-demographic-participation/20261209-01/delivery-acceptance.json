@@ -1,0 +1,308 @@
+{
+  "contract": "participation.nationwide_demographic_delivery.v1",
+  "status": "passed",
+  "scope": "United_States_all_50_states_and_DC_six_demographic_dimensions",
+  "scientific_source_commit": "0aa752eec935fab8421cb95c6f13fd0e3c91b941",
+  "complete_download": {
+    "name": "complete-analysis.zip",
+    "url": "https://github.com/hanshanley/voter-participation/releases/download/nationwide-demographic-participation-20261209/complete-analysis.zip",
+    "bytes": 31834486,
+    "sha256": "e4eedb5bfa350d5d7a6c79fe31456f8a70c3d1a28face0d806fb00f9c27394c8"
+  },
+  "release_url": "https://github.com/hanshanley/voter-participation/releases/tag/nationwide-demographic-participation-20261209",
+  "server_immutable": false,
+  "all_public_release_assets_fully_verified": 12,
+  "complete_query_downloads": 8,
+  "archive_members": 54,
+  "offline_byte_identical_outputs": 10,
+  "offline_external_operations": 0,
+  "python_tests": 36,
+  "python_subtests": 2,
+  "portable_packet_tests": 8,
+  "native": {
+    "status": "passed",
+    "commit": "e75bd1d51ba1850acd0ea06c6dfffd25bccaafd6",
+    "pages_run": 48412602389,
+    "credential_run": 48412602412,
+    "artifact_id": 16338303702,
+    "artifact_digest": "sha256:4d32d57e7c9349f3e4e67fa7543f523edeed4fe69722f5736934b3048e3aca93",
+    "payload_bytes": 978667129,
+    "tar_bytes": 981227520,
+    "files": 2922,
+    "preserved_complete_download_pins": 437,
+    "served_pins": {
+      "_astro/BaseLayout.BO9HQEIb.css": {
+        "bytes": 18490,
+        "sha256": "06be191c85c24628bb4a8671d65b0c9c233b6a19002451546812a0377d1ca51d"
+      },
+      "_astro/DensityExplorer.astro_astro_type_script_index_0_lang.DlWH71Mt.js": {
+        "bytes": 5664,
+        "sha256": "9520d30e92b950d88bbc62c8024c2f945dad9ffe5f6027ccb66146e8c4505ade"
+      },
+      "_astro/ParticipationCPSUnifiedHistory.astro_astro_type_script_index_0_lang.BgXsRZsU.js": {
+        "bytes": 16075,
+        "sha256": "3e52d3a7327aa904f2d9ce0bd8644654552ccaad2f75a629a848e234ac8f2174"
+      },
+      "_astro/ParticipationCivicEstimates.astro_astro_type_script_index_0_lang.DsyFZeOr.js": {
+        "bytes": 8388,
+        "sha256": "5adda822c48889f9be444d12330f36c16679373070dfb43c1045967a312dd2c9"
+      },
+      "_astro/ParticipationReturnDrivers.astro_astro_type_script_index_0_lang.DQyhSjDF.js": {
+        "bytes": 192214,
+        "sha256": "2e55d565e10a3d93b6f3b61944257a0c080c04e86e33e4c43adbf023c725b8db"
+      },
+      "_astro/party-platforms.ChaO-ANg.css": {
+        "bytes": 4192,
+        "sha256": "8274417c533555762175db15f7807a152466ee5bf74b12b37706b1c896f8c858"
+      },
+      "_astro/party-platforms.astro_astro_type_script_index_0_lang.DV5jl3d8.js": {
+        "bytes": 7963,
+        "sha256": "a56981607688232861b4a1682e13e5123f7ebcd2e7cafe295837480998b91612"
+      },
+      "_astro/platform-position-copy.Dga4HCke.css": {
+        "bytes": 14832,
+        "sha256": "56ed3084b71a7b2b09f2e616b20f009d6feb135b9c5d132e92032437eae8a281"
+      },
+      "_astro/voter-participation.D2WoPpzq.css": {
+        "bytes": 42041,
+        "sha256": "1aef68ff71deba9dd346107a915eede33edf9632c4df75984fd355820bbf2dea"
+      },
+      "party-platforms/index.html": {
+        "bytes": 1598814,
+        "sha256": "d51fb3110ea81e108866e12515e8058982f9cfc817cf804ceadd74ccd30f012a"
+      },
+      "scripts/participation-ap-history.js": {
+        "bytes": 4818,
+        "sha256": "ebc440cb3ca4a67a5ae7b1e40bfdd692084a4553cf766fc378047899be40ca08"
+      },
+      "scripts/participation-automatic-runtime.js": {
+        "bytes": 28241,
+        "sha256": "bea9f208175fa7c843344041cdb0ee60c6d241d485e32b798e227e354aa1a473"
+      },
+      "scripts/participation-calibrated-swing.js": {
+        "bytes": 6433,
+        "sha256": "62625193c2dae3e1acefb6773b558881e6f7bc70dba4b07fcde0419ccf71a115"
+      },
+      "scripts/participation-civic-state-demographics.js": {
+        "bytes": 4964,
+        "sha256": "079d5243cd7993409a4a90c824ff4c4e41e93286dcc75df5b1e4654088360111"
+      },
+      "scripts/participation-congress.js": {
+        "bytes": 41816,
+        "sha256": "23f641c2292ce21faa0e6c5e269fb85eb021fbddcc01b81c409487ada1407504"
+      },
+      "scripts/participation-counts.js": {
+        "bytes": 18638,
+        "sha256": "dba4e0babdf1f41331c679114560131bd01811f1cabbc3cdf35f14cbb1296100"
+      },
+      "scripts/participation-county-context.js": {
+        "bytes": 1798,
+        "sha256": "c23837f6178c121051fd5d1454f7d27690dc1002baaf7392cc4a983001865c05"
+      },
+      "scripts/participation-county-subsets.js": {
+        "bytes": 8992,
+        "sha256": "51d85702fb833b04b52d9eb4bff37cbcc55e34fe076e12a0577a302c2d4dc56e"
+      },
+      "scripts/participation-coverage.js": {
+        "bytes": 13486,
+        "sha256": "9f4092a8dcefb5f48fde11ceb5e26bf37cc940fc9668972f4b91659cf7148375"
+      },
+      "scripts/participation-cps-1996.js": {
+        "bytes": 5447,
+        "sha256": "a5d03985e995bbd975980c7fadd51021ebf8973e9416cb19430a3ccf4d264400"
+      },
+      "scripts/participation-cps-1998.js": {
+        "bytes": 4291,
+        "sha256": "3d526ac6f0e9666bc3c251e2ff5d030ac371a309fc6c2278087f6ccd2940589c"
+      },
+      "scripts/participation-cps-2002.js": {
+        "bytes": 4206,
+        "sha256": "b6e3e532ef46327b9c64f16baea5b7a65cc0a8178316b18be96755609c26e5f5"
+      },
+      "scripts/participation-dataset.js": {
+        "bytes": 4019,
+        "sha256": "4d4aba1fc99e2ef0aa232c139d5b56c9b6472a3b80786afa3a8ef479b96df491"
+      },
+      "scripts/participation-downloads.js": {
+        "bytes": 7073,
+        "sha256": "ffb1f3abde4612c8576aa2ff2598a49889be401d75db5304b9af66309c7c1d73"
+      },
+      "scripts/participation-effect-reading.js": {
+        "bytes": 3525,
+        "sha256": "1bb413505a843467a132594281efda81b6de46c76853e868eeafbb27d2293489"
+      },
+      "scripts/participation-explorer.js": {
+        "bytes": 298419,
+        "sha256": "f2d352aa3a903bb60dd97dbbd4331d198ca4ab5bf21547a5448e155f603d53ac"
+      },
+      "scripts/participation-geography.js": {
+        "bytes": 51748,
+        "sha256": "f6139ae64bfee83c6ab020ba724d75696168b7cee9934e41743c394980ca86f3"
+      },
+      "scripts/participation-historical-native.js": {
+        "bytes": 19068,
+        "sha256": "f30ce991782276ca51846b36d4f21f7b65e825d3a7970122fafd731e3d97dbfe"
+      },
+      "scripts/participation-house-districts.js": {
+        "bytes": 21376,
+        "sha256": "82e98fbfec2e498ec4ef8b1282d312c3c1771d50a989c95c686ff3555ecf4794"
+      },
+      "scripts/participation-house-sensitivity.js": {
+        "bytes": 7673,
+        "sha256": "484246ce4f893280f319154095299ee7ed2e722fc3a138183f0af55ee7454732"
+      },
+      "scripts/participation-house-transitions.js": {
+        "bytes": 20386,
+        "sha256": "4b5791d89863b7b17f07bbf581f9071ff3de5ac8372bd569ebdd91413ee5fad2"
+      },
+      "scripts/participation-louisiana-native-groups.js": {
+        "bytes": 18189,
+        "sha256": "e1a4f5f7774e321f596e719b9e16262900bfa1394daa7a13650ca0c84df53c2f"
+      },
+      "scripts/participation-map-projection.js": {
+        "bytes": 2389,
+        "sha256": "d87f44a0ade1be193860c1db28722bbe73674532e7331e6703b3edcd8de74c7a"
+      },
+      "scripts/participation-nationwide-demographics.js": {
+        "bytes": 12177,
+        "sha256": "8a8e4cf29da48a164c1d99639c5acef3da4980fc3fc4ee6ed68d2d08661023b4"
+      },
+      "scripts/participation-native-bindings.js": {
+        "bytes": 19667,
+        "sha256": "32e3f1e0211201186c085dc1ec9aa230510cf6f41021b56ae8bf50b56397c323"
+      },
+      "scripts/participation-new-mexico-history.js": {
+        "bytes": 8261,
+        "sha256": "11174f1fe957e391bd91d20b6b4a326ad41bb57aa2112a9e50f37ede72177572"
+      },
+      "scripts/participation-norc-house.js": {
+        "bytes": 46212,
+        "sha256": "b5706c605076216e2945a4404a57fbc675a2e7dbd6a064a215c9344206b16b18"
+      },
+      "scripts/participation-publication-ui.js": {
+        "bytes": 3080,
+        "sha256": "95cb154cd97268776bc1d980b06bba5a26ff1ababd2a5790ffa73f54e0d903e1"
+      },
+      "scripts/participation-reference-bindings.js": {
+        "bytes": 5447,
+        "sha256": "17a66e9dc926acca9d6d53a65a6e4cb94d76a888b1db800d2b0f7d1498d42a16"
+      },
+      "scripts/participation-registered-controls.js": {
+        "bytes": 11574,
+        "sha256": "0d3361b816c5cbe23dd439c62ac1f76aea5a51653a436a34e24e1d4d8bacdbe1"
+      },
+      "scripts/participation-resident-context.js": {
+        "bytes": 13801,
+        "sha256": "a96da05062a26d6cf2d32c7403ac5272e6eb81458d04b4dd740c572dd9dd3260"
+      },
+      "scripts/participation-return-drivers.js": {
+        "bytes": 63369,
+        "sha256": "04506787975ebfd6769118f6ad6f1eae63706e674a2ef29763d58e425b44577a"
+      },
+      "scripts/participation-senate-complete.js": {
+        "bytes": 14113,
+        "sha256": "12cd7b7e5b2ade4b16cf416bf2bdd9fb76ba8c872e5fba56a0678e193b90c535"
+      },
+      "scripts/participation-senate-partial.js": {
+        "bytes": 9468,
+        "sha256": "6901fb0416bfe040216bb73d8960ac2dca676fbc7ee6b914ff4e0defaab3f30b"
+      },
+      "scripts/participation-state-demographics.js": {
+        "bytes": 4906,
+        "sha256": "0f3bbab2b430894a6fa91b2b5752e9c2709e86b7015f103160850ec81360afdf"
+      },
+      "scripts/participation-statewide-source.js": {
+        "bytes": 28027,
+        "sha256": "894141d478d2ecf9553963c5cdd5a5a6dede1afb6bbac0a61b9ac946acb56f49"
+      },
+      "scripts/participation-swing.js": {
+        "bytes": 4686,
+        "sha256": "cdae0c2e5f77a2744a5117ff3e995375025041151d5ab1ce657024560739abf8"
+      },
+      "scripts/participation-transition-scenarios.js": {
+        "bytes": 7455,
+        "sha256": "83606a63d4e9c8e2db8f04b0d2e73859ecd4438c51d5a4ac7b83843fca57c37e"
+      },
+      "scripts/participation-uf-turnout-table.js": {
+        "bytes": 2312,
+        "sha256": "5cccddd20468e21b0a8b9aa92fe0cec141bbac76ec061ffd3267a3317cc03bc4"
+      },
+      "voter-participation/cps.js": {
+        "bytes": 2125,
+        "sha256": "385aa4a3b12c7e6bf6d816ba87737d66c425dffe1ba5624e26e2c0fc32e32f69"
+      },
+      "voter-participation/current.js": {
+        "bytes": 4691,
+        "sha256": "88561de5a79c5c4ef5cb11fe8bad4b0ecc3fa6b6e9d507c36b8f15689f437c27"
+      },
+      "voter-participation/index.html": {
+        "bytes": 6104458,
+        "sha256": "8bd409d693535919b45616295542204f36796979e56fce797c8513e42a26a159"
+      },
+      "voter-participation/model.js": {
+        "bytes": 2437,
+        "sha256": "8a4a1b9b9e54e2fd9d5e435a0455321ca84bd9b19b26f8bd5951b76cb8b3bfee"
+      },
+      "website-chart-theme.css": {
+        "bytes": 111,
+        "sha256": "b36c24d028ea1a7d09d9f2be08100121ad18c23b6ea610fc9b04d699ac068e3f"
+      }
+    },
+    "existing_civic_classification_source_commit": "83c072e58680e74ce57a34748c813549d99ef5da",
+    "nationwide_scientific_source_commit": "0aa752eec935fab8421cb95c6f13fd0e3c91b941",
+    "prior_consumer_payloads_and_links_preserved": true
+  },
+  "production": {
+    "status": "pass",
+    "base": "https://www.themarginoferror.com",
+    "results": [
+      {
+        "width": 390,
+        "model_cells": 2288,
+        "historical_cells": 10056,
+        "default_2024_preserved": true,
+        "source_overrides": false
+      },
+      {
+        "width": 1280,
+        "model_cells": 2288,
+        "historical_cells": 10056,
+        "default_2024_preserved": true,
+        "source_overrides": false
+      }
+    ],
+    "no_JS_source_access": true,
+    "new_source_outage_preserves_missing": true
+  },
+  "independent_arithmetic": {
+    "status": "pass",
+    "independent_estimator_imports": 0,
+    "native_CES_cells": 52122,
+    "CPS_native_marginals": 3264,
+    "conditional_points": 2288,
+    "full_scenario_rows": 741312,
+    "independently_checked_aggregate_vectors": 101088,
+    "includes_all_51_and_country": true,
+    "population_validation": false
+  },
+  "actual_production_images_reviewed": {
+    "production-browser-acceptance-age-390.png": {
+      "bytes": 84397,
+      "sha256": "a3b6060d0a19d316c7b153d86c034f0954af2cd4f465eb8ac525c41b9e3e2c51"
+    },
+    "production-browser-acceptance-religion-1280.png": {
+      "bytes": 148036,
+      "sha256": "fbb89bb9d17d0e63bead4de155f560d7e23648437a03283284c29a01cc58e55b"
+    },
+    "production-browser-acceptance-income-390.png": {
+      "bytes": 82437,
+      "sha256": "cf70557b6b10e466f89264b6d4f8bfae95abf5c22cbd58d5f4d68f9bab25cd9e"
+    }
+  },
+  "conditional_scenarios_not_measured_population_turnout": true,
+  "no_individual_switching_or_staying_home_identified": true,
+  "no_private_Civic_cell_recovery": true,
+  "no_state_to_precinct_allocation": true,
+  "initial_verifier_failure": "incorrect_local_worktree_path_only_reused_same_successful_native_artifact",
+  "native_rebuilds_or_redispatches_for_verifier_repair": 0
+}

@@ -24,8 +24,14 @@ from historical voting patterns versus 76.1% from current voter composition with
 the same hypothetical reference. Neither is an independently validated turnout
 measurement. Full differences, source clocks, source-support diagnostics,
 given-total historical backtests and conditional feasible bounds are downloadable.
-The existing website integration is being verified separately; no live-reader
-acceptance is claimed by this research publication. All older products remain.
+The [Groups explorer](https://www.themarginoferror.com/voter-participation/?view=national&year=2026&mode=nationwide_model)
+is now production-verified at website `e75bd1d51ba1850acd0ea06c6dfffd25bccaafd6`.
+Actual phone/desktop checks cover every 2,288 central scenario decision and
+10,056 newly exposed historical descriptions per width, plus historical deep
+links, no-JavaScript source access and source-failure handling. All three prior
+consumer payloads, original source links and 437 complete-download pins remain.
+The actual native artifact contains 978,667,129 payload bytes / 981,227,520 tar
+bytes, both below the unchanged strict one-billion limits. All older products remain.
 
 ## December 9 follow-up: additional direct demographic evidence
 

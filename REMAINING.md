@@ -7,8 +7,11 @@ supplies uniform conditional 2026 scenarios across six source-defined demographi
 dimensions and every state/DC, alongside presidential and midterm source history.
 Its complete scope/year grid preserves unsupported historical combinations and
 empty reference categories; no source absence becomes zero population. The full
-54-member packet reproduces all ten numerical/display outputs offline. The
-website integration and production checks are a separate current delivery step.
+54-member packet reproduces all ten numerical/display outputs offline. Country/
+state integration is live and production-verified at website `e75bd1d51ba1850acd0ea06c6dfffd25bccaafd6`,
+including complete phone/desktop numerical checks, historical deep links,
+no-JavaScript source access and controlled source-outage handling. This delivery
+step is complete, not a population or individual-behavior qualification.
 
 This closes neither nationwide measured demographic turnout nor independent
 state religion/income population qualification. The new current-religion check
