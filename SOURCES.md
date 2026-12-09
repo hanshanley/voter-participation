@@ -1,5 +1,32 @@
 # Voter-participation source ledger
 
+## December 9: nationwide demographic histories and conditional scenarios
+
+The [complete nationwide product](data/nationwide-demographic-participation/20261209-01/)
+covers the United States, every state and D.C. for age, exclusive race/Hispanic
+ethnicity, sex, education, religious affiliation and family income. It contains
+18,928 historical source descriptions, 2,288 central scenario decisions, all
+741,312 sensitivity rows, all 3,120 scope/year decisions, full native queries,
+code, tests and a standard-library offline reproducer. Religion spans 2008-2024;
+CPS dimensions span 2018-2024; income spans 2020/2022/2024, including midterms.
+
+These are not newly measured 2026 demographic turnout rates. The uniform model
+partially pools public historical reference composition and participation priors,
+then constrains each state's scenarios to retained UF ballots. National results
+sum all 51 state/DC models. Source sample zeros are distinguished from modeled
+borrowing and from nationally empty reference categories. Original CPS historical-
+only qualification is retained; no private withheld Civic cell is recovered.
+Religion and income population correspondence remains particularly uncertain.
+
+Current SSRS religion composition is checked separately, excluding D.C. in both
+terms. For example, the Muslim-group national scenario is approximately 34.1%
+from historical voting patterns versus 76.1% from current voter composition with
+the same hypothetical reference. Neither is an independently validated turnout
+measurement. Full differences, source clocks, source-support diagnostics,
+given-total historical backtests and conditional feasible bounds are downloadable.
+The existing website integration is being verified separately; no live-reader
+acceptance is claimed by this research publication. All older products remain.
+
 ## December 9 follow-up: additional direct demographic evidence
 
 The [complete additional-evidence packet](data/demographic-participation-evidence/20261209-02/)

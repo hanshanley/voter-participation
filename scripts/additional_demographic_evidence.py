@@ -144,10 +144,11 @@ def nc_evidence(inputs):
     return rows, checks, metadata
 
 
-def ces_state_cells(body, name, receipt):
+def ces_state_cells(body, name, receipt, *, factor='religion', years=(2020, 2022, 2024)):
     params = receipt['parameters']
-    year_match = re.fullmatch(r'year\((2020|2022|2024)\); citizen\(1\)', params['filters'])
-    if not year_match or params['control'] != 'state' or params['column'] != 'religion' or params['includemd'] != 'on':
+    year_match = re.fullmatch(r'year\((\d{4})\); citizen\(1\)', params['filters'])
+    if (factor not in ('religion', 'faminc') or not year_match or int(year_match[1]) not in years
+            or params['control'] != 'state' or params['column'] != factor or params['includemd'] != 'on'):
         raise ValueError('Unexpected CES state-religion estimand')
     text = body.decode('utf-8')
     native_filters = [row[1] for row in Rows(text).rows if len(row) > 1 and row[0] == 'Filter']
@@ -168,7 +169,7 @@ def ces_state_cells(body, name, receipt):
         if heading is None:
             raise ValueError('Missing CES complete religion header')
         groups = [cell.split('\n') for cell in heading[:-1]]
-        if [parts[0] for parts in groups] != [*map(str, range(1, 13)), '.']:
+        if [parts[0] for parts in groups] != [*map(str, range(1, 13 if factor == 'religion' else 15)), '.']:
             raise ValueError('Changed CES religious affiliation labels/codes')
         outcomes, total = [], None
         for row in table:
@@ -177,7 +178,7 @@ def ces_state_cells(body, name, receipt):
             if not row or not (re.fullmatch(r'\d+: .+', ' '.join(row[0].split())) or row[0] in ('.', 'COL TOTAL')):
                 continue
             outcome = ' '.join(row[0].split())
-            if len(row) != 15:
+            if len(row) != len(groups) + 2:
                 raise ValueError('Incomplete CES state outcome width')
             values = []
             for cell in row[1:]:
@@ -207,7 +208,8 @@ def ces_state_cells(body, name, receipt):
                 if not rounded_percent_consistent(weight, total[col][2], pct):
                     raise ValueError('CES state percent does not use the full source denominator')
                 cells.append(dict(query=name, year=int(year_match[1]), state_code=code, native_state=label,
-                                  group_code=parts[0], group=parts[1] if len(parts) > 1 and parts[1] else 'Religion not reported',
+                                  group_code=parts[0], group=parts[1] if len(parts) > 1 and parts[1] else
+                                  ('Religion not reported' if factor == 'religion' else 'Family income not reported'),
                                   outcome=outcome, weight=params['weightlist'], source_cases=n, weighted_cases=str(weight),
                                   group_source_cases=total[col][1], group_weighted_cases=str(total[col][2]),
                                   native_percent=str(pct) if pct is not None else None))

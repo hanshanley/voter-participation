@@ -1,5 +1,28 @@
 # Remaining work: participation and election-transition estimates
 
+## December 9: nationwide access no longer stops at the NC pilot
+
+The [new complete country/state product](data/nationwide-demographic-participation/20261209-01/)
+supplies uniform conditional 2026 scenarios across six source-defined demographic
+dimensions and every state/DC, alongside presidential and midterm source history.
+Its complete scope/year grid preserves unsupported historical combinations and
+empty reference categories; no source absence becomes zero population. The full
+54-member packet reproduces all ten numerical/display outputs offline. The
+website integration and production checks are a separate current delivery step.
+
+This closes neither nationwide measured demographic turnout nor independent
+state religion/income population qualification. The new current-religion check
+exposes substantial disagreement between assumptions; source-weighting,
+nonresponse, frame correspondence and prior transport remain unresolved. The
+2022-to-2024 checks condition on known source totals and do not validate actual
+2026 individual behavior. No design confidence intervals are fabricated.
+
+Qualified local observations and geographies still determine county/precinct
+coverage. A complete statewide scenario is not permission to allocate it locally,
+infer individual religion or reconstruct private withheld cells. Preserve both
+accepted earlier research packets, old source masks, historical datasets,
+switching models and complete downloads while completing consumer verification.
+
 ## December 9 follow-up: new direct evidence recovered; current population gaps remain
 
 The [additional-evidence reader and complete queries](data/demographic-participation-evidence/20261209-02/)

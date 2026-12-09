@@ -1,0 +1,46 @@
+{
+  "README.txt": {
+    "bytes": 4432,
+    "sha256": "c6152529e3de16b1bb6a671deab4ddb2a9397d3a81047870eaa61282e97dde73"
+  },
+  "complete-2026-aggregate-decisions.csv.gz": {
+    "bytes": 634006,
+    "sha256": "db5d4ef821a0d1b13fdce3136abc5bb886f971916241a67c4a9e593d37b0a62f"
+  },
+  "complete-2026-conditional-group-estimates.csv.gz": {
+    "bytes": 147003,
+    "sha256": "f41005fc62a631d890607bc9ce61acaca7aeca9908bad6e1931359e4b26ccf05"
+  },
+  "complete-2026-sensitivity-query.csv.gz": {
+    "bytes": 25443231,
+    "sha256": "805ac9f2d0d693fa2bc33d54fd85c80d3c30d741146d7c664fd014e80945e39c"
+  },
+  "complete-CES-native-cell-query.csv.gz": {
+    "bytes": 723386,
+    "sha256": "73972775aa85a488d36ca975631098ce686b3eba366ad211d58cba9258b54f5c"
+  },
+  "complete-analysis.zip": {
+    "bytes": 31834486,
+    "sha256": "e4eedb5bfa350d5d7a6c79fe31456f8a70c3d1a28face0d806fb00f9c27394c8"
+  },
+  "complete-current-religion-model-check.csv.gz": {
+    "bytes": 743,
+    "sha256": "5d0465e320630d98938f9328db59732f16991c41b6fd7ef085eba574bfab6613"
+  },
+  "complete-historical-group-query.csv.gz": {
+    "bytes": 767717,
+    "sha256": "8ab7a35a29db108bd66875fd9d42e6a4d9f95af81cf119ef8c5806d719fed3dc"
+  },
+  "complete-historical-source-backtest.csv.gz": {
+    "bytes": 114787,
+    "sha256": "0cae8e16b31f7faa124dacbaf69f2a08bb08734931558fef593f627357b3304f"
+  },
+  "complete-nationwide-coverage-query.csv.gz": {
+    "bytes": 11015,
+    "sha256": "5551bd6c949fbbfd3876f3e89164d340859a3c9b939f4db9b6358256aaa7b8f6"
+  },
+  "viewer-data.json.gz": {
+    "bytes": 1245651,
+    "sha256": "9f822fdd3e92a6ac0be356a2136124e288dab7293c8f33d346fa7852531b10bd"
+  }
+}
