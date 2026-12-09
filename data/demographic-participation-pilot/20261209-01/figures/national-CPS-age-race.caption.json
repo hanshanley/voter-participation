@@ -1,0 +1,29 @@
+{
+  "caption": "Reported voting divided by all weighted civilian noninstitutionalized adult citizens in each source group.",
+  "alt": "Paired national CPS source-reported voting percentages by age and exclusive race/Hispanic-origin groups in 2022 and 2024. Unknown outcomes remain in the full adult-citizen denominator.",
+  "images": {
+    "national-CPS-age-race.website.svg": {
+      "bytes": 18375,
+      "sha256": "628e7ab3a21df94eedd7394bb68ad77da485ad23144e454ab0f1b4db50678b57"
+    },
+    "national-CPS-age-race.svg": {
+      "bytes": 18375,
+      "sha256": "07eb007e44a57661bf852600344df92cfa22b54a20c402a64568798e815172e5"
+    },
+    "national-CPS-age-race.png": {
+      "bytes": 93339,
+      "sha256": "2563ca64a309e1a21ee6b37be0155cab6dec8e69ee8e4af449bd0f03e3f5096e"
+    },
+    "national-CPS-age-race.website.png": {
+      "bytes": 101209,
+      "sha256": "a371bd3d1c209fb0979f60adc45c8a4c704b32827e220de1f646eded9a405ae2"
+    }
+  },
+  "foreground_pixels_preserved": true,
+  "numerical_input_sha256": {
+    "national/complete-CPS-national-state-survey-estimates.csv": "2b58eb4bd7645f79c262294935a3e94de90a448226803ab6ad5ef2eb69332e66",
+    "national/complete-CES-national-religion-descriptions.csv": "927553d9b35bf4300ef1aa9f4ed09f19f90a53fb2851de01130737d93cdbfad5",
+    "ecology/complete-ecological-validation-by-group.csv": "e6dcf2dfc9502e49fcff8705693fc6bdf382e5c4cd1cc73406a773222b1c652c"
+  },
+  "renderer_sha256": "e6a01ee3b8e8d95c150e2d2e97c97b5f30940f6d55382dbf992537e0a869e612"
+}

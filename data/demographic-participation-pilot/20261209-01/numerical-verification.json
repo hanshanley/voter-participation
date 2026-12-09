@@ -1,0 +1,25 @@
+{
+  "CES_native_cells_checked": 2470,
+  "CPS_cases_checked": 49572,
+  "all_source_outcomes_and_aggregate_constraints_reconcile": true,
+  "ecological": {
+    "ecology": {
+      "county_holdouts_disjoint": true,
+      "predictions_checked": 172770,
+      "prior_year": 2022,
+      "source_group_truths_verified": true,
+      "year": 2024
+    },
+    "ecology-midterm": {
+      "county_holdouts_disjoint": true,
+      "predictions_checked": 172575,
+      "prior_year": 2020,
+      "source_group_truths_verified": true,
+      "year": 2022
+    }
+  },
+  "ecological_predictions_checked": 345345,
+  "religion_cases_checked": 2106,
+  "scenarios_not_promoted_to_measured_2026_turnout": true,
+  "status": "passed"
+}

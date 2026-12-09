@@ -1,0 +1,29 @@
+{
+  "caption": "Registration-weighted absolute group-rate errors on held-out counties, comparing source-prior and ecological allocations.",
+  "alt": "Two panels compare county-held-out age and race allocation errors in North Carolina. All methods use the same held-out source subset. Lower errors are better.",
+  "images": {
+    "precinct-inference-backtest.png": {
+      "bytes": 85208,
+      "sha256": "c316c4b4ccca568f6c2ba27174f156c115a737c025feab0733b94174e99d1df4"
+    },
+    "precinct-inference-backtest.svg": {
+      "bytes": 14166,
+      "sha256": "85cbbbcf73e7ed81a7d605438110b24edd0125361e075b9c8210f5b0961d70ea"
+    },
+    "precinct-inference-backtest.website.svg": {
+      "bytes": 14166,
+      "sha256": "733e965f7de3969ce6d33885dacf51e31efdbe0b5ff7b70d4b0669cd1646a75a"
+    },
+    "precinct-inference-backtest.website.png": {
+      "bytes": 94579,
+      "sha256": "76e17f673a633219b18858cc4df7981093a9852614dfbd323ecbe9b76411f669"
+    }
+  },
+  "foreground_pixels_preserved": true,
+  "numerical_input_sha256": {
+    "national/complete-CPS-national-state-survey-estimates.csv": "2b58eb4bd7645f79c262294935a3e94de90a448226803ab6ad5ef2eb69332e66",
+    "national/complete-CES-national-religion-descriptions.csv": "927553d9b35bf4300ef1aa9f4ed09f19f90a53fb2851de01130737d93cdbfad5",
+    "ecology/complete-ecological-validation-by-group.csv": "e6dcf2dfc9502e49fcff8705693fc6bdf382e5c4cd1cc73406a773222b1c652c"
+  },
+  "renderer_sha256": "e6a01ee3b8e8d95c150e2d2e97c97b5f30940f6d55382dbf992537e0a869e612"
+}

@@ -1,0 +1,29 @@
+{
+  "caption": "Source-weighted positive reports and voting-file records, using the same full survey base. These measures are not interchangeable.",
+  "alt": "National 2022 CES religion groups, comparing the weighted percentage saying they voted with the percentage having a voting record. Some smaller outcome cells are held. No record does not confirm abstention.",
+  "images": {
+    "national-CES-religion.svg": {
+      "bytes": 20939,
+      "sha256": "e98188d86e48743948c6864e444dff2acb4d92ad1fa8dec0ce048f5bb85557e2"
+    },
+    "national-CES-religion.png": {
+      "bytes": 81769,
+      "sha256": "6d537d96ccf16caf29ed180446d54d1fe67c7564ab6137e6414742cdb9109289"
+    },
+    "national-CES-religion.website.png": {
+      "bytes": 88604,
+      "sha256": "b5e0559c052e1f15a7c7c9b14eeb831bd1557d74a5f8a856d377f5cade807fe7"
+    },
+    "national-CES-religion.website.svg": {
+      "bytes": 20939,
+      "sha256": "0af0b06cd55161a7f2e070fb284f046f6ebe8ff656b77b4eea920fb80268b08f"
+    }
+  },
+  "foreground_pixels_preserved": true,
+  "numerical_input_sha256": {
+    "national/complete-CPS-national-state-survey-estimates.csv": "2b58eb4bd7645f79c262294935a3e94de90a448226803ab6ad5ef2eb69332e66",
+    "national/complete-CES-national-religion-descriptions.csv": "927553d9b35bf4300ef1aa9f4ed09f19f90a53fb2851de01130737d93cdbfad5",
+    "ecology/complete-ecological-validation-by-group.csv": "e6dcf2dfc9502e49fcff8705693fc6bdf382e5c4cd1cc73406a773222b1c652c"
+  },
+  "renderer_sha256": "e6a01ee3b8e8d95c150e2d2e97c97b5f30940f6d55382dbf992537e0a869e612"
+}

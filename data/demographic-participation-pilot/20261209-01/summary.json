@@ -1,0 +1,158 @@
+{
+  "CES_2024_validated_turnout_available": false,
+  "CES_national_religion_years": [
+    2008,
+    2010,
+    2012,
+    2014,
+    2016,
+    2018,
+    2020,
+    2022,
+    2024
+  ],
+  "CPS_scenario_cases": 49572,
+  "assumptions": [
+    "Civilian noninstitutionalized adult citizens in the frozen 2024 CPS reference are not legal VEP.",
+    "All 2026 state ballot benchmarks are conditionally assigned to that reference frame; correspondence is assumed, not verified.",
+    "CPS 2022 or 2024 group shares/prior contrasts are transported, not observed 2026 group populations or behavior.",
+    "Religion population shares come from directly reported CES religion, not Census or precinct geography.",
+    "CES nonresponse, national weighting and voter-file matching limitations remain; No Record is not confirmed abstention.",
+    "Sensitivity spans selected assumptions, not confidence intervals or complete source/population uncertainty.",
+    "Exact feasibility ranges are conditional on fixed reference populations and observed aggregate totals.",
+    "Groupwise feasible extrema need not be jointly attainable for all groups at once.",
+    "Historical conditional holdout supplies the target state total and is not independent population validation.",
+    "Small or absent survey reference cells are not proof that a population is absent."
+  ],
+  "ballot_benchmark_edition": {
+    "body_sha256": "bf6d11caed1f72f24b8ab4c98f9cb99b93960b2bc1b9685dd3b129526f2bb473",
+    "http_etag": "\"20d3-66222ed9a81c0\"",
+    "http_last_modified": "Tue, 08 Dec 2026 17:46:55 GMT",
+    "qualification": "HTTP representation edition, not a native count-update clock"
+  },
+  "ballot_benchmark_source": {
+    "bytes": 8403,
+    "sha256": "bf6d11caed1f72f24b8ab4c98f9cb99b93960b2bc1b9685dd3b129526f2bb473",
+    "url": "https://election.lab.ufl.edu/data-downloads/turnoutdata/Turnout_2026G_v0.3.csv"
+  },
+  "ballot_target": 122819744,
+  "conditional_holdout": {
+    "age_group": {
+      "equal_group_baseline_MAE_pp": 7.431719168647225,
+      "source_population_weighted_MAE_pp": 3.524313734398841
+    },
+    "race_ethnicity": {
+      "equal_group_baseline_MAE_pp": 6.219093661483143,
+      "source_population_weighted_MAE_pp": 2.4428861418366163
+    }
+  },
+  "confidence_intervals": null,
+  "contract": "participation.national_demographic_pilot.v1",
+  "current_private_CHEP_records_used": false,
+  "ecological_target_years": [
+    2022,
+    2024
+  ],
+  "existing_live_models_unchanged": true,
+  "fixed_national_prior_equivalent_cases": 25,
+  "historical_CPS_years": [
+    2022,
+    2024
+  ],
+  "jurisdiction_names": {
+    "AK": "Alaska",
+    "AL": "Alabama",
+    "AR": "Arkansas",
+    "AZ": "Arizona",
+    "CA": "California",
+    "CO": "Colorado",
+    "CT": "Connecticut",
+    "DC": "District of Columbia",
+    "DE": "Delaware",
+    "FL": "Florida",
+    "GA": "Georgia",
+    "HI": "Hawaii",
+    "IA": "Iowa",
+    "ID": "Idaho",
+    "IL": "Illinois",
+    "IN": "Indiana",
+    "KS": "Kansas",
+    "KY": "Kentucky",
+    "LA": "Louisiana",
+    "MA": "Massachusetts",
+    "MD": "Maryland",
+    "ME": "Maine",
+    "MI": "Michigan",
+    "MN": "Minnesota",
+    "MO": "Missouri",
+    "MS": "Mississippi",
+    "MT": "Montana",
+    "NC": "North Carolina",
+    "ND": "North Dakota",
+    "NE": "Nebraska",
+    "NH": "New Hampshire",
+    "NJ": "New Jersey",
+    "NM": "New Mexico",
+    "NV": "Nevada",
+    "NY": "New York",
+    "OH": "Ohio",
+    "OK": "Oklahoma",
+    "OR": "Oregon",
+    "PA": "Pennsylvania",
+    "RI": "Rhode Island",
+    "SC": "South Carolina",
+    "SD": "South Dakota",
+    "TN": "Tennessee",
+    "TX": "Texas",
+    "UT": "Utah",
+    "VA": "Virginia",
+    "VT": "Vermont",
+    "WA": "Washington",
+    "WI": "Wisconsin",
+    "WV": "West Virginia",
+    "WY": "Wyoming"
+  },
+  "jurisdictions": 51,
+  "live_consumer_modified": false,
+  "measured_group_turnout_in_2026": false,
+  "national_scenario_rows": 22,
+  "numerical_runtime": {
+    "implementation": "cpython",
+    "python_major_minor": [
+      3,
+      12
+    ]
+  },
+  "numerical_verification": {
+    "CES_native_cells_checked": 2470,
+    "CPS_cases_checked": 49572,
+    "all_source_outcomes_and_aggregate_constraints_reconcile": true,
+    "ecological": {
+      "ecology": {
+        "county_holdouts_disjoint": true,
+        "predictions_checked": 172770,
+        "prior_year": 2022,
+        "source_group_truths_verified": true,
+        "year": 2024
+      },
+      "ecology-midterm": {
+        "county_holdouts_disjoint": true,
+        "predictions_checked": 172575,
+        "prior_year": 2020,
+        "source_group_truths_verified": true,
+        "year": 2022
+      }
+    },
+    "ecological_predictions_checked": 345345,
+    "religion_cases_checked": 2106,
+    "scenarios_not_promoted_to_measured_2026_turnout": true,
+    "status": "passed"
+  },
+  "public_2026_population_estimate_qualified": false,
+  "religion_inferred_from_geography": false,
+  "religion_scenario_cases": 2106,
+  "scenario_rows": 1144,
+  "separate_UF_US_row": 122819744,
+  "source_models_refitted": false,
+  "status": "research_pilot_not_validated_2026_group_turnout"
+}

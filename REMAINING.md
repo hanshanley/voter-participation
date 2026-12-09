@@ -1,5 +1,28 @@
 # Remaining work: participation and election-transition estimates
 
+## December 9: demographic pilot built; national-first inference remains research-only
+
+The [national/state research pilot](data/demographic-participation-pilot/20261209-01/)
+provides a working offline reader, historical CPS/CES source descriptions and transparent
+2026 conditional scenarios. Its complete inputs, scenario grid, source decisions, ecological
+backtests and extracted replay are available. Current production estimates and maps are unchanged.
+
+National priors plus observed aggregate totals are a more defensible starting point than an
+unregularized ecological regression. The NC 2024 and locked 2022 midterm source-frame tests
+do not establish nationwide or current group accuracy, and the 2024 method development was
+exploratory. The Census-to-precinct path still requires compatible boundaries, demographic and
+outcome universes, correct treatment of central ballot units and independent current validation;
+this pilot is not such a geographic join. Registered-source fractions, civilian adult-citizen
+survey rates and legal-VEP turnout remain distinct.
+
+Religion is directly measured in the CES national source and is also documented in the supplied
+Civic codebook, but current weighting/field-period/turnout and state reference qualifications
+are not thereby resolved. The pilot assigns no personal religious identity from geography.
+State religion scenarios remain explicit holds, and all 2026 centers remain hypothetical,
+not newly validated population rates. Original historical CPS input qualifications, including
+its nonqualification as a 2026 measurement, are retained. No private respondent/fine-joint
+export or previously withdrawn production forecast is introduced by this research packet.
+
 ## December 9: newer inputs included; genuine source conflicts remain explicit
 
 The [complete current update audit](data/participation-access/20261209-voting-refresh-01/)

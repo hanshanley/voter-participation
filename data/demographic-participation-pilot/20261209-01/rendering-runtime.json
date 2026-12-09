@@ -1,0 +1,10 @@
+{
+  "implementation": "cpython",
+  "python_major_minor": [
+    3,
+    9
+  ],
+  "matplotlib": "3.9.4",
+  "Pillow": "11.3.0",
+  "font": "DejaVu Serif"
+}

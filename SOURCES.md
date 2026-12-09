@@ -1,5 +1,42 @@
 # Voter-participation source ledger
 
+## December 9: national-first demographic research pilot
+
+The [complete research pilot](data/demographic-participation-pilot/20261209-01/)
+opens with U.S. historical survey descriptions, then allows state age/race drill-downs.
+Its self-contained `index.html` works offline after extracting the complete ZIP. Religion
+uses directly reported CES affiliation, not a county religious proxy or an inferred identity.
+The national CES series keeps self-reported voting, voter-file records, native weights and
+unresolved outcomes separate. The cumulative source has no validated 2024 turnout; “No Record”
+can include unmatched files and does not establish abstention. Existing private CHEP cases
+are not used, pooled into a national claim or newly exported.
+
+The optional 2026 view is explicitly a **conditional research scenario, not measured group
+turnout or a qualified population estimate**. It transports historical group contrasts and
+reference compositions, matching source-defined UF ballot totals to an assumed frozen CPS
+adult-citizen frame. That is not legal VEP or a verified current group population. Religion
+shares are scaled only as a national hypothetical; all state religion scenario queries remain
+held. Exact groupwise feasibility ranges and selected-assumption sensitivity are not confidence
+intervals or complete uncertainty. Many totals-only group ranges remain 0–100 percent.
+
+The 2022-to-2024 CPS conditional source check has population-weighted group errors of 3.52
+age and 2.44 race/Hispanic-origin percentage points, versus 7.43/6.22 for equal group rates.
+Target state totals are supplied; this is not independent population or 2026 validation.
+In reconciled NC registered-source subsets, the prespecified prior-informed ecological fit
+has 2024 county-held-out errors of 3.78 race/4.48 age points, versus 12.88/17.18 without priors.
+Priors constrained to local totals but without a new coefficient fit do slightly better
+(3.32/4.04). The additional locked 2022 midterm test using 2020 priors gives 3.90/4.99 points,
+versus 6.34/14.03 for proportional allocation. Method development remains exploratory; all
+poor fits and prior strengths are retained rather than selecting the best target-group error.
+
+Complete public aggregate inputs, all 49,572 CPS and 2,106 religion scenario cases, 2,470
+native CES cells and 345,345 source-linked ecological predictions are included. Independent
+arithmetic/source checks and literal offline replay reproduce all 20 numerical outputs and
+the reader byte-for-byte, with external operations blocked. Phone/desktop tests check 1,755
+displayed values each. The figures retain exact plot data, source hashes and both publication
+backgrounds; no new Census-to-precinct geographic join, precinct turnout map, official-looking
+2026 group measurement or existing live model change is claimed.
+
 ## December 9: updated voting inputs checked and missed official turnout admitted
 
 The [complete update audit](data/participation-access/20261209-voting-refresh-01/)

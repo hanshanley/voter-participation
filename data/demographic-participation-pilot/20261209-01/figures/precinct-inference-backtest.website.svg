@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="576pt" viewBox="0 0 864 576" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>Two panels compare county-held-out age and race allocation errors in North Carolina. All methods use the same held-out source subset. Lower errors are better.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>The Margin of Error</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 576 
+L 864 576 
+L 864 0 
+L 0 0 
+z
+" style="fill: #f2efe7"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 138.24 437.76 
+L 382.543448 437.76 
+L 382.543448 144 
+L 138.24 144 
+z
+" style="fill: #f2efe7"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 138.24 437.76 
+L 138.24 144 
+" clip-path="url(#p2df0cb9ad8)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="138.24" y="450.378125" transform="rotate(-0 138.24 450.378125)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 199.315862 437.76 
+L 199.315862 144 
+" clip-path="url(#p2df0cb9ad8)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="199.315862" y="450.378125" transform="rotate(-0 199.315862 450.378125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 260.391724 437.76 
+L 260.391724 144 
+" clip-path="url(#p2df0cb9ad8)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="260.391724" y="450.378125" transform="rotate(-0 260.391724 450.378125)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 321.467586 437.76 
+L 321.467586 144 
+" clip-path="url(#p2df0cb9ad8)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="321.467586" y="450.378125" transform="rotate(-0 321.467586 450.378125)">15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 382.543448 437.76 
+L 382.543448 144 
+" clip-path="url(#p2df0cb9ad8)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="382.543448" y="450.378125" transform="rotate(-0 382.543448 450.378125)">20</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: middle" x="260.391724" y="465.991875" transform="rotate(-0 260.391724 465.991875)">Mean absolute error (percentage points)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: end" x="134.74" y="185.279063" transform="rotate(-0 134.74 185.279063)">Precinct fit alone</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'" transform="translate(58.4575 252.912188)">Proportional</text>
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'" transform="translate(75.195625 266.349563)">allocation</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: end" x="134.74" y="332.159063" transform="rotate(-0 134.74 332.159063)">Prior + totals</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: end" x="134.74" y="405.599063" transform="rotate(-0 134.74 405.599063)">Prior + fitted effects</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 138.24 162.36 
+L 295.602967 162.36 
+L 295.602967 199.08 
+L 138.24 199.08 
+z
+" clip-path="url(#p2df0cb9ad8)" style="fill: #6b6b6b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 138.24 235.8 
+L 199.522548 235.8 
+L 199.522548 272.52 
+L 138.24 272.52 
+z
+" clip-path="url(#p2df0cb9ad8)" style="fill: #a9a69f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 138.24 309.24 
+L 178.816647 309.24 
+L 178.816647 345.96 
+L 138.24 345.96 
+z
+" clip-path="url(#p2df0cb9ad8)" style="fill: #3d6f8c"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 138.24 382.68 
+L 184.368142 382.68 
+L 184.368142 419.4 
+L 138.24 419.4 
+z
+" clip-path="url(#p2df0cb9ad8)" style="fill: #c85a3d"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 138.24 437.76 
+L 382.543448 437.76 
+" style="fill: none; stroke: #d6d3cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="299.267519" y="184.03125" transform="rotate(-0 299.267519 184.03125)">12.9</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="203.1871" y="257.47125" transform="rotate(-0 203.1871 257.47125)">5.0</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="182.481199" y="330.91125" transform="rotate(-0 182.481199 330.91125)">3.3</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="188.032694" y="404.35125" transform="rotate(-0 188.032694 404.35125)">3.8</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #1a1a1a; font: 15px 'DejaVu Serif'; text-anchor: start" x="138.24" y="132" transform="rotate(-0 138.24 132)">Race</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 602.416552 437.76 
+L 846.72 437.76 
+L 846.72 144 
+L 602.416552 144 
+z
+" style="fill: #f2efe7"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_15">
+      <path d="M 602.416552 437.76 
+L 602.416552 144 
+" clip-path="url(#p2e84cb9e9a)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="602.416552" y="450.378125" transform="rotate(-0 602.416552 450.378125)">0</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_17">
+      <path d="M 663.492414 437.76 
+L 663.492414 144 
+" clip-path="url(#p2e84cb9e9a)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_17">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="663.492414" y="450.378125" transform="rotate(-0 663.492414 450.378125)">5</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_19">
+      <path d="M 724.568276 437.76 
+L 724.568276 144 
+" clip-path="url(#p2e84cb9e9a)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_18">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="724.568276" y="450.378125" transform="rotate(-0 724.568276 450.378125)">10</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_21">
+      <path d="M 785.644138 437.76 
+L 785.644138 144 
+" clip-path="url(#p2e84cb9e9a)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_19">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="785.644138" y="450.378125" transform="rotate(-0 785.644138 450.378125)">15</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_23">
+      <path d="M 846.72 437.76 
+L 846.72 144 
+" clip-path="url(#p2e84cb9e9a)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_20">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: middle" x="846.72" y="450.378125" transform="rotate(-0 846.72 450.378125)">20</text>
+     </g>
+    </g>
+    <g id="text_21">
+     <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: middle" x="724.568276" y="465.991875" transform="rotate(-0 724.568276 465.991875)">Mean absolute error (percentage points)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_25"/>
+     <g id="text_22">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: end" x="598.916552" y="185.279063" transform="rotate(-0 598.916552 185.279063)">Precinct fit alone</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_26"/>
+     <g id="text_23">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'" transform="translate(522.634052 252.912188)">Proportional</text>
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'" transform="translate(539.372177 266.349563)">allocation</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_27"/>
+     <g id="text_24">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: end" x="598.916552" y="332.159063" transform="rotate(-0 598.916552 332.159063)">Prior + totals</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_28"/>
+     <g id="text_25">
+      <text style="fill: #6b6b6b; font: 12px 'DejaVu Serif'; text-anchor: end" x="598.916552" y="405.599063" transform="rotate(-0 598.916552 405.599063)">Prior + fitted effects</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 602.416552 162.36 
+L 812.274133 162.36 
+L 812.274133 199.08 
+L 602.416552 199.08 
+z
+" clip-path="url(#p2e84cb9e9a)" style="fill: #6b6b6b"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 602.416552 235.8 
+L 710.676152 235.8 
+L 710.676152 272.52 
+L 602.416552 272.52 
+z
+" clip-path="url(#p2e84cb9e9a)" style="fill: #a9a69f"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 602.416552 309.24 
+L 651.822605 309.24 
+L 651.822605 345.96 
+L 602.416552 345.96 
+z
+" clip-path="url(#p2e84cb9e9a)" style="fill: #3d6f8c"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 602.416552 382.68 
+L 657.085479 382.68 
+L 657.085479 419.4 
+L 602.416552 419.4 
+z
+" clip-path="url(#p2e84cb9e9a)" style="fill: #c85a3d"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 602.416552 437.76 
+L 846.72 437.76 
+" style="fill: none; stroke: #d6d3cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_26">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="815.938685" y="184.03125" transform="rotate(-0 815.938685 184.03125)">17.2</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="714.340704" y="257.47125" transform="rotate(-0 714.340704 257.47125)">8.9</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="655.487156" y="330.91125" transform="rotate(-0 655.487156 330.91125)">4.0</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="660.750031" y="404.35125" transform="rotate(-0 660.750031 404.35125)">4.5</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #1a1a1a; font: 15px 'DejaVu Serif'; text-anchor: start" x="602.416552" y="132" transform="rotate(-0 602.416552 132)">Age</text>
+   </g>
+  </g>
+  <g id="text_31">
+   <text style="fill: #1a1a1a; font: 700 23px 'DejaVu Serif'; text-anchor: start" x="38.88" y="40.516406" transform="rotate(-0 38.88 40.516406)">Historical priors improve this backtest</text>
+  </g>
+  <g id="text_32">
+   <text style="fill: #6b6b6b; font: 14px 'DejaVu Serif'; text-anchor: start" x="38.88" y="73.997813" transform="rotate(-0 38.88 73.997813)">North Carolina, 2024. Five county holdouts; hidden group outcomes checked afterward.</text>
+  </g>
+  <g id="text_33">
+   <text style="fill: #6b6b6b; font: 11.5px 'DejaVu Serif'" transform="translate(38.88 501.447875)">Only reconciled registered-voter source partitions are included. Current aggregate totals are supplied to every</text>
+   <text style="fill: #6b6b6b; font: 11.5px 'DejaVu Serif'" transform="translate(38.88 514.488875)">allocation.</text>
+   <text style="fill: #6b6b6b; font: 11.5px 'DejaVu Serif'" transform="translate(38.88 527.366359)">The prior uses 2022 data. The combined model uses prespecified ridge strength 1; other strengths remain in the full</text>
+   <text style="fill: #6b6b6b; font: 11.5px 'DejaVu Serif'" transform="translate(38.88 540.407359)">results.</text>
+   <text style="fill: #6b6b6b; font: 11.5px 'DejaVu Serif'" transform="translate(38.88 553.284844)">This is conditional allocation accuracy in one state, not independent 2026 turnout validation.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2df0cb9ad8">
+   <rect x="138.24" y="144" width="244.303448" height="293.76"/>
+  </clipPath>
+  <clipPath id="p2e84cb9e9a">
+   <rect x="602.416552" y="144" width="244.303448" height="293.76"/>
+  </clipPath>
+ </defs>
+</svg>

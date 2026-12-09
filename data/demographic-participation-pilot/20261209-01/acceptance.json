@@ -1,0 +1,189 @@
+{
+  "contract": "participation.national_demographic_research_delivery.v1",
+  "status": "verified_research_pilot_not_production_group_turnout",
+  "source_scope": "public aggregates only; no private CHEP respondent records",
+  "packet": {
+    "archive": {
+      "bytes": 26128554,
+      "sha256": "75f31c29a3bc616fd4a809a58351ffdf691dce051ee2ce8cc3bd98c126affd66"
+    },
+    "members": 86,
+    "numerical_runtime": {
+      "implementation": "cpython",
+      "machine": "arm64",
+      "numpy": "2.5.4",
+      "python_major_minor": [
+        3,
+        12
+      ]
+    },
+    "outputs": 20,
+    "status": "complete_research_packet"
+  },
+  "literal_extracted_replay": {
+    "complete_numerical_outputs": 20,
+    "independent_verification": {
+      "CES_native_cells_checked": 2470,
+      "CPS_cases_checked": 49572,
+      "all_source_outcomes_and_aggregate_constraints_reconcile": true,
+      "ecological": {
+        "ecology": {
+          "county_holdouts_disjoint": true,
+          "predictions_checked": 172770,
+          "prior_year": 2022,
+          "source_group_truths_verified": true,
+          "year": 2024
+        },
+        "ecology-midterm": {
+          "county_holdouts_disjoint": true,
+          "predictions_checked": 172575,
+          "prior_year": 2020,
+          "source_group_truths_verified": true,
+          "year": 2022
+        }
+      },
+      "ecological_predictions_checked": 345345,
+      "religion_cases_checked": 2106,
+      "scenarios_not_promoted_to_measured_2026_turnout": true,
+      "status": "passed"
+    },
+    "network_requests": 0,
+    "reader_reproduced": true,
+    "status": "passed"
+  },
+  "reader": {
+    "status": "passed",
+    "results": [
+      {
+        "width": 390,
+        "exact_displayed_values": 1755,
+        "all_51_state_drilldowns": true,
+        "source_measures_and_model_scenarios_separate": true,
+        "structural_2024_validation_absence_not_zero": true,
+        "state_religion_not_inferred": true,
+        "automatic_network_requests": 0
+      },
+      {
+        "width": 1280,
+        "exact_displayed_values": 1755,
+        "all_51_state_drilldowns": true,
+        "source_measures_and_model_scenarios_separate": true,
+        "structural_2024_validation_absence_not_zero": true,
+        "state_religion_not_inferred": true,
+        "automatic_network_requests": 0
+      }
+    ],
+    "actual_image_previews": [
+      {
+        "width": 390,
+        "preview": "preview-national-CPS-age-race-390.png",
+        "preview_sha256": "63d689f3ee5000bad004e3f9df210a911881d338c5acb5fd5be5f9139da0e714",
+        "source_file": "national-CPS-age-race-mobile.website.png",
+        "source_sha256": "880458a4474075124d09fe3aa5e97f020dd699eb41ef27d93bd895505195b1f6"
+      },
+      {
+        "width": 390,
+        "preview": "preview-national-CES-religion-390.png",
+        "preview_sha256": "35a5698dd1c96b53e91e6d33dd8afd436325519bfcd3e56d50e4e204544a1e4c",
+        "source_file": "national-CES-religion-mobile.website.png",
+        "source_sha256": "cd0a6d2a3a6da45544c0acd670ba8e60f13b2ebeacc0e6ef7f41a19a58619efc"
+      },
+      {
+        "width": 390,
+        "preview": "preview-precinct-inference-backtest-390.png",
+        "preview_sha256": "16b9ed58f9d6693aca3e7f92dde25c2ac3248ca99e8bb1ce02d297ded0330128",
+        "source_file": "precinct-inference-backtest-mobile.website.png",
+        "source_sha256": "98a2dc048305862853e03e333e7147bd8f4b1949b3015d74be5f06b308396072"
+      },
+      {
+        "width": 1280,
+        "preview": "preview-national-CPS-age-race-1280.png",
+        "preview_sha256": "3bfcd29d78afeaf861622c7e1ac2fac0ef360d4f520af86acb60bf1fe9b7bbe2",
+        "source_file": "national-CPS-age-race.website.png",
+        "source_sha256": "a371bd3d1c209fb0979f60adc45c8a4c704b32827e220de1f646eded9a405ae2"
+      },
+      {
+        "width": 1280,
+        "preview": "preview-national-CES-religion-1280.png",
+        "preview_sha256": "1c71d7c5587cf7536ebeb0df4548c725ba5b97dc2792ba108eceaa090d9086e8",
+        "source_file": "national-CES-religion.website.png",
+        "source_sha256": "b5e0559c052e1f15a7c7c9b14eeb831bd1557d74a5f8a856d377f5cade807fe7"
+      },
+      {
+        "width": 1280,
+        "preview": "preview-precinct-inference-backtest-1280.png",
+        "preview_sha256": "0783b4a6eaf0d2d49ef12396c48e79af8bed6f85361de47c52707e7c2494aaaf",
+        "source_file": "precinct-inference-backtest.website.png",
+        "source_sha256": "76e17f673a633219b18858cc4df7981093a9852614dfbd323ecbe9b76411f669"
+      }
+    ]
+  },
+  "visual": {
+    "status": "passed",
+    "reader_views": [
+      {
+        "width": 390,
+        "sha256": "30215f82da47646df51cd2dde5adaa30b94c861209ff0f4dcf5d358dd8344387",
+        "visually_inspected": true
+      },
+      {
+        "width": 1280,
+        "sha256": "508c8d147359eba377d79bb56847a5ffdc2683320205a85882167448258424d0",
+        "visually_inspected": true
+      }
+    ],
+    "figure_previews": [
+      {
+        "width": 390,
+        "preview": "preview-national-CPS-age-race-390.png",
+        "preview_sha256": "63d689f3ee5000bad004e3f9df210a911881d338c5acb5fd5be5f9139da0e714",
+        "source_file": "national-CPS-age-race-mobile.website.png",
+        "source_sha256": "880458a4474075124d09fe3aa5e97f020dd699eb41ef27d93bd895505195b1f6"
+      },
+      {
+        "width": 390,
+        "preview": "preview-national-CES-religion-390.png",
+        "preview_sha256": "35a5698dd1c96b53e91e6d33dd8afd436325519bfcd3e56d50e4e204544a1e4c",
+        "source_file": "national-CES-religion-mobile.website.png",
+        "source_sha256": "cd0a6d2a3a6da45544c0acd670ba8e60f13b2ebeacc0e6ef7f41a19a58619efc"
+      },
+      {
+        "width": 390,
+        "preview": "preview-precinct-inference-backtest-390.png",
+        "preview_sha256": "16b9ed58f9d6693aca3e7f92dde25c2ac3248ca99e8bb1ce02d297ded0330128",
+        "source_file": "precinct-inference-backtest-mobile.website.png",
+        "source_sha256": "98a2dc048305862853e03e333e7147bd8f4b1949b3015d74be5f06b308396072"
+      },
+      {
+        "width": 1280,
+        "preview": "preview-national-CPS-age-race-1280.png",
+        "preview_sha256": "3bfcd29d78afeaf861622c7e1ac2fac0ef360d4f520af86acb60bf1fe9b7bbe2",
+        "source_file": "national-CPS-age-race.website.png",
+        "source_sha256": "a371bd3d1c209fb0979f60adc45c8a4c704b32827e220de1f646eded9a405ae2"
+      },
+      {
+        "width": 1280,
+        "preview": "preview-national-CES-religion-1280.png",
+        "preview_sha256": "1c71d7c5587cf7536ebeb0df4548c725ba5b97dc2792ba108eceaa090d9086e8",
+        "source_file": "national-CES-religion.website.png",
+        "source_sha256": "b5e0559c052e1f15a7c7c9b14eeb831bd1557d74a5f8a856d377f5cade807fe7"
+      },
+      {
+        "width": 1280,
+        "preview": "preview-precinct-inference-backtest-1280.png",
+        "preview_sha256": "0783b4a6eaf0d2d49ef12396c48e79af8bed6f85361de47c52707e7c2494aaaf",
+        "source_file": "precinct-inference-backtest.website.png",
+        "source_sha256": "76e17f673a633219b18858cc4df7981093a9852614dfbd323ecbe9b76411f669"
+      }
+    ],
+    "all_individual_previews_visually_inspected": true
+  },
+  "tests": {
+    "passed": 16,
+    "subtests_passed": 2
+  },
+  "live_consumer_changed": false,
+  "new_Census_precinct_geographic_join": false,
+  "religion_inferred_from_geography": false,
+  "public_2026_population_estimate_qualified": false
+}

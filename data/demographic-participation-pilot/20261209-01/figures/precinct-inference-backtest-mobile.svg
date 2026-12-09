@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="302.4pt" height="734.4pt" viewBox="0 0 302.4 734.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>Two panels compare county-held-out age and race allocation errors in North Carolina. All methods use the same held-out source subset. Lower errors are better.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>The Margin of Error</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 734.4 
+L 302.4 734.4 
+L 302.4 0 
+L 0 0 
+z
+" style="fill: #f7f5f0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 120.96 313.852075 
+L 284.256 313.852075 
+L 284.256 183.6 
+L 120.96 183.6 
+z
+" style="fill: #f7f5f0"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 120.96 313.852075 
+L 120.96 183.6 
+" clip-path="url(#p192493d6c6)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="120.96" y="325.330435" transform="rotate(-0 120.96 325.330435)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 161.784 313.852075 
+L 161.784 183.6 
+" clip-path="url(#p192493d6c6)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="161.784" y="325.330435" transform="rotate(-0 161.784 325.330435)">5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 202.608 313.852075 
+L 202.608 183.6 
+" clip-path="url(#p192493d6c6)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="202.608" y="325.330435" transform="rotate(-0 202.608 325.330435)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 243.432 313.852075 
+L 243.432 183.6 
+" clip-path="url(#p192493d6c6)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="243.432" y="325.330435" transform="rotate(-0 243.432 325.330435)">15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 284.256 313.852075 
+L 284.256 183.6 
+" clip-path="url(#p192493d6c6)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="284.256" y="325.330435" transform="rotate(-0 284.256 325.330435)">20</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'" transform="translate(147.857063 339.492466)">Mean absolute error</text>
+     <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'" transform="translate(150.342609 351.250169)">(percentage points)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(58.259688 198.789673)">Precinct fit</text>
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(88.542344 210.547377)">alone</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(50.712813 231.352692)">Proportional</text>
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(65.358672 243.110395)">allocation</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: end" x="117.46" y="268.996727" transform="rotate(-0 117.46 268.996727)">Prior + totals</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(46.585 296.47873)">Prior + fitted</text>
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(81.769844 308.236433)">effects</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 120.96 191.740755 
+L 226.14371 191.740755 
+L 226.14371 208.022264 
+L 120.96 208.022264 
+z
+" clip-path="url(#p192493d6c6)" style="fill: #6b6b6b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 120.96 224.303774 
+L 161.922152 224.303774 
+L 161.922152 240.585283 
+L 120.96 240.585283 
+z
+" clip-path="url(#p192493d6c6)" style="fill: #a9a69f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 120.96 256.866792 
+L 148.082025 256.866792 
+L 148.082025 273.148302 
+L 120.96 273.148302 
+z
+" clip-path="url(#p192493d6c6)" style="fill: #3d6f8c"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 120.96 289.429811 
+L 151.792725 289.429811 
+L 151.792725 305.711321 
+L 120.96 305.711321 
+z
+" clip-path="url(#p192493d6c6)" style="fill: #c85a3d"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 120.96 313.852075 
+L 284.256 313.852075 
+" style="fill: none; stroke: #d6d3cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'; text-anchor: start" x="228.59315" y="202.778853" transform="rotate(-0 228.59315 202.778853)">12.9</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'; text-anchor: start" x="164.371592" y="235.341872" transform="rotate(-0 164.371592 235.341872)">5.0</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'; text-anchor: start" x="150.531465" y="267.904891" transform="rotate(-0 150.531465 267.904891)">3.3</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'; text-anchor: start" x="154.242165" y="300.46791" transform="rotate(-0 154.242165 300.46791)">3.8</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="120.96" y="171.6" transform="rotate(-0 120.96 171.6)">Race</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 120.96 528.768 
+L 284.256 528.768 
+L 284.256 398.515925 
+L 120.96 398.515925 
+z
+" style="fill: #f7f5f0"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_15">
+      <path d="M 120.96 528.768 
+L 120.96 398.515925 
+" clip-path="url(#pc0f4c5b2bd)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="120.96" y="540.246359" transform="rotate(-0 120.96 540.246359)">0</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_17">
+      <path d="M 161.784 528.768 
+L 161.784 398.515925 
+" clip-path="url(#pc0f4c5b2bd)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_17">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="161.784" y="540.246359" transform="rotate(-0 161.784 540.246359)">5</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_19">
+      <path d="M 202.608 528.768 
+L 202.608 398.515925 
+" clip-path="url(#pc0f4c5b2bd)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_18">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="202.608" y="540.246359" transform="rotate(-0 202.608 540.246359)">10</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_21">
+      <path d="M 243.432 528.768 
+L 243.432 398.515925 
+" clip-path="url(#pc0f4c5b2bd)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_19">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="243.432" y="540.246359" transform="rotate(-0 243.432 540.246359)">15</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_23">
+      <path d="M 284.256 528.768 
+L 284.256 398.515925 
+" clip-path="url(#pc0f4c5b2bd)" style="fill: none; stroke: #d6d3cc; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_20">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: middle" x="284.256" y="540.246359" transform="rotate(-0 284.256 540.246359)">20</text>
+     </g>
+    </g>
+    <g id="text_21">
+     <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'" transform="translate(147.857063 554.408391)">Mean absolute error</text>
+     <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'" transform="translate(150.342609 566.166094)">(percentage points)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_25"/>
+     <g id="text_22">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(58.259688 413.705598)">Precinct fit</text>
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(88.542344 425.463301)">alone</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_26"/>
+     <g id="text_23">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(50.712813 446.268617)">Proportional</text>
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(65.358672 458.02632)">allocation</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_27"/>
+     <g id="text_24">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'; text-anchor: end" x="117.46" y="483.912651" transform="rotate(-0 117.46 483.912651)">Prior + totals</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_28"/>
+     <g id="text_25">
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(46.585 511.394655)">Prior + fitted</text>
+      <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(81.769844 523.152358)">effects</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 120.96 406.656679 
+L 261.231879 406.656679 
+L 261.231879 422.938189 
+L 120.96 422.938189 
+z
+" clip-path="url(#pc0f4c5b2bd)" style="fill: #6b6b6b"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 120.96 439.219698 
+L 193.322301 439.219698 
+L 193.322301 455.501208 
+L 120.96 455.501208 
+z
+" clip-path="url(#pc0f4c5b2bd)" style="fill: #a9a69f"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 120.96 471.782717 
+L 153.983729 471.782717 
+L 153.983729 488.064226 
+L 120.96 488.064226 
+z
+" clip-path="url(#pc0f4c5b2bd)" style="fill: #3d6f8c"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 120.96 504.345736 
+L 157.501511 504.345736 
+L 157.501511 520.627245 
+L 120.96 520.627245 
+z
+" clip-path="url(#pc0f4c5b2bd)" style="fill: #c85a3d"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 120.96 528.768 
+L 284.256 528.768 
+" style="fill: none; stroke: #d6d3cc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_26">
+    <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'; text-anchor: start" x="263.681319" y="417.694778" transform="rotate(-0 263.681319 417.694778)">17.2</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'; text-anchor: start" x="195.771741" y="450.257797" transform="rotate(-0 195.771741 450.257797)">8.9</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'; text-anchor: start" x="156.433169" y="482.820815" transform="rotate(-0 156.433169 482.820815)">4.0</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #1a1a1a; font: 10.5px 'DejaVu Serif'; text-anchor: start" x="159.950951" y="515.383834" transform="rotate(-0 159.950951 515.383834)">4.5</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #1a1a1a; font: 12px 'DejaVu Serif'; text-anchor: start" x="120.96" y="386.515925" transform="rotate(-0 120.96 386.515925)">Age</text>
+   </g>
+  </g>
+  <g id="text_31">
+   <text style="fill: #1a1a1a; font: 700 17px 'DejaVu Serif'" transform="translate(13.608 42.293344)">Testing precinct</text>
+   <text style="fill: #1a1a1a; font: 700 17px 'DejaVu Serif'" transform="translate(13.608 61.571344)">inference</text>
+  </g>
+  <g id="text_32">
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 88.762359)">North Carolina, 2024. Five county</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 100.669359)">holdouts; hidden group outcomes checked</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 112.576359)">afterward.</text>
+  </g>
+  <g id="text_33">
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 611.554922)">Only reconciled registered-voter source</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 623.461922)">partitions are included. Current aggregate</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 635.368922)">totals are supplied to every allocation.</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 647.275922)">The prior uses 2022 data. The combined</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 659.033625)">model uses prespecified ridge strength 1;</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 670.940625)">other strengths remain in the full results.</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 682.847625)">This is conditional allocation accuracy in</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 694.754625)">one state, not independent 2026 turnout</text>
+   <text style="fill: #6b6b6b; font: 10.5px 'DejaVu Serif'" transform="translate(13.608 706.512328)">validation.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p192493d6c6">
+   <rect x="120.96" y="183.6" width="163.296" height="130.252075"/>
+  </clipPath>
+  <clipPath id="pc0f4c5b2bd">
+   <rect x="120.96" y="398.515925" width="163.296" height="130.252075"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "archive": {
+    "bytes": 26128554,
+    "sha256": "75f31c29a3bc616fd4a809a58351ffdf691dce051ee2ce8cc3bd98c126affd66"
+  },
+  "members": 86,
+  "numerical_runtime": {
+    "implementation": "cpython",
+    "machine": "arm64",
+    "numpy": "2.5.4",
+    "python_major_minor": [
+      3,
+      12
+    ]
+  },
+  "outputs": 20,
+  "status": "complete_research_packet"
+}
