@@ -99,6 +99,46 @@ def baseline(monkeypatch):
             "current.json.gz": totals.compressed(current), "other-file": b"unchanged"}
 
 
+def test_alabama_official_control_is_a_separate_statewide_observation_and_retains_on_failure(monkeypatch):
+    al = totals.alabama
+    lines = ["General Election - November 3, 2026", "Official Total Ballots Cast",
+             "County Voters Ballots Cast Ballots Ballots Ballots Registered Voters Total Ballots",
+             *(f"{name.replace('_', ' ')} 100 10 0 0 2 10.00% 20.00%" for name in al.COUNTIES),
+             "Total 6700 670 0 0 134 10.00% 20.00%"]
+    source = {"url": al.ROOT + "2026-11/2026GeneralElectionTotalBallotsCast.pdf",
+              "bytes": 1234, "sha256": "a" * 64}
+    entry = {"status": "reported", "source": {"url": al.INDEX, "bytes": 2345, "sha256": "b" * 64},
+             "data": {"control_report": source, "complete_native_query": al.control_rows(lines, 2026),
+                      "native_lines": lines}}
+    snap = {"granular_sources": {al.CURRENT_CONTROL: entry}}
+    files = baseline(monkeypatch)
+    shard = {"contract": "participation.count_snapshot.v1", "state_code": "AL", "year": 2026,
+             "records": [], "views": {"official": {"counties": [], "precincts": []}}}
+    files["states/AL.json.gz"] = totals.compressed(shard)
+    index = json.loads(files["index.json"])
+    index["states"]["AL"] = {"file": "states/AL.json.gz", "records": 0, **pin(files["states/AL.json.gz"])}
+    index["coverage"]["AL"] = {}
+    files["index.json"] = encoded(index)
+    out, changes = totals.project(files, snap)
+    rows = json.loads(gzip.decompress(out["states/AL.json.gz"]))["records"]
+    observed, = rows
+    assert observed["count"]["value"] == 670
+    assert observed["denominator"]["value"] == 6700
+    assert observed["view"]["denominator_basis"] == "native_registered_voters_same_alabama_report"
+    assert observed["source"]["url"] == source["url"]
+    assert observed["view"]["source_update_label"] is None
+    assert "UF benchmark" in " ".join(observed["quality"]["notes"])
+    assert out["other-file"] == files["other-file"]
+    assert out["states/WY.json.gz"] == files["states/WY.json.gz"]
+    retained, _ = totals.project(out, {"granular_sources": {}})
+    kept, = json.loads(gzip.decompress(retained["states/AL.json.gz"]))["records"]
+    assert kept["count"] == observed["count"] and kept["view"]["status"] == "retained_after_failure"
+    assert kept["source_clock"] == observed["source_clock"]
+    entry["data"]["complete_native_query"]["TOTAL"][1] += 1
+    with pytest.raises(ValueError, match="Alabama statewide control differs"):
+        totals.project(files, snap)
+
+
 def row(files):
     return json.loads(gzip.decompress(files["states/WY.json.gz"]))["records"][-1]
 

@@ -10,6 +10,7 @@ from datetime import datetime
 from decimal import Decimal, ROUND_HALF_UP
 
 from scripts import massachusetts_ballot_canvass as ma
+from scripts import alabama_precinct_history as alabama
 from scripts import protected_official_wyoming, results_minnesota_turnout as mn
 from scripts import results_alaska_turnout as alaska
 from scripts import results_indiana_turnout as indiana
@@ -92,6 +93,8 @@ ID_VECTORS = {
 PROFILES = {
     "AK": {"state": "Alaska", "source_id": "ak-doe-statewide-voters-cast-20261103",
            "feed": alaska.FEED, "url": alaska.REPORT},
+    "AL": {"state": "Alabama", "source_id": "al-sos-official-statewide-ballots-20261103",
+           "feed": alabama.CURRENT_CONTROL, "url": alabama.INDEX},
     "AR": {"state": "Arkansas", "source_id": "ar-sos-statewide-ballots-cast-20261103",
            "feed": AR_FEED, "url": AR_SOURCE["url"]},
     "AZ": {"state": "Arizona", "source_id": "az-sos-county-ballots-20261103",
@@ -227,6 +230,8 @@ def observation(code, summary, retained=False):
     profile = PROFILES[code]
     if code == "AK":
         return alaska_observation(summary, retained)
+    if code == "AL":
+        return alabama_observation(summary, retained)
     if code == "AR":
         return arkansas_observation(summary, retained)
     if code == "CT":
@@ -960,6 +965,38 @@ def hawaii_observation(summary, retained):
     })
 
 
+def alabama_summary(snapshot):
+    entry = snapshot.get("granular_sources", {}).get(alabama.CURRENT_CONTROL, {})
+    if entry.get("status") != "reported":
+        return None
+    require(entry["source"]["url"] == alabama.INDEX,
+            "Alabama ballot control is not bound to its official index")
+    data = entry["data"]
+    return {"contract": CONTRACT, "source": data["control_report"], "index": entry["source"],
+            "query": data["complete_native_query"], "native_lines": data["native_lines"]}
+
+
+def alabama_observation(summary, retained):
+    source, index = summary["source"], summary["index"]
+    require(summary["contract"] == CONTRACT and index["url"] == alabama.INDEX
+            and re.fullmatch(alabama.CURRENT_CONTROL_ROUTE, source["url"])
+            and all(type(receipt["bytes"]) is int and receipt["bytes"] > 0
+                    and re.fullmatch(r"[a-f0-9]{64}", receipt["sha256"]) for receipt in (source, index)),
+            "Alabama turnout report or official index receipt changed")
+    controls = alabama.control_rows(summary["native_lines"], 2026)
+    require(controls == summary["query"], "Alabama statewide control differs from its native query")
+    registered, ballots, absentee = controls["TOTAL"]
+    total_line, = [line for line in summary["native_lines"] if line.startswith("Total ")]
+    notes = ["The printed statewide ballot, registration and absentee totals agree with all 67 county rows.",
+             "This is the same-report registered-voter fraction, not VAP, VEP or a demographic turnout rate.",
+             "The official county-control report remains separate from precinct workbook sums and the UF benchmark; discrepancies are not allocated.",
+             "The report says Official, but no independent certification or native count-update clock is inferred."]
+    return archive_observation(
+        "AL", summary, retained, ballots, registered, "Total Ballots Cast", "Registered Voters",
+        "native_registered_voters_same_alabama_report", "Official Total Ballots Cast", notes,
+        total_line.split()[-2], None, "TOTAL")
+
+
 def archive_report_summary(snapshot, code):
     profile = PROFILES[code]
     entry = snapshot.get("granular_sources", {}).get(profile["feed"], {})
@@ -1498,7 +1535,7 @@ def project(files, snapshot, nc_retained_original=None, ohio_retained_original=N
             "Wrong statewide ballot count input contract")
     changes = []
     feeds = snapshot.get("congress", {}).get("official_candidate_evidence", {})
-    statewide_sources = {"AK": alaska_summary, "AZ": arizona_summary, "HI": hawaii_summary, "MA": massachusetts_summary,
+    statewide_sources = {"AK": alaska_summary, "AL": alabama_summary, "AZ": arizona_summary, "HI": hawaii_summary, "MA": massachusetts_summary,
                          "IN": indiana_summary, "MN": minnesota_summary,
                          "VT": vermont_summary}
     for code, profile in PROFILES.items():
