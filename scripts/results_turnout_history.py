@@ -269,6 +269,7 @@ def archive_link(body, url, pattern, *, label=None):
             self.links = set()
             self.active = None
             self.text = []
+            self.images = []
 
         def handle_starttag(self, tag, attrs):
             if tag == "a" and (href := dict(attrs).get("href")):
@@ -280,6 +281,9 @@ def archive_link(body, url, pattern, *, label=None):
                     return
                 self.active = target
                 self.text = []
+                self.images = []
+            elif tag == "img" and self.active is not None:
+                self.images.append(dict(attrs).get("alt", ""))
 
         def handle_data(self, data):
             if self.active is not None and label is not None:
@@ -288,7 +292,8 @@ def archive_link(body, url, pattern, *, label=None):
         def handle_endtag(self, tag):
             if tag != "a" or self.active is None:
                 return
-            if re.fullmatch(label, " ".join("".join(self.text).split()), re.I):
+            text = " ".join("".join(self.text).split()) or " ".join(" ".join(self.images).split())
+            if re.fullmatch(label, text, re.I):
                 self.links.add(self.active)
             self.active = None
 

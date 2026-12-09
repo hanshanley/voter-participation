@@ -353,7 +353,9 @@ def control_rows(lines, year):
         if not match:
             continue
         registration, ballots, _, _, absentee = [int(value.replace(",", "")) for value in match[2].split()]
-        values.append((match[1], registration, ballots, absentee))
+        # The 2026 report prints "Tucsaloosa"; native_lines retain that spelling.
+        name = "Tuscaloosa" if year == 2026 and county_key(match[1]) == "TUCSALOOSA" else match[1]
+        values.append((name, registration, ballots, absentee))
     return validate_controls(values)
 
 
@@ -438,7 +440,8 @@ def collect(collector, feed, *, reuse_checked_week=False):
 def discover_control(index):
     from scripts.results_turnout_history import archive_link
 
-    return archive_link(index, INDEX, CURRENT_CONTROL_ROUTE, label="Total Ballots Cast - General Election")
+    return archive_link(index, INDEX, CURRENT_CONTROL_ROUTE,
+                        label=r"Total Ballots Cast - General Election(?: PDF)?")
 
 
 def exports(entries):

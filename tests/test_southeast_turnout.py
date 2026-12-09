@@ -122,6 +122,30 @@ def test_current_alabama_control_discovery_requires_a_unique_general_report():
         precinct.discover_control((report + report.replace("2026-12", "2027-01")).encode())
 
 
+def test_current_alabama_control_accepts_image_only_download_labels_not_other_elections():
+    path = "/sites/default/files/election-data/2026-11/2026GeneralElectionTotalBallotsCast.pdf"
+    report = f'<a href="{path}">\n<img alt="Total Ballots Cast - General Election PDF" />\n</a>'
+    assert precinct.discover_control(report.encode()) == "https://www.sos.alabama.gov" + path
+    assert precinct.discover_control(report.replace("General Election PDF", "Primary Election PDF").encode()) is None
+    assert precinct.discover_control(report.replace("2026", "2024").encode()) is None
+    assert precinct.discover_control(report.replace('alt="', 'title="').encode()) is None
+    with pytest.raises(ValueError, match="Ambiguous"):
+        precinct.discover_control((report + report.replace("2026-11", "2026-12")).encode())
+
+
+def test_current_alabama_native_county_typo_is_explicit_and_does_not_hide_duplicates():
+    lines = ["General Election - November 3, 2026", "Official Total Ballots Cast",
+             "County Voters Ballots Cast Ballots Ballots Ballots Registered Voters Total Ballots",
+             *(f"{name.replace('_', ' ')} 100 10 0 0 2 10.00% 20.00%" for name in se.COUNTIES),
+             "Total 6700 670 0 0 134 10.00% 20.00%"]
+    native = [line.replace("TUSCALOOSA", "Tucsaloosa") for line in lines]
+    assert precinct.control_rows(native, 2026) == precinct.control_rows(lines, 2026)
+    with pytest.raises(ValueError, match="Unexpected Alabama control county"):
+        precinct.control_rows(native + ["Tuscaloosa 100 10 0 0 2 10.00% 20.00%"], 2026)
+    with pytest.raises(ValueError, match="Unexpected Alabama control county"):
+        precinct.control_rows([line.replace("November 3, 2026", "November 5, 2024") for line in native], 2024)
+
+
 def test_legacy_alabama_tall_sheet_keeps_printed_control_separate():
     rows = [
         ("Precinct", "Registered Voters", "Ballots Cast", "Voter Turnout"),
