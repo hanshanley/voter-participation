@@ -1,0 +1,122 @@
+{
+  "README.txt": {
+    "bytes": 2017,
+    "sha256": "7a7f6426a2a6fe50d3ac5cfe415e211873b6f49a5d7845e85f5e11d9349f843d"
+  },
+  "inputs/AL-current-shard.json.gz": {
+    "bytes": 346557,
+    "sha256": "c8e96fe884b8b99831bb0dfd332d32f83ced5ebe243b5f170ae82a2d6a4004b4"
+  },
+  "inputs/AL-index.html": {
+    "bytes": 219675,
+    "sha256": "52ec6765a12bea7e9fef8709fc4705ca803596e1c6eef0e0cdaa66f25b3d0b41"
+  },
+  "inputs/AL-official-total-ballots.pdf": {
+    "bytes": 296656,
+    "sha256": "7111defe01a5dec63158aa2d8d6fda1d32c4d08ec2781998359c32b4c79a0918"
+  },
+  "inputs/AL-precinct-archive.zip": {
+    "bytes": 1032122,
+    "sha256": "fd67927fa84cafb03f5994faf5977a6508b2eba4f6a089c187d68fe2dfdb8288"
+  },
+  "inputs/AL-previous-shard.json.gz": {
+    "bytes": 342510,
+    "sha256": "3117042062e36a2cb0a72288b5100d1c9bcb79196c4af2aca28235e5a1a24479"
+  },
+  "inputs/AL-source-receipts.json": {
+    "bytes": 691,
+    "sha256": "3c1c63b72f8aa55fb66b5231a02b290fa6e8c8525a6beee40540c60e406fd257"
+  },
+  "inputs/current-UF-native-query.json": {
+    "bytes": 75265,
+    "sha256": "f2dcf54bb6f3973b382453401b9acb0c550678a64c6542660d85ab808826abc1"
+  },
+  "inputs/current-UF-original.csv": {
+    "bytes": 8403,
+    "sha256": "bf6d11caed1f72f24b8ab4c98f9cb99b93960b2bc1b9685dd3b129526f2bb473"
+  },
+  "inputs/current-UF-turnout.json": {
+    "bytes": 56808,
+    "sha256": "a0142be59166e30618019e448fe8f7b484a287c45d4da024862ccca0887f8684"
+  },
+  "inputs/current-congressional.json.gz": {
+    "bytes": 701568,
+    "sha256": "950f5329ca8fc592ceb6d119049a426271dfe2418c48e2681ba78c53957c15c7"
+  },
+  "inputs/current-model.json": {
+    "bytes": 161810,
+    "sha256": "24aa724c06a9f435307d55a2e36c4b0f32e1bf3749db4f66fb02089ad3964827"
+  },
+  "inputs/current-runtime.json": {
+    "bytes": 213617,
+    "sha256": "5dad157535c48a4a98c4d02c85c935c0bfe4fac856b06a962212368d1158c4dd"
+  },
+  "inputs/current-source-pointer.json": {
+    "bytes": 3385,
+    "sha256": "130a53d031321e9c1a113815d93d2849336dcd1ac1772e083a6e508b8832463e"
+  },
+  "inputs/current-source-status.csv": {
+    "bytes": 209212,
+    "sha256": "f6d869bcf75449350ee4eb8d47ad512adaf696f547c8f6047a4febebfddb714c"
+  },
+  "inputs/previous-UF-2026.csv": {
+    "bytes": 8318,
+    "sha256": "b4af2c14149b3b0fd0cc267aa0dc7d93937f74fe0b69fb44ce252df5256ab4b4"
+  },
+  "inputs/previous-congressional.json.gz": {
+    "bytes": 702633,
+    "sha256": "3f521d00fba493d64331e7e9158ddd237fbc6f1bf4e02c9f0492e169387d9bd4"
+  },
+  "inputs/previous-model.json": {
+    "bytes": 161704,
+    "sha256": "94c663a9047d2599eb20b022014eddfb4d4f7e271e4055649bb4a2a1e6ed3798"
+  },
+  "outputs/complete-50-state-update-audit.csv": {
+    "bytes": 21421,
+    "sha256": "8bbb16148eef839609e8e2e918062290c4cb21b0fc119c40b01c8d7707d81e70"
+  },
+  "outputs/complete-52-jurisdiction-turnout-audit.csv": {
+    "bytes": 3317,
+    "sha256": "4f1a3641468b70ee2fd498c815470c1c436b91ef388472f24c77b6a829bc7190"
+  },
+  "outputs/complete-68-Alabama-county-controls.csv": {
+    "bytes": 28826,
+    "sha256": "906b5e48f2928c417d7165ce131de2038204965ac8e9efab95c4511e57ad8050"
+  },
+  "outputs/complete-Alabama-reporting-unit-reconciliations.csv": {
+    "bytes": 952850,
+    "sha256": "f8f68d28ac776ab0284e2048efc636d1b9c9b0af57c8bcfecfe440ec0804eeff"
+  },
+  "outputs/complete-Alabama-statewide-observations.csv": {
+    "bytes": 690,
+    "sha256": "13adc9d042c3f0f2cb0dede30a711724631f884f89452a39abcba6db795b2623"
+  },
+  "outputs/complete-congressional-source-decisions.csv": {
+    "bytes": 81958,
+    "sha256": "079517322e601c253ac6054190f146799ff81fdac08903097466492ebce0e487"
+  },
+  "outputs/complete-source-decisions.csv": {
+    "bytes": 209212,
+    "sha256": "f6d869bcf75449350ee4eb8d47ad512adaf696f547c8f6047a4febebfddb714c"
+  },
+  "outputs/summary.json": {
+    "bytes": 1287,
+    "sha256": "3e7ebbdf00f5767487c91fdc4de10b8a8cc241693c2c8c9f41b087939a68eab3"
+  },
+  "reproduce.py": {
+    "bytes": 10457,
+    "sha256": "31b9bdef1edba7617d6403a0a2262013d3c1279490a30e6bfbd310aced3e5234"
+  },
+  "scripts/alabama_precinct_history.py": {
+    "bytes": 30118,
+    "sha256": "9c7080860c7314772a8f10fd7be3d5f32fe6b55956f74f017cab97fdeabbf0ed"
+  },
+  "scripts/participation_intake/contract.py": {
+    "bytes": 14198,
+    "sha256": "cdf70ffcc9aed0b585e165e9ef9a9f40337d1538ef127031e61c7928b095154f"
+  },
+  "scripts/southeast_turnout.py": {
+    "bytes": 16710,
+    "sha256": "8e8f783c85bf4e0fdfd7f2a39405a20b8115c4227050bc27adeb36b06c2f5899"
+  }
+}

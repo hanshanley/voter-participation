@@ -1,0 +1,3 @@
+ballots,denominator_basis,measure,observation_id,registered,source_url,superseded_by_observation_id
+1693621,registered_voters_source_definition,"Reported ballots (previously reviewed export label, not a new native qualification)",75b888dec3e32bc1c0be232ab06b65d8,3852947,https://raw.githubusercontent.com/hanshanley/margin_of_error/dc81c095cec959910c6dfb82da8c9184d7a993f9/public/participation-current/20261104T220424Z/snapshot.json,4a8c696988222115208dd8e556fbf9e9
+1694318,native_registered_voters_same_alabama_report,Total Ballots Cast,4a8c696988222115208dd8e556fbf9e9,3854588,https://www.sos.alabama.gov/sites/default/files/election-data/2026-11/2026GeneralElectionTotalBallotsCast.pdf,

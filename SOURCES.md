@@ -1,5 +1,32 @@
 # Voter-participation source ledger
 
+## December 9: updated voting inputs checked and missed official turnout admitted
+
+The [complete update audit](data/participation-access/20261209-voting-refresh-01/)
+compares every state with the November 27 published snapshot. House totals changed in
+**21 states**; the UF turnout file changed in **10 jurisdictions plus the separate U.S. row**.
+The latest advertised UF edition remains v0.3; its December 8 HTTP edition is an input
+edition, not a native count-update clock. Directly fetched bytes match the accepted source.
+All 50 conditional models use the accepted whole-state House and declared UF ballot/VEP
+inputs. Six selected House contests remain dated last-good data because of candidate-inventory
+or native-clock conflicts; the superseded Alaska pending round is not another missing seat.
+
+Fixed image-only download discovery for Alabama's official 2026 ballot-control report,
+and explicitly bound its printed "Tucsaloosa" spelling to Tuscaloosa without altering the
+original PDF/text. All 67 counties reconcile to **1,694,318 ballots**, **3,854,588 registered**
+and **54,107 absentee**. The official administrative state display replaces the reviewed
+election-night total of 1,693,621 (+697); its original observation remains in the complete
+query set, marked superseded. The same-report registered-voter fraction is not VEP or a
+demographic turnout rate. The distinct UF Alabama benchmark remains 1,700,000; no silent
+model recalibration or coefficient refit is introduced.
+
+The complete 2,071-unit precinct archive remains separate: Tallapoosa exceeds its official
+county control by 300 ballots, also affecting the state archive sum. These discrepancies
+stay explicit, not distributed to precincts or groups. The update packet contains every
+state/turnout/source decision, all 68 county controls, all reporting-unit reconciliations,
+the actual original PDF/ZIP, code, checksums and byte-identical extracted audit replay.
+This release adds no independently validated demographic completed-turnout estimates.
+
 ## November 27: whole-state House transition estimates for all 50 states
 
 The [complete all-state model](data/statewide-house-transitions/20261127-01/) conditions

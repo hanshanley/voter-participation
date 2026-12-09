@@ -1,0 +1,192 @@
+{
+  "contract": "participation.voting_source_update_delivery.v1",
+  "status": "verified_live",
+  "website": "https://www.themarginoferror.com/voter-participation/",
+  "scientific_producer_commit": "e4bea56bf9bc522d0d72810896282d8bef0e5574",
+  "website_commit": "626911f71e6c4b74e16a38fc31385b572ffd6b1a",
+  "source_collector_run": 48331607055,
+  "publisher_run": 48337629773,
+  "pages_run": 48333395389,
+  "credential_guard_run": 48333395364,
+  "source_version": "a41a5657743b6d5005bf0e67651cd1de03c6fecd171ae29bfd915054d5e45f38",
+  "source_checked_at": "2026-12-09T15:27:10.569657+00:00",
+  "runtime_version": "35ea27fd566c56c1ef179b77fce762d188f532aa2fb7f4d9b815ecbd1cc2bdce",
+  "model_version": "74508d5fcde870d1e8d5318a057546cf3aa80d971d9d747884d8d4c52692771f",
+  "findings": {
+    "alabama_absentee": 54107,
+    "alabama_administrative_ballot_revision": 697,
+    "alabama_ballots": 1694318,
+    "alabama_county_controls": 67,
+    "alabama_election_night_ballots": 1693621,
+    "alabama_official_minus_UF_benchmark": -5682,
+    "alabama_precinct_archive_minus_official_control": 300,
+    "alabama_registered": 3854588,
+    "alabama_reporting_units": 2071,
+    "alabama_unreconciled_counties": [
+      "TALLAPOOSA"
+    ],
+    "all_50_model_endpoints_match_accepted_House_and_turnout_inputs": true,
+    "behavioral_models_refitted": false,
+    "contract": "participation.voting_source_update_audit.v1",
+    "direct_official_Alabama_and_UF_benchmarks_remain_distinct": true,
+    "house_states_with_count_revisions": 21,
+    "individual_histories_identified": false,
+    "national_turnout_estimate": 122819744,
+    "old_Alabama_administrative_observation_retained": true,
+    "retained_selected_contest_decisions": [
+      "npr:house:AZ:5:regular:general:not_ranked",
+      "npr:house:AZ:7:regular:general:not_ranked",
+      "npr:house:AZ:8:regular:general:not_ranked",
+      "npr:house:MA:2:regular:general:not_ranked",
+      "npr:house:MA:5:regular:general:not_ranked",
+      "npr:house:MA:7:regular:general:not_ranked"
+    ],
+    "states": 50,
+    "turnout_jurisdictions": 52,
+    "turnout_jurisdictions_with_revisions": 11
+  },
+  "complete_update_audit": {
+    "status": "passed",
+    "archive_bytes": 3615028,
+    "archive_sha256": "dbe4d138164e08f72258db764a80cd063573f1a104f8cb04a9089c51fd503551",
+    "members": 31,
+    "reproduced_complete_outputs": 8,
+    "literal_extracted_replay_byte_identical": true
+  },
+  "complete_source_download": {
+    "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/64193eaec419a2e9538cd5302cd3ca6e21348436/snapshots/a41a5657743b6d5005bf0e67651cd1de03c6fecd171ae29bfd915054d5e45f38/complete-results.zip",
+    "bytes": 75976478,
+    "sha256": "a6f9fe580b732f456a3cc7ef5358401dc24895cb524ff9d9865d72208dfcb1ba"
+  },
+  "complete_current_runtime": {
+    "status": "passed",
+    "runtime_version": "35ea27fd566c56c1ef179b77fce762d188f532aa2fb7f4d9b815ecbd1cc2bdce",
+    "complete_download": {
+      "bytes": 393179113,
+      "immutable": true,
+      "media_type": "application/zip",
+      "sha256": "7c964c3e09e2ef25f19c7d2f91a01558ce25f95fb20d6c324578af724074e102",
+      "url": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-35ea27fd566c56c1ef179b77fce762d188f532aa2fb7f4d9b815ecbd1cc2bdce/complete-analysis.zip",
+      "verified_anonymously": true
+    },
+    "all_packet_members_verified": 643,
+    "literal_extracted_replay": {
+      "complete_outputs": 320,
+      "external_operations_blocked": true,
+      "network_requests": 0,
+      "passed": true
+    },
+    "complete_Alabama_administrative_query_sets": [
+      "queries/model-queries/release/participation-administrative.csv.gz"
+    ],
+    "older_administrative_observation_retained_and_superseded": true
+  },
+  "public_updated_queries": {
+    "status": "passed",
+    "public_files": {
+      "release/participation-administrative.csv.gz": {
+        "bytes": 1530643,
+        "sha256": "29ba48efa5fcb98c4ca4046d1f87c1290930a9ea5405e50556062d2a8e735053",
+        "current_Alabama_rows": 1331
+      },
+      "release/participation-al-precinct-ballot-county-controls.csv.gz": {
+        "bytes": 9319,
+        "sha256": "2cbe4883b8c732ae2b669e3744caed841ba25817618de4fb4a95e5a83300e8b1",
+        "current_Alabama_rows": 68
+      },
+      "release/participation-al-precinct-ballot-archives.csv.gz": {
+        "bytes": 352720,
+        "sha256": "a7bb08b31a024ccf0066f7a7c7e1f82327bb4cb64ee289a3abd682f2b9b773fb",
+        "current_Alabama_rows": 2071
+      }
+    }
+  },
+  "live_models": {
+    "status": "passed",
+    "base": "https://www.themarginoferror.com",
+    "results": [
+      {
+        "width": 320,
+        "state_selections": 200,
+        "exact_map_values": 200,
+        "both_contributions_and_ranges": true,
+        "legacy_restoration": true,
+        "automatic": "true",
+        "version": "74508d5fcde870d1e8d5318a057546cf3aa80d971d9d747884d8d4c52692771f"
+      },
+      {
+        "width": 390,
+        "state_selections": 200,
+        "exact_map_values": 200,
+        "both_contributions_and_ranges": true,
+        "legacy_restoration": true,
+        "automatic": "true",
+        "version": "74508d5fcde870d1e8d5318a057546cf3aa80d971d9d747884d8d4c52692771f"
+      },
+      {
+        "width": 768,
+        "state_selections": 200,
+        "exact_map_values": 200,
+        "both_contributions_and_ranges": true,
+        "legacy_restoration": true,
+        "automatic": "true",
+        "version": "74508d5fcde870d1e8d5318a057546cf3aa80d971d9d747884d8d4c52692771f"
+      },
+      {
+        "width": 1280,
+        "state_selections": 200,
+        "exact_map_values": 200,
+        "both_contributions_and_ranges": true,
+        "legacy_restoration": true,
+        "automatic": "true",
+        "version": "74508d5fcde870d1e8d5318a057546cf3aa80d971d9d747884d8d4c52692771f"
+      }
+    ],
+    "nojs_all_50_states": true,
+    "unavailable_models_not_zero_filled": true,
+    "rejected_input_frame_not_retained_as_current": true
+  },
+  "live_administrative": {
+    "status": "passed",
+    "cases": [
+      {
+        "width": 390,
+        "official_ballots": 1694318,
+        "registered": 3854588,
+        "uf_benchmark_separate": 1700000,
+        "native_count_clock_not_invented": true,
+        "source_discrepancies_preserved": true
+      },
+      {
+        "width": 1280,
+        "official_ballots": 1694318,
+        "registered": 3854588,
+        "uf_benchmark_separate": 1700000,
+        "native_count_clock_not_invented": true,
+        "source_discrepancies_preserved": true
+      }
+    ],
+    "expected_runtime": "35ea27fd566c56c1ef179b77fce762d188f532aa2fb7f4d9b815ecbd1cc2bdce"
+  },
+  "actual_live_images": [
+    {
+      "width": 390,
+      "sha256": "6fbbfaf273ee4508956ef55b8ee8d1fd82af65a14c620d73d57735bc85fc5231",
+      "visually_inspected": true
+    },
+    {
+      "width": 1280,
+      "sha256": "920edfb2f5bb3a3e897ba6ce9f9260e907a68b139c1e9fd8ee791b578b9a9341",
+      "visually_inspected": true
+    }
+  ],
+  "tests": {
+    "focused_adapter_and_intake": 146,
+    "focused_statewide_and_supported_release": 71,
+    "hosted_intake_suite_passed": 1631,
+    "hosted_subtests_passed": 55
+  },
+  "source_models_refitted": false,
+  "new_geographic_joins": false,
+  "independently_validated_demographic_completed_turnout_added": false
+}

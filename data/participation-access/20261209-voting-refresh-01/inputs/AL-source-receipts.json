@@ -1,0 +1,17 @@
+{
+  "index": {
+    "url": "https://www.sos.alabama.gov/alabama-votes/voter/election-data",
+    "bytes": 219675,
+    "sha256": "52ec6765a12bea7e9fef8709fc4705ca803596e1c6eef0e0cdaa66f25b3d0b41"
+  },
+  "control": {
+    "url": "https://www.sos.alabama.gov/sites/default/files/election-data/2026-11/2026GeneralElectionTotalBallotsCast.pdf",
+    "bytes": 296656,
+    "sha256": "7111defe01a5dec63158aa2d8d6fda1d32c4d08ec2781998359c32b4c79a0918"
+  },
+  "archive": {
+    "bytes": 1032122,
+    "sha256": "fd67927fa84cafb03f5994faf5977a6508b2eba4f6a089c187d68fe2dfdb8288",
+    "url": "https://www.sos.alabama.gov/sites/default/files/election-data/2026-11/2026GeneralElectionPrecinctResults.zip"
+  }
+}

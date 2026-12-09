@@ -1,5 +1,21 @@
 # Remaining work: participation and election-transition estimates
 
+## December 9: newer inputs included; genuine source conflicts remain explicit
+
+The [complete current update audit](data/participation-access/20261209-voting-refresh-01/)
+verifies all 50 states' House/turnout model inputs and admits the official Alabama ballot
+control that image-only link discovery missed. The live administrative statewide observation
+now reports 1,694,318 ballots, with its own registration denominator and preserved election-night
+predecessor. The UF benchmark remains a separately labeled estimate, not the same source.
+
+Remaining source issues are substantive, not hidden zeros: the Alabama precinct archive is
+300 ballots above the official control in Tallapoosa; three Arizona congressional inventories
+and three Massachusetts source-clock revisions retain their explicitly dated last-good counts.
+Unsupported or access-stopped archive sources are not represented as newly verified. New House
+returns and state ballot controls do not independently validate demographic turnout or identify
+who switched or stayed home. Existing reference, stage, source and demographic support gates
+are preserved; no new local geographic allocation or private respondent export is introduced.
+
 ## November 27: all-state conditional House comparisons
 
 A [separate six-category model](data/statewide-house-transitions/20261127-01/) now provides

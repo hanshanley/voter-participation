@@ -1,0 +1,33 @@
+{
+  "alabama_absentee": 54107,
+  "alabama_administrative_ballot_revision": 697,
+  "alabama_ballots": 1694318,
+  "alabama_county_controls": 67,
+  "alabama_election_night_ballots": 1693621,
+  "alabama_official_minus_UF_benchmark": -5682,
+  "alabama_precinct_archive_minus_official_control": 300,
+  "alabama_registered": 3854588,
+  "alabama_reporting_units": 2071,
+  "alabama_unreconciled_counties": [
+    "TALLAPOOSA"
+  ],
+  "all_50_model_endpoints_match_accepted_House_and_turnout_inputs": true,
+  "behavioral_models_refitted": false,
+  "contract": "participation.voting_source_update_audit.v1",
+  "direct_official_Alabama_and_UF_benchmarks_remain_distinct": true,
+  "house_states_with_count_revisions": 21,
+  "individual_histories_identified": false,
+  "national_turnout_estimate": 122819744,
+  "old_Alabama_administrative_observation_retained": true,
+  "retained_selected_contest_decisions": [
+    "npr:house:AZ:5:regular:general:not_ranked",
+    "npr:house:AZ:7:regular:general:not_ranked",
+    "npr:house:AZ:8:regular:general:not_ranked",
+    "npr:house:MA:2:regular:general:not_ranked",
+    "npr:house:MA:5:regular:general:not_ranked",
+    "npr:house:MA:7:regular:general:not_ranked"
+  ],
+  "states": 50,
+  "turnout_jurisdictions": 52,
+  "turnout_jurisdictions_with_revisions": 11
+}
