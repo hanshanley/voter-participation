@@ -1,5 +1,28 @@
 # Remaining work: participation and election-transition estimates
 
+## December 9 follow-up: new direct evidence recovered; current population gaps remain
+
+The [additional-evidence reader and complete queries](data/demographic-participation-evidence/20261209-02/)
+now include matched 2026 NC administrative group counts and registration stocks across
+100 counties and their native precinct labels. This closes a real input/integration gap;
+it is not a nationwide registered-demographic file or a newly approved precinct map.
+Native source dates, age-label ambiguity, the older ballot-counter difference and the
+separate absentee/history difference remain explicit. No history absence is called staying home.
+
+Direct CES state/religion cells and current SSRS religious-composition questions improve
+the research evidence. They do not resolve state population weighting, current religious
+population counts, matching/turnout classification, religion-question nonresponse or
+survey design uncertainty. The national scenario uses current voter composition rather
+than only historical voting priors, but its source/population transport remains unvalidated.
+All small-group infeasible cases stay visible. A qualified current state religion rate
+still requires the corresponding evidence, not a geographic assignment of religious identity.
+
+The complete 52-scope ledger preserves every state/DC and US50 decision. Administrative
+sources not selected in this follow-up are not declared nonexistent. Source-specific
+PRRI/Census 403 stops and Pew's account prerequisite are recorded without bypasses or
+global unavailability claims. Existing live data, workflows, models, prior pilot and
+downloads are unchanged; further geographic/population qualification remains substantive.
+
 ## December 9: demographic pilot built; national-first inference remains research-only
 
 The [national/state research pilot](data/demographic-participation-pilot/20261209-01/)

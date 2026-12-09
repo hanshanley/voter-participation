@@ -1,5 +1,56 @@
 # Voter-participation source ledger
 
+## December 9 follow-up: additional direct demographic evidence
+
+The [complete additional-evidence packet](data/demographic-participation-evidence/20261209-02/)
+adds directly reported 2026 NC participation/registration statistics, direct historical
+state-by-religion CES tables and a current-poll-informed national religion scenario.
+It preserves the earlier pilot, live defaults, old downloads and scientific qualifications.
+
+The NCSBE voter-history and registration pages explicitly declare election-specific
+`history_stats_20261103.zip` and `voter_stats_20261103.zip`, plus layouts. Both complete
+aggregate originals were acquired through the existing stop-aware source client: 805,752
+history rows and 666,449 registration rows, all 100 counties. They contain 4,238,931
+participation credits (updated November 24) and 7,902,361 registrations (dated November 3).
+All 15 published age/race/ethnicity counts and rounded fractions independently reconcile.
+Complete state/county/native-precinct-label queries retain 49,798 group fractions. The
+2,638 history and 2,656 registration precinct labels are source reporting identifiers,
+not newly qualified polygons or cross-year boundaries. Native blank race, undesignated
+categories and 22 NUL ballot-style fields remain distinct; no source rows are dropped.
+
+These are registered-source history fractions, not legal-VEP turnout, certified physical
+ballots or identified individual nonvoting. The source credit total differs by 3,731 from
+the older accepted administrative ballot counter; it does not silently replace that
+different observation. The source's separate absentee export exceeds its history early/mail
+sum by 805. Preserve both source scopes/dates. The independently read November 24 audit
+reports completed history processing in 100 counties and 358 absolute history/ballot
+variances; it is not proof that different snapshots or demographic cohorts are identical.
+
+Berkeley's public CES aggregate interface supplies 11,271 state/religion outcome cells
+and 3,315 descriptions across 2020/2022/2024 and all states/DC. There are 394 supported
+source descriptions across those overlapping query contexts, not 394 independent groups.
+Every sparse/missing source query stays in the download. Self-report, record-positive,
+No Record, no voter file and outcome missingness remain separate. National weights do not
+qualify state population precision; 2024 validated turnout remains absent.
+
+The retained November 4 SSRS/CNN source edition also contains previously unused religious
+composition questions. Seventy-three released all-voter tables cover 46 jurisdictions,
+including the national source. These are voter-composition shares, not group turnout.
+A separate US50 scenario combines directly named compatible labels with citizen-filtered
+CES shares and the frozen CPS population. All 972 cases and infeasible ratios remain;
+whole-point rounding and hypothetical nonresponse make small-faith results especially
+fragile. No religious identity is inferred from geography and no state religious-population
+rate is newly qualified. An explicit 52-scope ledger distinguishes evidence acquired in
+this batch from unsupported inference, without claiming other administrative sources absent.
+
+Independent literal-TSV/SQL, separate HTML-DOM and exact-Fraction checks cover every new
+native row and numerical case. Complete numerical inputs, original aggregate ZIPs, source
+queries, code, tests, individual CSV downloads and an offline national/state/source-precinct
+reader are included. PRRI's atlas and one Census release-schedule route returned 403 and
+remain stopped. Pew's actual RLS microdata landing requires an account; no login or mirror
+workaround was attempted. Direct CES aggregates are an independent permitted alternative,
+not recovery of a denied private dataset. No private respondent records are used.
+
 ## December 9: national-first demographic research pilot
 
 The [complete research pilot](data/demographic-participation-pilot/20261209-01/)

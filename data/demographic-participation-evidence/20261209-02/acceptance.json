@@ -1,0 +1,144 @@
+{
+  "contract": "participation.additional_demographic_evidence_acceptance.v1",
+  "status": "verified_additional_research_evidence",
+  "packet": {
+    "archive": {
+      "bytes": 12650967,
+      "sha256": "beaba1c67db198a62b22a90c74e94b54bfbfebb989dd6b7f71300aefcdc3e68c"
+    },
+    "full_query_downloads": 8,
+    "members": 41,
+    "numerical_outputs": 9,
+    "status": "complete_additional_public_evidence_packet"
+  },
+  "independent_native_verification": {
+    "status": "passed",
+    "checks": {
+      "source_hashes": 16,
+      "native_NC_rows": 1472201,
+      "NC_complete_query_rows": 49798,
+      "NC_published_controls": 15,
+      "CES_complete_native_cells": 11271,
+      "religion_scenario_cases": 972
+    },
+    "imports_primary_analysis_modules": false,
+    "native_NC_parser": "literal physical TSV split with SQL GROUP BY",
+    "CES_parser": "independent BeautifulSoup DOM",
+    "scenario_arithmetic": "exact fractions",
+    "private_person_records": false,
+    "complete_scope_ledger_extension": {
+      "status": "passed",
+      "rows": 52,
+      "qualified_state_religion_population_rates_claimed": 0,
+      "new_administrative_NC_only": true,
+      "not_a_claim_other_sources_absent": true,
+      "body_sha256": "dafeb3375ce31ab14597ba02a3eae548dfae665901d6740301e413dc90570b73"
+    }
+  },
+  "literal_extracted_replay": {
+    "status": "passed",
+    "complete_numerical_outputs": 9,
+    "reader_reproduced": true,
+    "network_requests": 0
+  },
+  "reader": {
+    "status": "passed",
+    "NC_data_and_rendering_numbers_unchanged": true,
+    "complete_NC_display_verification": {
+      "status": "passed",
+      "results": [
+        {
+          "width": 390,
+          "NC": {
+            "frames": 13785,
+            "rows": 49798
+          },
+          "historical_descriptions": 3315,
+          "national_groups": 6,
+          "page_overflow": false
+        },
+        {
+          "width": 1280,
+          "NC": {
+            "frames": 13785,
+            "rows": 49798
+          },
+          "historical_descriptions": 3315,
+          "national_groups": 6,
+          "page_overflow": false
+        },
+        {
+          "width": 320,
+          "NC": {
+            "layout_only": true
+          },
+          "historical_descriptions": 0,
+          "national_groups": 6,
+          "page_overflow": false
+        }
+      ],
+      "automatic_network_requests": 0,
+      "source_data_replaced": false
+    },
+    "historical_rows_per_main_width": 3315,
+    "final_layout_cases": [
+      {
+        "width": 390,
+        "view": "national",
+        "sha256": "fad38fca523fe8588baaebcce679e901d9bc00d3cff6ad6322c4c91ee8dbeba7"
+      },
+      {
+        "width": 390,
+        "view": "nc",
+        "sha256": "24ae5a46cad6adca9093e807dc99a48618d12b160bcfe2feac7b3acfe7a5261c"
+      },
+      {
+        "width": 390,
+        "view": "history",
+        "sha256": "8b18e8d7e6d95b7ed3d141dd169f082186b79268a49a535f5d9c079a1473b5e3"
+      },
+      {
+        "width": 1280,
+        "view": "national",
+        "sha256": "103e970fe1121e59afd5ebfc4eb751cd6d1b4cd87b7bf28ac0ee87a4d93e3029"
+      },
+      {
+        "width": 1280,
+        "view": "nc",
+        "sha256": "5ac26c2ed9a5c18886695cf40e39927b3cc856d898950907725477f001ce987b"
+      },
+      {
+        "width": 1280,
+        "view": "history",
+        "sha256": "8cc58a65f0ec3a6fe478c5ea90e63bb3365c6c29a48f32debd2e4c4837cd5c2a"
+      },
+      {
+        "width": 320,
+        "view": "national",
+        "sha256": "db73326a3400f92abc603678e6ace04a61da74cbb1a6da5d0013cb551fa8485c"
+      },
+      {
+        "width": 320,
+        "view": "nc",
+        "sha256": "a0343c0a624d4d62a4c2e34a8583ec65ffac3f7b95b07ee46db199bb29c52b38"
+      },
+      {
+        "width": 320,
+        "view": "history",
+        "sha256": "e551abf6ca14ebfcef6e55f7b107c02cd3da4d10386a66d722f64c325d71eca9"
+      }
+    ],
+    "automatic_network_requests": 0,
+    "actual_final_reader_sha256": "e9bb35638ad58edabe8cdd330ea256f0172385be159594551977231cd6d378f3"
+  },
+  "actual_final_phone_desktop_images_inspected": true,
+  "source_tests": {
+    "passed": 28,
+    "subtests_passed": 2
+  },
+  "prior_complete_pilot_unchanged": true,
+  "existing_live_website_changed": false,
+  "private_respondent_records_used": false,
+  "religion_inferred_from_geography": false,
+  "national_2026_religion_population_rates_qualified": false
+}

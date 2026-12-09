@@ -1,0 +1,108 @@
+{
+  "CES_jurisdictions": 51,
+  "CES_native_cells": 11271,
+  "CES_state_religion_source_descriptions": 3315,
+  "CES_supported_descriptions": 394,
+  "NC": {
+    "all_100_counties": true,
+    "history": {
+      "counties": 100,
+      "methods": [
+        {
+          "code": "C",
+          "count": 21794,
+          "label": "CURBSIDE"
+        },
+        {
+          "code": "EC",
+          "count": 110332,
+          "label": "EV-CURB"
+        },
+        {
+          "code": "EV",
+          "count": 2617749,
+          "label": "EARLYVOTE"
+        },
+        {
+          "code": "M",
+          "count": 108638,
+          "label": "ABS-MAIL"
+        },
+        {
+          "code": "P",
+          "count": 17053,
+          "label": "PROV"
+        },
+        {
+          "code": "T",
+          "count": 18009,
+          "label": "TRANSFER"
+        },
+        {
+          "code": "V",
+          "count": 1345356,
+          "label": "IN-PERSON"
+        }
+      ],
+      "precinct_labels": 2638,
+      "retained_native_NUL_ballot_style_rows": 22,
+      "rows": 805752,
+      "source_total": 4238931,
+      "update_dates": [
+        "11/24/2026"
+      ]
+    },
+    "missing_history_not_confirmed_nonvoting": true,
+    "native_age_label_warning": "Age Over 66 is retained; the agency page labels this 66+. No birthday recoding.",
+    "native_header_has_additional_fields_beyond_2014_history_layout": true,
+    "not_physical_ballot_or_legal_VEP_validation": true,
+    "registration": {
+      "counties": 100,
+      "methods": [],
+      "precinct_labels": 2656,
+      "retained_native_NUL_ballot_style_rows": 0,
+      "rows": 666449,
+      "source_total": 7902361,
+      "update_dates": [
+        "11/03/2026"
+      ]
+    },
+    "source_reference": "Election-day registration stock; history credits updated November 24"
+  },
+  "NC_native_group_rows": 49798,
+  "NC_published_controls_matched": 15,
+  "contract": "participation.additional_demographic_evidence.v1",
+  "current_religion_scenarios": {
+    "CPS_reference_population": "235630778.3833",
+    "UF_ballot_total": "122582402",
+    "assumptions": [
+      "Current poll response percentages apply to the whole UF ballot frame; not independently verified.",
+      "Citizen-filtered CES religious composition transports to frozen 2024 CPS civilian adult citizens and 2026; not verified.",
+      "Religious labels across sources are conditionally comparable; missing CES religion stays in the opaque remainder.",
+      "Historical composition, +/-3% population/ballot factors, native rounding and 0/2.5/5% hypothetical nonresponse are selected sensitivities, not confidence intervals.",
+      "Marginal low/high share assignments are not jointly attainable partitions. Infeasible cases remain explicit, never clipped.",
+      "Post-wave missingness, survey selection, demographic change, military/overseas and citizenship/eligibility mismatch remain unresolved."
+    ],
+    "cases": 972,
+    "current_poll_source": {
+      "fresh_source_acquisition": false,
+      "native_extracted_at": "2026-11-07T00:30:03.474549",
+      "native_timestamp": "2026-11-04T16:30:50.000Z",
+      "native_version": 1,
+      "original_bytes": 205769,
+      "original_file": "2026-HG-US.json",
+      "original_sha256": "d163d873394566bac70267d132e9f914d4a1bb09151f913b2093517244ec6841",
+      "publisher_landing": "https://www.cnn.com/elections/2026/voter-polls",
+      "source_url": "https://politics.api.cnn.io/results/exit-poll/2026-HG-US.json"
+    },
+    "geography": "50 US states, excluding DC in both reference population and ballots",
+    "selection": "Directly named compatible religion labels; all other source categories retained as opaque remainder",
+    "source_question_id": 100326,
+    "state_population_rates_qualified": false
+  },
+  "live_consumer_changed": false,
+  "new_2026_national_population_measurement": false,
+  "new_personal_religious_inference": false,
+  "new_precinct_polygon_join": false,
+  "private_respondent_records_used": false
+}
