@@ -22,6 +22,9 @@ is associated with outcome nonresponse, so dropping edited/carried respondents
 is not an unbiased fix. New 11-query complete audit and source-specific metadata
 do not promote the repair onto the unchanged live website or close independent
 population/geographic evidence gaps. No blocked source is retried.
+The audit itself is now delivered in a [complete reproducible release](https://github.com/hanshanley/voter-participation/releases/tag/demographic-repair-audit-20261210).
+Its corrections are explicit evidence qualifications, not a retuned population
+model or a claim that the remaining scientific gaps have been fixed.
 
 ## December 10: statistical repairs implemented; population qualification remains open
 

@@ -31,6 +31,14 @@ query, protocol, exact audit source/tests and independent verifier. Existing
 source releases, numerical points and live website remain unchanged. The actual
 served reader still loads original 0aa752e science, not a secretly promoted repair.
 
+[Complete audit release and downloads](https://github.com/hanshanley/voter-participation/releases/tag/demographic-repair-audit-20261210)
+are verified: all18complete release assets and23committed source bodies. The
+27-member14,590,570-byte archive nests the entire original repaired analysis;
+its literal extracted command passes7tests and reproduces all12audit outputs
+with zero external operations. The optional extracted independent verifier
+also passes;28coupled tests pass. Server immutability is false, recorded
+truthfully alongside commit-pinned bytes and complete checksums.
+
 ## December 10: matched-income and historical-selection repair
 
 The [corrected research analysis](data/demographic-participation-repair/20261210-01/README.txt)
