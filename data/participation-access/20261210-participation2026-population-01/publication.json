@@ -1,0 +1,132 @@
+{
+  "all_committed_bodies_anonymously_verified": true,
+  "all_complete_assets_authenticated_draft_and_anonymous_public_verified": true,
+  "assets": {
+    "README.txt": {
+      "bytes": 6876,
+      "sha256": "dcaa98ad5794ed7396d602725a4c042c003949acf0283f96e02b4e9fb88d3412"
+    },
+    "complete-2026-population-alternatives.csv.gz": {
+      "bytes": 123512,
+      "sha256": "b6143ad69f35186403f67d6f4f266fc7b8af5b78f1b7c332feb379c7f6725990"
+    },
+    "complete-2026-population-controls.csv.gz": {
+      "bytes": 1739,
+      "sha256": "802e36aa445178f879d8e79393566deb3ac5bdbd4ea028c221d9942780ab3915"
+    },
+    "complete-2026-population-scope-ledger.csv.gz": {
+      "bytes": 383,
+      "sha256": "cfb11a83887ed6080a816c43887515c42776aa6644186ca1793c7c6a41dfffb5"
+    },
+    "complete-analysis.zip": {
+      "bytes": 26157086,
+      "sha256": "e807ccc499367311df2def4c0293c5b80618bfe820e83a1ee861d52b594f7fa7"
+    },
+    "complete-exploratory-age-comparisons.csv.gz": {
+      "bytes": 150224,
+      "sha256": "a3c7f569a7543c8c40fdcae6b9bd26b10b5e4180852af1133b0385d9f1f79b75"
+    },
+    "complete-exploratory-age-scores.csv.gz": {
+      "bytes": 1241,
+      "sha256": "5301214692abd86f6ca14c9e6feccf67f19df1d210b906d512d1a878e23df15c"
+    },
+    "complete-state-age-reference-decisions.csv.gz": {
+      "bytes": 9546,
+      "sha256": "e4c750334e6e469e6e46e4e0921158cfe55b6786937b41ced5efab2149384bf8"
+    },
+    "download.json": {
+      "bytes": 1451,
+      "sha256": "b6d70ad8f2283ff316de7b8d9e19e4693b3e04a19678e281ce9dfada52028326"
+    },
+    "index.html": {
+      "bytes": 3786113,
+      "sha256": "6f44848161167e3b9184b56ec5db2ee58fb0d3296849288d2efc6894f2403152"
+    },
+    "summary.json": {
+      "bytes": 31424,
+      "sha256": "fcd51b588828c2c65cb5514ddb2819b5978f68203d32a686050a4eaef00be31d"
+    }
+  },
+  "committed_bodies": {
+    "REMAINING.md": {
+      "bytes": 417243,
+      "sha256": "5db700fb3e01a189e6cc6b2f60e53b7ba471fe7026f6d9d31df86fd0fa282b3e"
+    },
+    "SOURCES.md": {
+      "bytes": 654765,
+      "sha256": "be5e35b3dee80fecca880c7bc61fdaa532d3ac260828ad52f182b376d6e5815d"
+    },
+    "data/participation2026-population/20261210-01/README.txt": {
+      "bytes": 6876,
+      "sha256": "dcaa98ad5794ed7396d602725a4c042c003949acf0283f96e02b4e9fb88d3412"
+    },
+    "data/participation2026-population/20261210-01/complete-2026-population-alternatives.csv.gz": {
+      "bytes": 123512,
+      "sha256": "b6143ad69f35186403f67d6f4f266fc7b8af5b78f1b7c332feb379c7f6725990"
+    },
+    "data/participation2026-population/20261210-01/complete-2026-population-controls.csv.gz": {
+      "bytes": 1739,
+      "sha256": "802e36aa445178f879d8e79393566deb3ac5bdbd4ea028c221d9942780ab3915"
+    },
+    "data/participation2026-population/20261210-01/complete-2026-population-scope-ledger.csv.gz": {
+      "bytes": 383,
+      "sha256": "cfb11a83887ed6080a816c43887515c42776aa6644186ca1793c7c6a41dfffb5"
+    },
+    "data/participation2026-population/20261210-01/complete-analysis.zip": {
+      "bytes": 26157086,
+      "sha256": "e807ccc499367311df2def4c0293c5b80618bfe820e83a1ee861d52b594f7fa7"
+    },
+    "data/participation2026-population/20261210-01/complete-exploratory-age-comparisons.csv.gz": {
+      "bytes": 150224,
+      "sha256": "a3c7f569a7543c8c40fdcae6b9bd26b10b5e4180852af1133b0385d9f1f79b75"
+    },
+    "data/participation2026-population/20261210-01/complete-exploratory-age-scores.csv.gz": {
+      "bytes": 1241,
+      "sha256": "5301214692abd86f6ca14c9e6feccf67f19df1d210b906d512d1a878e23df15c"
+    },
+    "data/participation2026-population/20261210-01/complete-state-age-reference-decisions.csv.gz": {
+      "bytes": 9546,
+      "sha256": "e4c750334e6e469e6e46e4e0921158cfe55b6786937b41ced5efab2149384bf8"
+    },
+    "data/participation2026-population/20261210-01/download.json": {
+      "bytes": 1451,
+      "sha256": "b6d70ad8f2283ff316de7b8d9e19e4693b3e04a19678e281ce9dfada52028326"
+    },
+    "data/participation2026-population/20261210-01/index.html": {
+      "bytes": 3786113,
+      "sha256": "6f44848161167e3b9184b56ec5db2ee58fb0d3296849288d2efc6894f2403152"
+    },
+    "data/participation2026-population/20261210-01/summary.json": {
+      "bytes": 31424,
+      "sha256": "fcd51b588828c2c65cb5514ddb2819b5978f68203d32a686050a4eaef00be31d"
+    },
+    "docs/DATA.md": {
+      "bytes": 228175,
+      "sha256": "3a8eab0d21afb7a288550c51bf41cc68c303fa772c6d9fe8e2b70dfb5f37b1a7"
+    },
+    "scripts/build_2026_population_reader.py": {
+      "bytes": 10897,
+      "sha256": "619119eb15dc32b0c3efca709ff4bf032d4efdeb7dfaa3c37ed899694aa17ac4"
+    },
+    "scripts/package_2026_population.py": {
+      "bytes": 6058,
+      "sha256": "e4952bfc2eecc87447407bfd5f62306ad50f4645f797673679f8b11c3724a24b"
+    },
+    "scripts/participation_2026_life_tables.py": {
+      "bytes": 3043,
+      "sha256": "2fdac4960b2892dd2ddcb53641cd25fb9a085b40e0d00be6a8ae291785ea054d"
+    },
+    "scripts/participation_2026_population.py": {
+      "bytes": 19705,
+      "sha256": "4dc1f1a993f53af62723d5a106b80a921ceb123ff152b838bf02c6c33f5d3101"
+    },
+    "tests/test_participation_2026_population.py": {
+      "bytes": 5260,
+      "sha256": "0dbfc555a255b1bf111b6669f6db60d7ae79b66de371b1b0d50d072dd2ca43ff"
+    }
+  },
+  "producer": "a98199536b6727214b86b065ad69536e9e900f73",
+  "release_id": 477395368,
+  "release_url": "https://github.com/hanshanley/voter-participation/releases/tag/participation2026-population-20261210",
+  "server_immutable": false
+}

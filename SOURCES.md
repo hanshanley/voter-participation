@@ -30,6 +30,16 @@ prior2026primary packet,3,672exploratory historical predictions/36scores/
 153state decisions, allsix complete CSVsets and literal offline replay.
 Research publication only: no live website default or prior release changes.
 
+[Actual publication and acceptance records](data/participation-access/20261210-participation2026-population-01/publication.json)
+bind producer a98199536b6727214b86b065ad69536e9e900f73, all11complete release
+assets and19committed bodies to verified public bytes. Literal extraction passes
+7tests, re-reads505native XLSXrows, reproduces all7primary and7older sensitivity
+outputs plus the reader, and passes19,922independent checks with zero external
+operations. Separate raw-field/SQLverification passes4,992checks;29coupled tests
+pass. Both phone/desktop check all3,952displayed values, no-JavaScript access
+and no automatic HTTP/errors/overflow. Serverimmutability is false, recorded
+truthfully; complete checksums and commit-pinned source/archive remain available.
+
 ## December 10: 2026 is the explicit primary election
 
 The [2026 country/state/group reader and complete queries](data/participation2026-primary/20261210-01/README.txt)

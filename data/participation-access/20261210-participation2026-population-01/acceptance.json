@@ -1,0 +1,95 @@
+{
+  "CDC_native": {
+    "independent_XLSX_PDF_rounding_checks": 3030,
+    "native_life_table_rows": 505,
+    "new_coarse_survival_reference_rows": 832,
+    "no_CPS_originals_reacquired": true,
+    "status": "pass",
+    "topcodes_not_replaced_by_exact_ages": true
+  },
+  "accepted_baseline_numbers_changed": false,
+  "archive": {
+    "bytes": 26157086,
+    "sha256": "e807ccc499367311df2def4c0293c5b80618bfe820e83a1ee861d52b594f7fa7"
+  },
+  "browser": {
+    "noJS_country_age_comparisons": 4,
+    "status": "pass",
+    "viewports": [
+      {
+        "automatic_HTTP_requests": 0,
+        "exact_values": 3952,
+        "page_errors": [],
+        "width": 390
+      },
+      {
+        "automatic_HTTP_requests": 0,
+        "exact_values": 3952,
+        "page_errors": [],
+        "width": 1280
+      }
+    ]
+  },
+  "complete_assets": 11,
+  "complete_committed_bodies": 19,
+  "independent": {
+    "all_2026_alternatives": 2184,
+    "all_historical_comparisons": 3672,
+    "estimator_imported": false,
+    "independent_checks": 19922,
+    "old_static_predictions_preserved": 1224,
+    "status": "pass"
+  },
+  "live_website_changed": false,
+  "native_age": {
+    "coarse_reference_cells": 2496,
+    "estimator_or_primary_reducer_imported": false,
+    "independent_checks": 4992,
+    "native_raw_fields_and_SQL_used": true,
+    "new_CPS_source_requests": 0,
+    "original_person_identifiers_read": false,
+    "status": "pass"
+  },
+  "native_age_verification_scope": "Native CPS records were read locally for age/state/citizenship/weight; identifier fields were not parsed, used or exported. The metadata flag concerns identifier use, not absence of record-byte reads.",
+  "offline_replay": {
+    "archive_bytes": 26157086,
+    "archive_sha256": "e807ccc499367311df2def4c0293c5b80618bfe820e83a1ee861d52b594f7fa7",
+    "members": 61,
+    "replay": {
+      "external_operations": 0,
+      "independent_checks": 19922,
+      "native_life_table_rows": 505,
+      "numerical_outputs": 7,
+      "older_sensitivity_outputs": 7,
+      "reader_byte_identical": true,
+      "status": "pass"
+    },
+    "status": "pass"
+  },
+  "point_replacement_promoted": false,
+  "producer": "a98199536b6727214b86b065ad69536e9e900f73",
+  "release_id": 477395368,
+  "release_url": "https://github.com/hanshanley/voter-participation/releases/tag/participation2026-population-20261210",
+  "server_immutable": false,
+  "source_priors_refitted": false,
+  "status": "pass",
+  "visual_review": {
+    "population-age-1280.png": {
+      "bytes": 149070,
+      "sha256": "77b93c5080a3eff36199aa5e399b83392a06264a8b81b394190bd9cafa1ff7f4"
+    },
+    "population-age-390.png": {
+      "bytes": 135144,
+      "sha256": "a7ed6d984ebee03d2d502dbe3cf48dd85ca89780c5b1254d98eb603387138ede"
+    },
+    "population-religion-1280.png": {
+      "bytes": 307775,
+      "sha256": "fcd23e5c89c605d0e80874b0b101e87fb8fc7c5ece1e94a5431259a3d6b3ce5e"
+    },
+    "population-religion-390.png": {
+      "bytes": 278321,
+      "sha256": "90596606324d15468476731a0e31d46ecb6227b4c6dbbcb4f73c816be5a2dd5e"
+    }
+  },
+  "website_tracked_sources_unchanged": true
+}
