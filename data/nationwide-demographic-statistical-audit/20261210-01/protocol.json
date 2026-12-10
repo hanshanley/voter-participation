@@ -1,0 +1,20 @@
+{
+  "contract": "participation.nationwide_statistical_audit_protocol.v1",
+  "science_commit": "0aa752eec935fab8421cb95c6f13fd0e3c91b941",
+  "source_zip_sha256": "e4eedb5bfa350d5d7a6c79fe31456f8a70c3d1a28face0d806fb00f9c27394c8",
+  "development": "Declared after prior publication, code review and preliminary support/missingness inspection; before new comparative audit calculations. Not preregistration or a blind confirmatory test.",
+  "baselines": ["aggregate_equal_rate", "pooled_prior_only", "unpooled_calibrated", "national_pattern_calibrated", "published_oracle_composition", "full_composition_pooling"],
+  "primary_diagnostics": ["all_positive_source_targets", "published_support_screen", "outcome_independent_n100", "n30", "state_balanced_errors", "source_weighted_errors", "rank_stability", "conditional_identification_width", "one_axis_sensitivity", "population_scale_stress", "Kish_weight_concentration_not_design_effect", "current_religion_rounding_compatibility"],
+  "CPS_time_pairs": [[2018,2020],[2018,2022],[2020,2022],[2020,2024],[2022,2024]],
+  "CES_income_time_pairs": [[2020,2022],[2020,2024],[2022,2024]],
+  "CES_religion_time_pairs": [[2008,2010],[2008,2012],[2010,2012],[2010,2014],[2012,2014],[2012,2016],[2014,2016],[2014,2018],[2016,2018],[2016,2020],[2018,2020],[2018,2022],[2020,2022],[2020,2024],[2022,2024]],
+  "population_scale_factors": [0.9,0.95,1.0,1.05,1.1],
+  "additional_missingness_tests": ["within_group_missing_at_random", "target_group_unknowns_all_vote_others_none", "target_group_unknowns_none_vote_others_all"],
+  "identification_witnesses": ["published_allocation", "equal_group_rates", "reversed_historical_priors"],
+  "new_hyperparameters_fit": false,
+  "new_microdata_or_sources_acquired": false,
+  "formal_p_values_or_design_confidence_intervals_from_these_aggregates": false,
+  "state_errors_are_independent_electoral_replications": false,
+  "current_poll_composition_is_independent_population_gold": false,
+  "source_unknown_is_confirmed_nonvote": false
+}

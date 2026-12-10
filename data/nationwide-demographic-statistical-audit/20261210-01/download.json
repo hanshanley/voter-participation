@@ -1,0 +1,54 @@
+{
+  "AUDIT.txt": {
+    "bytes": 11458,
+    "sha256": "dd5ee0c9e181f733c3abdb0d3543eb041ba6d277f358a89584ba1da7b7d38808"
+  },
+  "complete-CPS-weight-concentration.csv.gz": {
+    "bytes": 41942,
+    "sha256": "d4b3b5578da019e36e9ea6bca7e2467daadb59b4b916a7d279b853a20009a825"
+  },
+  "complete-additional-assumption-stress.csv.gz": {
+    "bytes": 587183,
+    "sha256": "256f624d111f4d4ab6c52eb1ae4dd64c84dd1638d697dff24ca91950809da209"
+  },
+  "complete-audit.zip": {
+    "bytes": 36878947,
+    "sha256": "1ff2fbfd730550ca7f1323df37dc775d73a4896cbe2f24e7d4a30cb04636653b"
+  },
+  "complete-current-religion-rounding-check.csv.gz": {
+    "bytes": 35596,
+    "sha256": "edd25eff295a19de24ee61ea73b7c4ea86f551b443a53dd9213dac062502bb80"
+  },
+  "complete-equal-fit-identification-witnesses.csv.gz": {
+    "bytes": 10563,
+    "sha256": "df21bb96ac4a4314dc67d2d8cb2a163537ca3eb53905b663380ec0786388473d"
+  },
+  "complete-historical-audit-predictions.csv.gz": {
+    "bytes": 3413125,
+    "sha256": "2deb62f91a4b90308bcc82d0f22f75f52aaa9adba12b2e00b9229f72e0d6c476"
+  },
+  "complete-historical-audit-scores.csv.gz": {
+    "bytes": 55941,
+    "sha256": "828e570f242b5cd7514e2a1f52b61d059b036d98ca5d65d615bdd13b1dc08279"
+  },
+  "complete-one-axis-sensitivities.csv.gz": {
+    "bytes": 550362,
+    "sha256": "b2c65f2216412de17d56e513238b79e5006689280a5f2aaf6f6540cc470c6305"
+  },
+  "complete-rank-stability.csv.gz": {
+    "bytes": 193783,
+    "sha256": "b937850fe757d216f5e7b1374e76cf7e1176b3eeb038a40f6adb22ad2ec29e46"
+  },
+  "complete-source-support-audit.csv.gz": {
+    "bytes": 133789,
+    "sha256": "3039c0c305d115562d0a20ad33c6f565b7728f1898e556a8b71d69334554bb6d"
+  },
+  "protocol.json": {
+    "bytes": 2008,
+    "sha256": "909f79dcf83f1248909d8046de700a94883174233d93c1eb88a41292f103ff6f"
+  },
+  "summary.json": {
+    "bytes": 158329,
+    "sha256": "d2cf51f4feddc7437546cec7caccf7ad7710bff49d0010911a233a1ddc22f2bb"
+  }
+}

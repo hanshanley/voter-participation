@@ -1,5 +1,29 @@
 # Remaining work: participation and election-transition estimates
 
+## December 10: statistical audit keeps the nationwide layer scenario-only
+
+The [numerical statistical audit](data/nationwide-demographic-statistical-audit/20261210-01/)
+does not qualify current state religion or income point estimates as reliable
+population turnout measurements. Broader model coverage is not broader current
+observational evidence. Stronger calibration baselines, outcome-selected support
+screens, source sparsity, missingness and weight changes materially weaken the
+validation story; exact state-total matching cannot identify the subgroup rates.
+
+Before statistical promotion: expose both prior-year and reference-year support
+and borrowing; report validation coverage and several common, outcome-independent
+screens; compare richer models with national-pattern baselines; learn pooling
+only inside historical training episodes and evaluate an untouched election.
+Propagate population/composition, nonresponse and survey-design uncertainty where
+actual inputs support it; otherwise retain partial-identification and assumption
+stress separately. Independently qualify current group population denominators
+and participation evidence. Do not select a replacement from the audit scores or
+2026 partisan returns, fabricate design confidence intervals, or label missing
+history confirmed nonvoting. Existing historical descriptions remain separate.
+
+The audit itself is complete and reproducible; those scientific qualification
+prerequisites remain open. No live model/default, prior dataset, geography or
+private disclosure mask changed during this audit.
+
 ## December 9: nationwide access no longer stops at the NC pilot
 
 The [new complete country/state product](data/nationwide-demographic-participation/20261209-01/)

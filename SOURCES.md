@@ -1,5 +1,31 @@
 # Voter-participation source ledger
 
+## December 10: statistical scrutiny of nationwide demographic scenarios
+
+The [complete statistical audit](data/nationwide-demographic-statistical-audit/20261210-01/AUDIT.txt)
+finds consistent arithmetic, not validated 2026 demographic turnout. An
+independent implementation reproduces 2,082 published given-total source-frame
+backtest errors within 5e-14 pp. Stronger national-group-pattern baselines beat
+the current state-prior version in 34 of 38 overlapping election/dimension
+checks on a common n>=100 screen; these are not independent replications or
+a significance test. Original support screens cover only 24 religion cells
+in 11 states and eight income cells in three states. Full error queries retain
+all positive targets, common sample-size screens and complete alternative baselines.
+
+Named faith priors have fewer than 30 source cases in 357/612 state/group cells;
+51 have no prior-year cases. Within-group missing-at-random stress changes state
+religion/income scenarios by medians 7.17/6.65 pp while conserving every state
+total. Most assumed group populations permit near-0-100% identification ranges;
+the 324 selected settings do not supply confidence intervals. None reconciles
+all five compatible current religion-composition categories within hypothetical
+nearest-integer rounding intervals, which is not a sampling/population rejection test.
+
+The 17-member audit ZIP includes the entire original scientific packet, protocol,
+code/tests and nine complete numerical query sets. Its literal extracted replay
+passes six tests and reproduces all ten audit outputs with zero external
+operations. All original results, source qualifications, live reader and older
+downloads are unchanged; no new model was selected from these audit outcomes.
+
 ## December 9: nationwide demographic histories and conditional scenarios
 
 The [complete nationwide product](data/nationwide-demographic-participation/20261209-01/)

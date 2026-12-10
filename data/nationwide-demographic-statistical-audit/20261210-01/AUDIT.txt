@@ -1,0 +1,181 @@
+STATISTICAL AUDIT: NATIONWIDE DEMOGRAPHIC PARTICIPATION
+Frozen scientific source: 0aa752eec935fab8421cb95c6f13fd0e3c91b941
+Audit date: December 10, 2026
+
+BOTTOM LINE
+The accounting is consistent, but the 2026 outputs have not earned the status
+of statistically validated demographic turnout estimates. They are conditional
+allocations of statewide ballot totals using historical survey patterns and
+hypothetical group populations. All-state model coverage is not all-state
+observational evidence. State religion and family-income point estimates are
+especially weak. Historical source descriptions remain a separate useful product.
+
+This audit neither independently measures 2026 group turnout nor supplies a
+replacement fitted model. The live reader and all original results are unchanged.
+The audit was designed after prior research and preliminary support inspection;
+it is not a blind, preregistered confirmatory study. No new microdata were acquired.
+
+1. CRITICAL: MATCHING STATE TOTALS DOES NOT IDENTIFY GROUP TURNOUT
+With K group probabilities and one statewide ballot constraint, K-1 probability
+directions remain unrestricted even if every group population were known. The
+new 2026 information in this estimator supplies a common state log-odds offset;
+the relative group pattern comes from historical priors, not newly observed
+2026 demographic turnout. Reversed historical patterns and equal-group rates
+also reproduce every state total; complete alternative witnesses are included.
+
+Conditional exact feasible bounds cover essentially 0-100% for 651/663 religion
+state/group cells, 714/714 income cells, 202/204 age cells, 209/255 race cells and
+246/255 education cells. Sex bounds have a median width of 87.7 percentage
+points. These are identification diagnostics conditional on assumed populations,
+NOT sampling confidence intervals. The much narrower chosen-parameter ranges
+come from restrictions imposed by assumptions rather than observed group outcomes.
+
+2. HIGH: SUBSTANTIAL SPARSITY AND BORROWING, ESPECIALLY FOR RELIGION
+For NAMED faith categories (excluding missing religion), 357/612 state/group
+priors have fewer than 30 source respondents; 51 have zero prior-year cases and
+49 have zero reference-year cases. For the twelve named income brackets,
+216/612 priors have fewer than 30 respondents. Raw counts are not design-based
+effective sample sizes or precision guarantees.
+
+Including the retained nonresponse categories, the median religion prior has
+14 raw cases; the fixed lambda=25 rule therefore gives the national group rate
+64.1% of its prior mixture at the median. The median income prior has 47 cases.
+This is an assumed pseudo-case pooling rule, not a hierarchy with estimated
+between-state variance. The current reader labels its displayed n as reference
+respondents; that 2024 n is not the 2022 voting-prior n. Both should be exposed
+when assessing support. A model-filled sample-zero cell is not new measurement.
+
+3. HIGH: VALIDATION DEPENDS STRONGLY ON THE SCREEN AND BASELINE
+The published source-support screen for CES requires at least 30 yes AND 30 no
+cases as well as a total support rule. Screening on observed outcomes selects
+which groups can enter the error summary; the selected error does not describe
+all released model cells. No n threshold here is a general precision rule.
+
+2022 -> 2024 source-frame, given-state-total MAE, in percentage points:
+dimension       published screen     outcome-independent target n>=100
+age             4.21 (187 cells)     4.21 (187 cells, 51 states)
+race            3.01 (103 cells)     3.01 (103 cells, 51 states)
+sex             1.19 (102 cells)     1.19 (102 cells, 51 states)
+education       2.78 (164 cells)     2.78 (164 cells, 51 states)
+religion        3.55 (24 cells)      5.33 (154 cells, 38 states)
+income          5.59 (8 cells)       6.12 (202 cells, 26 states)
+
+The religion published screen covers 11 states; income covers only THREE.
+All positive targets, including noisy tiny samples, instead give religion MAE
+15.89 (587 cells) and income 11.07 (679 cells). Those larger errors are against
+noisy source percentages, NOT known population truth or 2026 forecast errors.
+
+A stronger baseline retains each historical NATIONAL group pattern and then
+calibrates it to the same target state total and composition. On the n>=100
+screen its MAEs are age 3.43, race 2.60, sex 1.14, education 2.59, religion 4.43
+and income 4.77. It beats the current local-prior version in all six dimensions
+in this episode. Across the 38 declared, overlapping election/dimension checks,
+the current method wins only four. These are not 38 independent replications
+and no binomial/sign-test p-value or significance claim is justified.
+
+The ordinary backtest supplies the target state's total and actual target-year
+group composition. It does NOT validate the frozen 2024 -> 2026 group population
+reference. A second audit variant includes composition pooling; complete results
+for both variants, all baselines, all screens, weighted/unweighted errors,
+state-balanced errors, directions and same-election-type pairs are included.
+Sample-zero target cells have no observed target rate and cannot validate the
+very cells filled by borrowing. Target survey weights and reported voting are
+not independently validated population outcomes.
+
+4. HIGH: NONRESPONSE AND WEIGHTING CHANGE THE ESTIMAND
+CES weighted unknown voting responses are 10.79% in 2020, 15.66% in 2022 and
+20.54% in 2024. The first two use weight_post; 2024 uses ordinary weight because
+the cumulative product has no 2024 post-wave weight. The native guide allows
+ordinary weight as a second-best fallback, but explicitly says it is not designed
+to adjust post-wave respondents. This is not a claim that the fallback is
+forbidden; it is a comparability and nonresponse-bias limitation.
+
+The central prior's yes/full-source-weight rate gives unknown voting outcomes
+zero contribution to voting before aggregate calibration. That is a scenario
+assumption, not a neutral recovery of missing outcomes. The common assignments
+0/.5/1 do not span every GROUP-SPECIFIC missingness process.
+
+An alternative, still unverified within-group missing-at-random assumption
+changes state religion rates by a median 7.17 pp (90th percentile 17.08) and
+income rates by 6.65 pp (90th percentile 21.96). Extreme named-group changes:
+Arizona atheist scenario 31.06% -> 76.62% (+45.56 pp);
+Hawaii $100k-$120k family-income scenario 24.72% -> 65.96% (+41.24 pp).
+These are stress results, not corrected rates. Every state ballot total remains
+unchanged. Differential group missingness can move national scenarios much more;
+all lower/upper stress witnesses are included, without assigning probabilities.
+
+5. HIGH: THE UNCERTAINTY DISPLAY IS NOT A STATISTICAL INTERVAL
+The 324 settings and 741,312 rows are deterministic assumption combinations,
+not independent data points, bootstrap samples or posterior draws. There is no
+design-based interval, estimated coverage probability or propagated population,
+reference-composition, nonresponse and between-state uncertainty.
+
+Keeping ballots fixed while scaling the assumed reference population by +/-10%
+moves rates by roughly 4-6 pp at the median. This is an illustrative stress, not
+an estimated population error distribution. A 10% smaller reference puts
+79/102 sex rates outside the published parameter range. The frozen citizen
+reference and 2026 UF VEP are different constructs: overall B/reference is
+52.01%, versus 49.25% for B/UF-VEP. The 2.76 pp difference is denominator
+dependence, NOT evidence that either is the correct matched group denominator.
+
+Group rankings can also change across the published assumption grid: religion
+2,281/3,366 named within-state pairs reverse; income 1,364/3,366; sex 22/51;
+race 212/510; education 38/510; age 11/306. These are sensitivity frequencies,
+not probabilities of a ranking being wrong. Age ordering is relatively more
+stable under these selected assumptions; that does not validate its 2026 levels.
+
+Reconstructed CPS weight-concentration diagnostics are provided separately.
+They are approximate Kish quantities from public aggregate cell moments, not
+complex-survey design effective n or standard errors. CES second weight moments
+are absent from the retained aggregates. No sampling interval is invented.
+
+6. IMPORTANT CROSS-CHECK: CURRENT RELIGION COMPOSITION IS NOT REPRODUCED
+Using the same hypothetical US50 reference and excluding D.C. from both terms,
+central model-implied current-voter shares versus the retained SSRS/CNN shares:
+Catholic          19.58% vs 20%
+Mormon             1.28% vs  1%
+Jewish             3.67% vs  3%
+Muslim             0.45% vs  1%
+No affiliation    28.46% vs 27%
+
+If native whole percentages are rounded to the nearest integer, the Jewish,
+Muslim and no-affiliation point shares are outside their +/-0.5 pp rounding
+intervals. None of the 324 settings fits all five intervals simultaneously.
+This is an algebraic, assumption-conditional source-concordance check, NOT a
+sampling rejection test: group raw bases/design covariance are unavailable,
+category/population matching is assumed, and the source weights use election
+outcomes. Source disagreement cannot establish which alternative is correct.
+It does show the selected historical model and its grid do not reconcile the
+already-held current-composition evidence under this proposed mapping.
+
+WHAT PASSES
+An independently implemented calibrator reproduces every 2,082 positive-target
+state/group backtest error to within 5e-14 pp. The original source/arithmetic
+checks, national aggregation, known-total conservation, retained missing values
+and complete downloads remain intact. This is an independent implementation
+check by the same assistant, not a second independent survey or blinded reviewer.
+
+WHAT I WOULD CHANGE BEFORE PROMOTING THESE TO TURNOUT ESTIMATES
+Keep the results in a scenario-only tier, especially state religion and income.
+Show prior-year support and national borrowing alongside reference support.
+Report full validation coverage and several common, outcome-independent screens;
+compare against national-pattern and unpooled calibrated baselines, not only
+equal-group rates. Learn/tune pooling only inside historical training episodes
+and evaluate a genuinely untouched election; do not select a new default from
+these audit scores or from 2026 partisan returns. Propagate reference-population,
+composition, nonresponse and survey-design uncertainty where inputs allow it;
+otherwise report partial-identification and assumption stress separately.
+Obtain independently qualified current group denominators and participation
+evidence before claiming current state population turnout accuracy.
+
+REPRODUCIBILITY
+The complete audit packet includes the ENTIRE original 54-member scientific
+packet, protocol, independent audit code/tests, every audit query and summary.
+No raw respondents, identifiers, private fine cells or new fitted model are used.
+Run python3 reproduce.py with CPython 3.12+ for a network/child-process-blocked
+replay of all new audit outputs. The original model is not refit or overwritten.
+
+Native-document references: CES cumulative guide, Weights pp.11-12 and Turnout
+pp.23-24; DOI https://doi.org/10.7910/DVN/II2DB6. Full numerical source queries,
+original source qualifications and all weighting choices remain in the nested
+original science packet. The copyrighted guide itself is not republished here.
