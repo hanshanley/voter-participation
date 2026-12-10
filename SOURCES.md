@@ -25,6 +25,15 @@ requests. Full new inputs/queries/source/tests and the entire original repaired
 packet are included in the complete download. The live website and older
 scientific releases remain unchanged; this is a separate research successor.
 
+[Complete nationwide release and offline reader](https://github.com/hanshanley/voter-participation/releases/tag/all-state-group-pooling-20261210)
+are published with all13complete assets and19committed bodies fully byte-verified.
+The23-member14,413,892-byte ZIP nests the entire original repaired analysis.
+Its literal extracted command passes7tests, reproduces all7numerical outputs
+and rebuilds the exact reader without external operations. The optional
+independent verifier passes915,091checks;35coupled statistical tests pass.
+GitHub server immutability is false, recorded truthfully with exact checksums
+and commit-pinned source/archive bodies.
+
 ## December 10: independent audit of the statistical repair
 
 The [complete repair audit](data/demographic-repair-audit/20261210-01/AUDIT.txt)

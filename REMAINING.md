@@ -16,6 +16,9 @@ Income/religion retain national priors rather than force a more complex model.
 Some state/group errors worsen despite lower averages, and all2024results were
 already inspected. No new local polygon allocation, personal sensitive label,
 confidence interval or silent live-reader replacement is justified by this work.
+The bounded all-state/group improvement is now delivered in the [complete release](https://github.com/hanshanley/voter-participation/releases/tag/all-state-group-pooling-20261210).
+Extract its ZIP and open index.html for the offline country/state reader; all
+numerical queries, negative comparisons and literal replay remain included.
 
 ## December 10: repair audit distinguishes improvement from population validation
 
