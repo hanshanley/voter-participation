@@ -1,5 +1,24 @@
 # Remaining work: participation and election-transition estimates
 
+## 2026 population iteration: expose denominator sensitivity, retain weak-identification limits
+
+The [current population-reference comparison](data/participation2026-population/20261210-01/)
+now supplies all-state/group alternatives using actual2026UFstate VEPtotals,
+plus explicit cohort/survival age diagnostics. These do not identify group
+eligibility, state/citizen-specific survival, migration or naturalization.
+Historical age composition improves with period survival, but conditional
+turnout does not consistently improve, so accepted points remain retained.
+Both positive/negative state results and the corrected source-date sensitivity
+are complete downloads, not an outcome-selected replacement.
+
+The Census download-host access hold still prevents fresh2026basic/ASEC inputs;
+no permitted alternative to that blocked product was used. This is an access
+constraint, not global source absence. Independent matched2026group populations,
+survey design/missingness and validated current outcomes remain genuine needs,
+especially for religion/income. Native national/state eligibility-component
+aggregation differences remain source-specific and unallocated. No new local
+polygons or individual histories are inferred; the live website is unchanged.
+
 ## Primary target: 2026, not the historical test election
 
 The [2026-focused research product](data/participation2026-primary/20261210-01/)

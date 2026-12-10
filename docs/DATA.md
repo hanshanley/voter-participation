@@ -1,5 +1,21 @@
 # Complete analysis downloads
 
+## 2026 population references and survival diagnostics
+
+[Complete reference-comparison release](https://github.com/hanshanley/voter-participation/releases/tag/participation2026-population-20261210).
+The61-member26,157,086-byte complete ZIP has SHA256
+`e807ccc499367311df2def4c0293c5b80618bfe820e83a1ee861d52b594f7fa7`.
+It includes the whole2026primary predecessor, all2,184new alternatives,
+3,672historical predictions/36scores/153state decisions/52scope decisions,
+all2,496coarse age-reference cells, all505native life-table rows and full
+five CDC PDF/XLSXpairs. Every one of thesix CSVsets is also separately
+downloadable as lossless gzip, not metadata. The older2019period experiment
+retains its complete implementation/input deltas/results. Extract and open
+index.html; `python reproduce.py` under CPython3.12verifies7focused tests,
+all7primary and7older sensitivity outputs, native XLSXcells and the reader
+byte-for-byte, with zero external operations. Original points/live defaults
+are preserved; these are conditional population-reference scenarios.
+
 ## 2026 primary country/state demographic participation estimates
 
 [Complete release and offline reader](https://github.com/hanshanley/voter-participation/releases/tag/participation2026-primary-20261210).

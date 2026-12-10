@@ -1,0 +1,42 @@
+{
+  "README.txt": {
+    "bytes": 6876,
+    "sha256": "dcaa98ad5794ed7396d602725a4c042c003949acf0283f96e02b4e9fb88d3412"
+  },
+  "complete-2026-population-alternatives.csv.gz": {
+    "bytes": 123512,
+    "sha256": "b6143ad69f35186403f67d6f4f266fc7b8af5b78f1b7c332feb379c7f6725990"
+  },
+  "complete-2026-population-controls.csv.gz": {
+    "bytes": 1739,
+    "sha256": "802e36aa445178f879d8e79393566deb3ac5bdbd4ea028c221d9942780ab3915"
+  },
+  "complete-2026-population-scope-ledger.csv.gz": {
+    "bytes": 383,
+    "sha256": "cfb11a83887ed6080a816c43887515c42776aa6644186ca1793c7c6a41dfffb5"
+  },
+  "complete-analysis.zip": {
+    "bytes": 26157086,
+    "sha256": "e807ccc499367311df2def4c0293c5b80618bfe820e83a1ee861d52b594f7fa7"
+  },
+  "complete-exploratory-age-comparisons.csv.gz": {
+    "bytes": 150224,
+    "sha256": "a3c7f569a7543c8c40fdcae6b9bd26b10b5e4180852af1133b0385d9f1f79b75"
+  },
+  "complete-exploratory-age-scores.csv.gz": {
+    "bytes": 1241,
+    "sha256": "5301214692abd86f6ca14c9e6feccf67f19df1d210b906d512d1a878e23df15c"
+  },
+  "complete-state-age-reference-decisions.csv.gz": {
+    "bytes": 9546,
+    "sha256": "e4c750334e6e469e6e46e4e0921158cfe55b6786937b41ced5efab2149384bf8"
+  },
+  "index.html": {
+    "bytes": 3786113,
+    "sha256": "6f44848161167e3b9184b56ec5db2ee58fb0d3296849288d2efc6894f2403152"
+  },
+  "summary.json": {
+    "bytes": 31424,
+    "sha256": "fcd51b588828c2c65cb5514ddb2819b5978f68203d32a686050a4eaef00be31d"
+  }
+}

@@ -1,5 +1,35 @@
 # Voter-participation source ledger
 
+## December 10: actual2026population-frame alternatives and CDC survival inputs
+
+The [new2026reference comparison](data/participation2026-population/20261210-01/README.txt)
+adds2,184conditional alternatives across all34source groups/allstates/DC/country,
+retaining every accepted point. Country age rates under current state-VEP totals
+are25.4/41.4/55.0/63.7percent, versus27.8/44.3/57.9/66.3with the frozen citizen
+reference. This is denominator sensitivity, not measured group eligibility.
+
+Newly acquired official CDC life-table PDFs/XLSX supply505native age rows;
+all3,030numeric cells match their printed PDF precision. Explicit two-year
+age-interval survival preserves80-84and85+topcodes as mixtures rather than
+inventing exact ages. Use the latest held pre-election schedules: life2017
+for target2020,2020for2022,2021for2024and2024for2026. The first2019period
+sensitivity is fully retained after the source-date correction. Survival
+improves age-composition errors, not turnout consistently; do not promote
+it as independently validated turnout or silently replace existing points.
+
+Native national/state VEPdiffer by2,215,487, not just2,435,187overseas.
+Unequal native ineligible-felon/noncitizen aggregates explain the rest of
+the arithmetic apart from rounding; why those aggregates differ remains
+unqualified. No gap is assigned to states/groups. A standing Census host
+stop prevented fresh2026CPSrequests; already-held originals remain distinct
+from newly acquired CDC inputs, with no alternate-host/cache/client bypass.
+
+[Complete reference-comparison release](https://github.com/hanshanley/voter-participation/releases/tag/participation2026-population-20261210)
+includes allsource-qualified coarse inputs, full5CDC PDF/XLSX pairs, the entire
+prior2026primary packet,3,672exploratory historical predictions/36scores/
+153state decisions, allsix complete CSVsets and literal offline replay.
+Research publication only: no live website default or prior release changes.
+
 ## December 10: 2026 is the explicit primary election
 
 The [2026 country/state/group reader and complete queries](data/participation2026-primary/20261210-01/README.txt)
