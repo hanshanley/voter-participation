@@ -21,6 +21,14 @@ Extract the full ZIP and open index.html; all source-defined groups/states,
 queries, code, tests and the whole pooling predecessor remain downloadable.
 This publication does not change the live website default or prior releases.
 
+[Actual publication and acceptance records](data/participation-access/20261210-participation2026-primary-01/publication.json)
+bind producer f6a07cbad36e1e85822a12685cb26ad71702b20d, all nine complete release
+assets and all16committed bodies to verified public bytes. The19-member complete
+ZIP reproduces allfive numerical outputs and both current/legacy reader bytes
+offline;22coupled tests pass. All1,768points/225source comparisons pass at each
+phone/desktop width. Server immutability is false, recorded without upgrading
+that guarantee; archive checksums and commit-pinned bodies remain available.
+
 ## December 10: full-state/group temporal pooling and explicit modeled references
 
 The [new full-coverage research product](data/all-state-group-pooling/20261210-01/README.txt)

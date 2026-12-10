@@ -1,0 +1,76 @@
+{
+  "archive": {
+    "bytes": 15693233,
+    "sha256": "97dd629ec17850bf9e3837dd2a5b4bcf5eca89a88abd15758d17c3963f6c6e7e"
+  },
+  "browser": {
+    "noJS_2026_country_age_rows": 4,
+    "status": "pass",
+    "viewports": [
+      {
+        "automatic_HTTP_requests": [],
+        "current_2026_comparisons": 225,
+        "model_values": 1768,
+        "page_errors": [],
+        "width": 390
+      },
+      {
+        "automatic_HTTP_requests": [],
+        "current_2026_comparisons": 225,
+        "model_values": 1768,
+        "page_errors": [],
+        "width": 1280
+      }
+    ]
+  },
+  "complete_assets": 9,
+  "complete_committed_bodies": 16,
+  "independent": {
+    "NC_state_fractions": 20,
+    "current_2026_comparisons": 225,
+    "explicit_2026_rows": 1768,
+    "independent_checks": 55503,
+    "legacy_reader_byte_identical": true,
+    "model_values_and_all_original_fields_unchanged": true,
+    "status": "pass"
+  },
+  "live_website_changed": false,
+  "live_website_revision_unchanged": "e75bd1d51ba1850acd0ea06c6dfffd25bccaafd6",
+  "model_numbers_retuned": false,
+  "offline_replay": {
+    "archive_bytes": 15693233,
+    "archive_sha256": "97dd629ec17850bf9e3837dd2a5b4bcf5eca89a88abd15758d17c3963f6c6e7e",
+    "members": 19,
+    "replay": {
+      "external_operations": 0,
+      "legacy_reader_byte_identical": true,
+      "numerical_outputs": 5,
+      "reader_byte_identical": true,
+      "status": "pass"
+    },
+    "status": "pass"
+  },
+  "producer": "f6a07cbad36e1e85822a12685cb26ad71702b20d",
+  "release_id": 477346477,
+  "release_url": "https://github.com/hanshanley/voter-participation/releases/tag/participation2026-primary-20261210",
+  "server_immutable": false,
+  "status": "pass",
+  "visual_review": {
+    "2026-age-1280.png": {
+      "bytes": 192890,
+      "sha256": "c8bdf623a979a4331fc0f3c14488b42a732849d3a891ad2b9f271e8954d85c61"
+    },
+    "2026-age-390.png": {
+      "bytes": 171514,
+      "sha256": "da652600fb3444a6390fb2c4b758af4f924f4cce3dbb3f9f0bf6f56ad110e0a4"
+    },
+    "2026-religion-1280.png": {
+      "bytes": 606173,
+      "sha256": "e902afe74b9db03da3bbef487acaff5b785602790a69b4953bb7a7250ab0e888"
+    },
+    "2026-religion-390.png": {
+      "bytes": 553107,
+      "sha256": "e70f213a60e0fef88464d250fe5733a562024ccc7c0d72fa9b0c42af39860a6c"
+    }
+  }
+}
