@@ -1,5 +1,36 @@
 # Voter-participation source ledger
 
+## December 10: independent audit of the statistical repair
+
+The [complete repair audit](data/demographic-repair-audit/20261210-01/AUDIT.txt)
+supports the matched-income improvement and conditional allocation arithmetic,
+not measured 2026 demographic turnout. Independent reconstruction matches all
+18,900 original predictions within 1.43e-13 pp. Expanded comparisons retain
+97,888 predictions, 1,736 score rows and 76,763 stress rows; 432,785 independent
+solver/SQL checks pass. Selected methods beat a flat statewide-rate baseline,
+but historical tail errors and dependence on support/unknown/population choices
+remain material. All 2024 outcomes are already seen, not a new confirmatory test.
+
+All 255 state-income feasible ranges remain 0-100%, versus a 5.35 pp median
+selected-setting width. Nonuniform missingness stress escapes that selected
+range in all 255 income cells. Religion's n100 check covers 132 cells/37states;
+308/563 named-faith priors have fewer than30cases. Thirty state religion
+reference partitions contain sample-zero groups. The new complete evidence
+ledger flags incomplete partitions and separates actual 2022 prior support
+from 2024 reference support in all 1,686 selected rows, preserving every point.
+
+Native CPS allocation-code review distinguishes unchanged original, longitudinal
+carried and allocated income rather than calling every nonzero flag hot-deck
+imputation. Public inputs retain 72 broad national class rows, each n>=754;
+raw respondent and private fine-code/state queries stay private. CES guides
+explicitly include state weighting/post-stratification, without thereby proving
+religion-specific citizen representativeness. No new design CIs are invented.
+
+The complete download nests the entire original repaired analysis, every new
+query, protocol, exact audit source/tests and independent verifier. Existing
+source releases, numerical points and live website remain unchanged. The actual
+served reader still loads original 0aa752e science, not a secretly promoted repair.
+
 ## December 10: matched-income and historical-selection repair
 
 The [corrected research analysis](data/demographic-participation-repair/20261210-01/README.txt)

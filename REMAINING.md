@@ -1,5 +1,28 @@
 # Remaining work: participation and election-transition estimates
 
+## December 10: repair audit distinguishes improvement from population validation
+
+The [independent repair audit](data/demographic-repair-audit/20261210-01/)
+finds no new arithmetic/native-code defect on the frozen inputs. CPS income
+correspondence and conditional allocation improve, but population identification,
+nonuniform missingness, current denominators and survey/design uncertainty are
+not resolved. All 255 state-income cells permit 0-100% rates under their fixed
+aggregate constraints; smaller setting spreads cannot supply confidence intervals.
+
+Corrected in a new complete evidence ledger: sample-zero reference-partition
+flags and actual prior-year support, affecting disclosure for 321 state/country
+rows without changing any numerical point. Thirty state religion partitions are
+incomplete as population references. Seven country-group holds and 105 partial
+state sums remain intact; no missing geography becomes zero or a national rate.
+
+Keep historical source descriptions and explicitly conditional research. Withhold
+measured2026/significance/population claims; obtain compatible current group
+frames and real design information before qualification. Native CPS income editing
+is associated with outcome nonresponse, so dropping edited/carried respondents
+is not an unbiased fix. New 11-query complete audit and source-specific metadata
+do not promote the repair onto the unchanged live website or close independent
+population/geographic evidence gaps. No blocked source is retried.
+
 ## December 10: statistical repairs implemented; population qualification remains open
 
 The [new repaired research product](data/demographic-participation-repair/20261210-01/)

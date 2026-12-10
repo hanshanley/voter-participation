@@ -1,0 +1,211 @@
+INDEPENDENT AUDIT OF THE DECEMBER 10 DEMOGRAPHIC REPAIR
+
+VERDICT
+Keep the source-defined historical descriptions and the repaired conditional
+allocations as research. Do not promote them to measured 2026 demographic turnout
+or interpret the selected-setting ranges as identified or survey-design uncertainty.
+The repair materially improves income source correspondence and conditional
+allocation accuracy, but does not solve population identification or nonresponse.
+No new arithmetic or native code-label defect was found in the reviewed outputs.
+One substantive disclosure omission is corrected in a new complete evidence ledger:
+reference-partition sample zeros and actual 2022 prior support are now explicit.
+All original numerical estimates and checksum-pinned archives are retained.
+
+FROZEN EVIDENCE AND AUDIT SCOPE
+Scientific producer ef63cae4742a9730072421bc57a6a803bf07a738; delivery b020422.
+Original release477151299, demographic-participation-repair-20261210.
+Complete original ZIP8970817bytes, SHA256
+6a81e6a4a06bb0198905828cc2a99ef142af510a1bb79278a96ca832f2d7faff.
+The entire 38-member original is nested in this download, not a metadata proxy.
+All50states, D.C., country/partial-country decisions and all six dimensions.
+All 2024 outcomes have already been inspected. This is post-repair scrutiny,
+not a new untouched confirmatory experiment. No new production winner is selected.
+
+WHAT THE REPAIR GETS RIGHT
+1. CPS family income and reported voting use the same source respondents and
+   civilian adult-citizen universe, rather than a CES composition scaled into CPS.
+   Weights/decimal scale, four source years, category partitions and native income
+   labels reconcile. Family income remains distinct from household income.
+2. CES native code labels, direct citizenship filtering, post-wave adult weights,
+   explicit record/nonvote/unknown classification and source exclusions are sound
+   on the frozen inputs. The 2022 and 2024 guides explicitly describe state
+   weighting/post-stratification: calling these weights national-only would be
+   inaccurate. That fact does not prove religion-specific citizen representativeness.
+3. Independent calculation reproduces all 18,900 published backtest predictions;
+   maximum difference is 1.4211e-13 percentage points. The existing native-source
+   verification is reused only after exact source/body equality, not represented
+   as a newly repeated native-record campaign.
+4. Historical-only pooling selection is reproduced. In leave-one-state-out
+   scoring of its 2018->2022 training episode, education/income/sex choices stay
+   unchanged in all51cases; age in50/51 and race49/51. These are selection
+   diagnostics, not independent samples or statistical significance.
+5. Country checks correctly retain seven unavailable religion groups and105
+   partial-state sums instead of treating absent source groups as zero population.
+6. Pew's261public composition cells are preserved independently as adult-affiliation
+   context. They are not falsely used as detailed citizen-turnout denominators.
+
+CONDITIONAL ACCURACY: A REAL, BUT LIMITED, IMPROVEMENT
+Expanded audit:97,888predictions,1,736score rows across six chronological CPS
+election pairs and the qualified CES2022->2024 pair; target-composition-supplied
+and explicitly lagged/borrowed-reference variants; seven baselines and four
+total-raw-n screens. No screen requires both yes/no cells to pass.
+
+2022->2024, n>=100, STATE-MACRO MAE in percentage points:
+Dimension        Selected repair    Flat-state rate    Supported cells/states
+Age                        3.398              8.370                 187/51
+Race/Hispanic              2.312              5.848                 103/51
+Sex                        1.139              1.666                 102/51
+Education                  2.373             10.560                 164/51
+Family income              3.537              8.859                 245/51
+Religion                   5.447              7.715                 132/37
+
+Income's advantage over weak effective-support pooling remains3.537vs4.316pp.
+Using lagged composition with declared national borrowing raises income MAE to
+3.737pp. This is still supplied the target total/population size, not a real
+prospective forecast. The selected race pooling is not always best: national
+pattern is2.241pp on2022->2024 versus selected2.312; selected education loses
+to national on2020->2022. These seen-result alternatives do not justify retuning.
+Every method/direction/screen survives in complete queries, including losses.
+
+FINDING H1: NARROW GRID SPREAD DOES NOT IDENTIFY GROUP TURNOUT
+Type: high statistical limitation; not an arithmetic defect or an undisclosed CI.
+For all255state/income cells, exact aggregate-compatible rates span0-100%,
+conditional on assumed group populations and the state ballot total. So do
+576/588religion cells,201/204age,209/255race and245/255education cells.
+Sex's median feasible width is87.78pp. Selected15-setting median widths are
+income5.35pp, age5.35, sex1.35, education6.58, race10.47, religion20.88.
+The original report already disclaims confidence intervals; this audit quantifies
+why that qualification is essential. Full witness-free algebraic feasible ranges
+condition on the chosen populations; they do not cover population/frame errors.
+Disposition: retain scenario labels; withhold measured-population/precision claims.
+
+FINDING H2: NONUNIFORM UNKNOWN PARTICIPATION DOMINATES THE SMALLER GRID
+Type: high statistical limitation.
+Five hypothetical unknown-participation assignments for each target group,
+holding other groups at their within-group MAR pattern and recalibrating to
+the SAME state total, produce median within-cell scenario widths:
+sex8.44pp, income13.80pp, religion18.23pp. These are stress widths, NOT CIs.
+At least one such case falls outside the original15-setting range in all102sex
+and255income cells, and517/588religion cells. In the complete additional-stress
+set, ranking reversals occur in51/51sex group pairs,204/510income pairs and
+1797/3167religion pairs. Counts are dependent deterministic cases, not p-values.
+Disposition: expose missingness stress separately; no inference that lower-rule
+historical unknowns are confirmed nonparticipants, and no probability assigned
+to the hypothetical assignments.
+
+FINDING H3: FROZEN POPULATION/PRIOR ASSUMPTIONS ARE NOT IN THE 15-SETTING RANGE
+Type: high transport limitation.
+A hypothetical10%smaller reference population, holding ballots fixed, changes
+income rates by median5.62pp;215/255fall outside the selected-setting range.
+All102sex cells fall outside. Prior-year2024instead of2022 changes religion
+by up to31.86pp and age by up to7.88pp. Reference-year and contrast changes
+are also retained. These alternative frames are NOT estimated true2026changes.
+UF all-ballot/VEP frames and CPS civilian citizen populations differ, including
+overseas/military/eligibility and vintage; aggregate fit is not a matched denominator.
+Disposition: no current population interpretation without independently qualified
+current frames. Preserve infeasible cases rather than clipping inputs to fit.
+
+FINDING H4: RELIGION SUPPORT DOES NOT MATCH APPARENT ALL-STATE COVERAGE
+Type: high source/support limitation; source classification is not vote truth.
+The n100religion error covers132cells/37states and79.25%of source weight,
+not every group in all51jurisdictions. Across all positive target cells, MAE
+is19.32pp/568cells/51states. Tiny-target noise contributes to that figure;
+it must NOT be interpreted as measured population error. At n30, error8.05pp
+covers255cells/48states; at n200,4.28pp covers70cells/30states.
+Among563named-faith state reference cells with2026scenarios,308have fewer
+than30prior-year post-wave cases and21have zero prior-year cases. Including
+the missing-religion category gives333/588under30 and30empty priors.
+Some fallback priors are therefore national borrowing, not local histories.
+Race also has only one n100-supported target group in17states; religion in7.
+Disposition: report exact cell/state/weight support; no inference from a51-state
+badge to every state's minority-religion precision.
+
+FINDING M1: CORRECTED REFERENCE-PARTITION AND PRIOR-SUPPORT DISCLOSURES
+Type: medium implementation/disclosure omission, corrected by the new ledger.
+Thirty state religion partitions omit one or more sample-zero source groups.
+Assigning the entire assumed state population across the remaining sample
+groups implicitly assumes zero reference share for the missing groups, even
+when their own display row is unavailable. The country-completeness fix alone
+does not qualify these within-state population partitions.
+Explicit national-reference borrowing25 changes existing religion rates by
+median0.012pp, maximum0.300pp in this diagnostic. The small typical numerical
+effect does NOT establish missing faith populations are zero or identified.
+The new complete-corrected-evidence-decisions.csv flags every affected state
+partition and six otherwise-complete country-group sums affected by them:
+321of1686selected rows. It supplies actual2022prior n/unknown weight separately
+from2024reference n; the old historical_post_or_CPS_n field used2024support.
+Every numerical point is retained exactly; no model is secretly refitted.
+
+FINDING M2: INCOME EDITING/CARRY-FORWARD AND OUTCOME NONRESPONSE ARE ASSOCIATED
+Type: medium measurement limitation, newly quantified; not a causal effect.
+In2024citizen weight,79.52%has HXFAMINC0unchanged original income,13.02%
+uses longitudinal-carried values and7.46%uses allocated values. Their voting
+unknown weights are8.87%,32.77%,37.57%, respectively. Reported-voting shares
+are69.72%,50.24%,45.09%. Census's approximately20%allocation caution must not
+be read as an exact current-year percentage of only hot-deck-imputed cases.
+Within the five income bins, restricting to unchanged-original income raises
+reported-voting shares by3.16-4.29pp. Excluding edited/carried respondents is
+a selected-frame sensitivity, NOT an unbiased correction or recommended rate.
+All72public national year/group/edit-class inputs have raw n>=754; private
+state-by-fine-code queries and raw respondent records are not redistributed.
+
+TAIL ERRORS AND WEIGHTING CHECKS
+Even with n100and known target totals/composition, worst selected errors include
+WV18-24age15.54pp; AlaskaUnder30k16.97pp; NC RomanCatholic23.38pp;
+Florida9th-12th/no-diploma13.52pp; TNBlack/nonHispanic10.79pp.
+These are source-frame discrepancies, not2026errors or population truth.
+Population-weighted MAEs are separately available: income2.84pp, religion5.10pp;
+different loss functions answer different questions and are not interchanged.
+CES pre/post religion composition differences reach8.51pp in a state/source
+cell. Missing post-wave cases are not all represented by the history-unknown
+fraction within post-wave respondents. Citizenship filtering and outcome-
+calibrated panel weights do not create an independent religion-turnout benchmark.
+Native guide state-calibration claims are respected, not erased to invent a flaw.
+
+DIMENSION/EVIDENCE DISPOSITION
+Age/race/sex/education: KEEP source-described histories and conditional research;
+WITHHOLD measured2026rates and design/significance interpretations.
+Income: KEEP matched CPS source improvement and full-denominator historical
+descriptions; disclose editing/nonresponse; WITHHOLD current population claims.
+Religion: KEEP qualified record/self-report/unknown descriptions and conditional
+calculations; CORRECT incomplete-partition/prior-support disclosures; WITHHOLD
+population rates and unsupported full-national group interpretations.
+Pew: KEEP independent public broad adult-affiliation context; DO NOT convert
+it into fine-faith citizen populations or demographic turnout.
+No critical arithmetic/source-identity bug was established. High findings are
+limitations of inference, not claims that the original already-disclaimed ranges
+were advertised as CIs. The evidence supports improvement, not full validation.
+
+PRODUCTION AND PUBLICATION BOUNDARY
+Actual served explorer and dynamically imported demographic module match the
+accepted websitee75bd1d and load original science0aa752e. The repaired research
+release has not silently replaced it. An initial HTML-only probe could not locate
+a standalone module script tag because the module is imported dynamically;
+source-bound verification resolved that harness assumption. No application fix,
+new website build, data activation or unsupported model promotion was needed.
+The live original's existing statistical limitations remain, not fixed by a
+separate research ZIP. Any future production promotion needs its own decision.
+
+REPRODUCTION AND EVIDENCE
+Independent verification imports neither estimator nor audit producer. A distinct
+additive-log-odds solver checks all97888expanded predictions and76763stress rows;
+SQLite independently checks1736score rows. Total432785independent checks pass.
+An additional360integer comparisons verify every public national income/edit
+input against all51state native-query sums. Seven focused audit tests pass;
+28coupled old/new statistical tests pass. Prior129090native/math checks and
+80000original-backtest checks are explicitly reused for unchanged originals.
+
+The complete audit download includes the ENTIRE original repair ZIP, all11new
+complete numerical query sets, protocol/freeze, disclosure-reviewed72-row native
+input, source qualifications, exact audit/packager/tests, independent verifier
+and this report. Native government codebooks are inside the original ZIP.
+CES/Pew copyrighted applications/guides, raw surveys and private fine queries
+are not republished. No blocked route/replicate download was retried.
+
+With CPython3.12+, extract the complete ZIP and run:
+  python3 reproduce.py
+This verifies all members, runs seven focused tests and reproduces all12audit
+outputs byte-for-byte with network/DNS/child-process operations blocked.
+Optional independent verification from the extracted packet:
+  python3 verify_audit_outputs.py --root . --results results --output independent-new.json
+Do not treat reproducibility or large check counts as statistical validation.

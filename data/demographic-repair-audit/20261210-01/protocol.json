@@ -1,0 +1,38 @@
+{
+  "status": "independent_post_repair_audit_not_preregistration_or_new_untouched_validation",
+  "scientific_producer": "ef63cae4742a9730072421bc57a6a803bf07a738",
+  "delivery_commit": "b02042269d8e2f4994a1e5111ec3938c0fd967a8",
+  "release_id": 477151299,
+  "complete_zip_sha256": "6a81e6a4a06bb0198905828cc2a99ef142af510a1bb79278a96ca832f2d7faff",
+  "source_scope": "all50states/DC/country, six dimensions, all acquired CPS2018/2020/2022/2024 and CES-common2022/2024 inputs",
+  "claim_under_test": "Matched inputs and historical-only pooling improve conditional source-frame allocations, not measured 2026 group population turnout",
+  "all_2024_outcomes_already_seen": true,
+  "comparisons": ["flat-state", "national", "pooled-25", "pooled-100", "pooled-500", "local", "raw-pooled-25"],
+  "historical_pairs": [[2018,2020],[2018,2022],[2018,2024],[2020,2022],[2020,2024],[2022,2024]],
+  "historical_religion_pair": [2022,2024],
+  "composition_modes": ["target-composition-supplied", "lagged-composition-with-explicit-national-pseudocount25"],
+  "support_screens": [1,30,100,200],
+  "scores": ["state_macro_MAE", "cell_MAE", "source_population_weighted_MAE", "signed_bias", "p90_absolute_error", "max_absolute_error", "supported_state_group_population_coverage", "single_supported_group_states"],
+  "selection_stability": "Replay frozen2018->2022 selection, leave each state out of scoring, compare choices across all earlier episodes diagnostically. Do not select or promote a new production winner.",
+  "2026_stress": {
+    "reference_years": [2022,2024],
+    "prior_years": [2022,2024],
+    "contrast_multipliers": [0.5,1,2],
+    "population_factors": [0.9,1,1.1],
+    "ballot_factors": [0.97,1,1.03],
+    "religion_reference_pseudocounts": [0,25,100],
+    "group_specific_unknown_assignment": [0,0.25,0.5,0.75,1],
+    "other_groups_unknown_assignment": "within-group observed-positive fraction (MAR) for diagnostic comparison",
+    "infeasible_cases": "retain explicit rejected decisions, never clip target totals"
+  },
+  "source_audit": "All cell partitions/weights/national controls; native allocation codes and meanings; citizen/prepost classification frames; Pew public 261cell completeness; no fabricated design variance",
+  "severity": {
+    "critical": "wrong participation outcome/population/identity or unsupported measured/causal claim affecting headline interpretation",
+    "high": "material group/state error, missing-as-zero population assumption, invalid comparison or unreported inferential uncertainty",
+    "medium": "misleading provenance/support/diagnostic description or reproducible edge defect",
+    "low": "nonmaterial presentation without changed interpretation"
+  },
+  "decision_rule": "Keep defensible historical descriptions, correct demonstrated defects, withhold unqualified population interpretations. Numerical improvement on seen elections does not certify 2026.",
+  "preservation": "Original releases/queries unchanged. Any correction separately versioned; no live website/model-default promotion or denied-source retry.",
+  "complete_delivery": "Full audit queries, sufficient aggregate inputs, entire original repair packet, audit source/tests/protocol/report and literal offline reproduction"
+}

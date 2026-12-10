@@ -1,0 +1,914 @@
+{
+  "corrected_qualification_rows": 1686,
+  "data_error_and_design_uncertainty_identified": false,
+  "historical_prediction_rows": 97888,
+  "historical_score_rows": 1736,
+  "identification": [
+    {
+      "cells": 204,
+      "dimension": "age",
+      "median_feasible_width_pp": 100.0,
+      "median_selected_grid_width_pp": 5.345327557436466,
+      "near_full_width": 201
+    },
+    {
+      "cells": 255,
+      "dimension": "education",
+      "median_feasible_width_pp": 100.0,
+      "median_selected_grid_width_pp": 6.577376198042458,
+      "near_full_width": 245
+    },
+    {
+      "cells": 255,
+      "dimension": "income",
+      "median_feasible_width_pp": 100.0,
+      "median_selected_grid_width_pp": 5.347785650503049,
+      "near_full_width": 255
+    },
+    {
+      "cells": 255,
+      "dimension": "race",
+      "median_feasible_width_pp": 100.0,
+      "median_selected_grid_width_pp": 10.473561525693967,
+      "near_full_width": 209
+    },
+    {
+      "cells": 588,
+      "dimension": "religion",
+      "median_feasible_width_pp": 100.0,
+      "median_selected_grid_width_pp": 20.884972047869894,
+      "near_full_width": 576
+    },
+    {
+      "cells": 102,
+      "dimension": "sex",
+      "median_feasible_width_pp": 87.78188172449313,
+      "median_selected_grid_width_pp": 1.3535115326364817,
+      "near_full_width": 11
+    }
+  ],
+  "incomplete_state_partitions": [
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 2,
+      "state": "AK",
+      "supplied_groups": 11
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "AL",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 2,
+      "state": "AR",
+      "supplied_groups": 11
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "AZ",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Buddhist;Eastern or Greek Orthodox;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 3,
+      "state": "DC",
+      "supplied_groups": 10
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Eastern or Greek Orthodox;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 2,
+      "state": "DE",
+      "supplied_groups": 11
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 3,
+      "state": "HI",
+      "supplied_groups": 10
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 3,
+      "state": "IA",
+      "supplied_groups": 10
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Eastern or Greek Orthodox;Hindu;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 4,
+      "state": "ID",
+      "supplied_groups": 9
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 2,
+      "state": "KS",
+      "supplied_groups": 11
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Muslim",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 2,
+      "state": "KY",
+      "supplied_groups": 11
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Mormon;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 4,
+      "state": "ME",
+      "supplied_groups": 9
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Mormon;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 3,
+      "state": "MS",
+      "supplied_groups": 10
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Eastern or Greek Orthodox;Hindu;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 4,
+      "state": "MT",
+      "supplied_groups": 9
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Buddhist;Hindu;Jewish;Mormon;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 6,
+      "state": "ND",
+      "supplied_groups": 7
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 2,
+      "state": "NE",
+      "supplied_groups": 11
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "NH",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "NJ",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "NM",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 2,
+      "state": "NV",
+      "supplied_groups": 11
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "OK",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Buddhist;Hindu;Mormon;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 5,
+      "state": "RI",
+      "supplied_groups": 8
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "SC",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Eastern or Greek Orthodox;Hindu;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 4,
+      "state": "SD",
+      "supplied_groups": 9
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "TN",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "UT",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Buddhist;Hindu;Mormon;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 5,
+      "state": "VT",
+      "supplied_groups": 8
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Hindu;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 2,
+      "state": "WA",
+      "supplied_groups": 11
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 1,
+      "state": "WV",
+      "supplied_groups": 12
+    },
+    {
+      "dimension": "religion",
+      "full_reference_partition_qualified": false,
+      "missing_groups": "Buddhist;Eastern or Greek Orthodox;Hindu;Muslim;Religion not supplied",
+      "reference_groups": 13,
+      "sample_zero_reference_groups": 5,
+      "state": "WY",
+      "supplied_groups": 8
+    }
+  ],
+  "independent_original_prediction_reconstruction": {
+    "maximum_difference_pp": 1.4210854715202004e-13,
+    "predictions": 18900
+  },
+  "rankings": [
+    {
+      "dimension": "age",
+      "pairs": 306,
+      "reversals": 51
+    },
+    {
+      "dimension": "education",
+      "pairs": 510,
+      "reversals": 78
+    },
+    {
+      "dimension": "income",
+      "pairs": 510,
+      "reversals": 204
+    },
+    {
+      "dimension": "race",
+      "pairs": 510,
+      "reversals": 328
+    },
+    {
+      "dimension": "religion",
+      "pairs": 3167,
+      "reversals": 1797
+    },
+    {
+      "dimension": "sex",
+      "pairs": 51,
+      "reversals": 51
+    }
+  ],
+  "scenario_stress_rows": 76763,
+  "scope": "post_repair_statistical_audit_not_new_population_validation",
+  "selection_stability_rows": 1560,
+  "source_rows": 5894,
+  "stress": {
+    "age": {
+      "ballots-0.97": {
+        "max_absolute_shift_pp": 2.3761388660234743,
+        "median_absolute_shift_pp": 1.4979581162077196,
+        "outside_15_setting_range": 77,
+        "p90_absolute_shift_pp": 1.846496568297928,
+        "rows": 204
+      },
+      "ballots-1.03": {
+        "max_absolute_shift_pp": 2.4857465493461532,
+        "median_absolute_shift_pp": 1.490861642927797,
+        "outside_15_setting_range": 69,
+        "p90_absolute_shift_pp": 1.8601881062276306,
+        "rows": 204
+      },
+      "contrast-0.5": {
+        "max_absolute_shift_pp": 13.572789983954614,
+        "median_absolute_shift_pp": 5.089311317556774,
+        "outside_15_setting_range": 191,
+        "p90_absolute_shift_pp": 11.836994351495967,
+        "rows": 204
+      },
+      "contrast-2.0": {
+        "max_absolute_shift_pp": 20.73801616578007,
+        "median_absolute_shift_pp": 9.284025254013454,
+        "outside_15_setting_range": 192,
+        "p90_absolute_shift_pp": 16.31126941070457,
+        "rows": 204
+      },
+      "frozen-reference": {
+        "max_absolute_shift_pp": 2.842170943040401e-14,
+        "median_absolute_shift_pp": 7.105427357601002e-15,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 1.4210854715202004e-14,
+        "rows": 204
+      },
+      "nonuniform-unknown": {
+        "max_absolute_shift_pp": 11.57996558985765,
+        "median_absolute_shift_pp": 4.23292250959253,
+        "outside_15_setting_range": 689,
+        "p90_absolute_shift_pp": 7.526275468772225,
+        "rows": 1020
+      },
+      "population-0.9": {
+        "max_absolute_shift_pp": 9.80044839787724,
+        "median_absolute_shift_pp": 5.423458783921504,
+        "outside_15_setting_range": 156,
+        "p90_absolute_shift_pp": 7.000929355312451,
+        "rows": 204
+      },
+      "population-1.1": {
+        "max_absolute_shift_pp": 7.000243301957688,
+        "median_absolute_shift_pp": 4.57705934164656,
+        "outside_15_setting_range": 158,
+        "p90_absolute_shift_pp": 5.657059571611968,
+        "rows": 204
+      },
+      "prior-year-2024": {
+        "max_absolute_shift_pp": 7.881250678151623,
+        "median_absolute_shift_pp": 2.821917644172279,
+        "outside_15_setting_range": 151,
+        "p90_absolute_shift_pp": 6.7375853554669,
+        "rows": 204
+      },
+      "reference-year-2022": {
+        "max_absolute_shift_pp": 1.084967066708188,
+        "median_absolute_shift_pp": 0.16219891452305113,
+        "outside_15_setting_range": 17,
+        "p90_absolute_shift_pp": 0.6156396544050332,
+        "rows": 204
+      },
+      "uniform-MAR": {
+        "max_absolute_shift_pp": 2.6543134748632724,
+        "median_absolute_shift_pp": 1.6304430007620816,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 2.147987665550884,
+        "rows": 204
+      }
+    },
+    "education": {
+      "ballots-0.97": {
+        "max_absolute_shift_pp": 2.4563708936350395,
+        "median_absolute_shift_pp": 1.446346329721571,
+        "outside_15_setting_range": 41,
+        "p90_absolute_shift_pp": 1.9039753383360662,
+        "rows": 255
+      },
+      "ballots-1.03": {
+        "max_absolute_shift_pp": 2.509429842387739,
+        "median_absolute_shift_pp": 1.452591103110322,
+        "outside_15_setting_range": 54,
+        "p90_absolute_shift_pp": 1.9437482150017387,
+        "rows": 255
+      },
+      "contrast-0.5": {
+        "max_absolute_shift_pp": 17.421565378723955,
+        "median_absolute_shift_pp": 7.220217658904502,
+        "outside_15_setting_range": 195,
+        "p90_absolute_shift_pp": 13.711959269320838,
+        "rows": 255
+      },
+      "contrast-2.0": {
+        "max_absolute_shift_pp": 21.829659398864216,
+        "median_absolute_shift_pp": 11.802410428672374,
+        "outside_15_setting_range": 216,
+        "p90_absolute_shift_pp": 17.150211320379583,
+        "rows": 255
+      },
+      "frozen-reference": {
+        "max_absolute_shift_pp": 2.1316282072803006e-14,
+        "median_absolute_shift_pp": 3.552713678800501e-15,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 1.4210854715202004e-14,
+        "rows": 255
+      },
+      "nonuniform-unknown": {
+        "max_absolute_shift_pp": 14.732396873735915,
+        "median_absolute_shift_pp": 3.9432012393474025,
+        "outside_15_setting_range": 704,
+        "p90_absolute_shift_pp": 8.504753654384727,
+        "rows": 1275
+      },
+      "population-0.9": {
+        "max_absolute_shift_pp": 9.699519598404805,
+        "median_absolute_shift_pp": 5.341449885275452,
+        "outside_15_setting_range": 161,
+        "p90_absolute_shift_pp": 7.355734302033658,
+        "rows": 255
+      },
+      "population-1.1": {
+        "max_absolute_shift_pp": 7.278364910357659,
+        "median_absolute_shift_pp": 4.369365118378141,
+        "outside_15_setting_range": 179,
+        "p90_absolute_shift_pp": 5.691296569845056,
+        "rows": 255
+      },
+      "prior-year-2024": {
+        "max_absolute_shift_pp": 6.804481200750999,
+        "median_absolute_shift_pp": 1.8302621443788922,
+        "outside_15_setting_range": 73,
+        "p90_absolute_shift_pp": 4.1125403847576765,
+        "rows": 255
+      },
+      "reference-year-2022": {
+        "max_absolute_shift_pp": 3.0531340233155007,
+        "median_absolute_shift_pp": 0.38967502618895367,
+        "outside_15_setting_range": 17,
+        "p90_absolute_shift_pp": 1.1412059666720493,
+        "rows": 255
+      },
+      "uniform-MAR": {
+        "max_absolute_shift_pp": 4.747133888514277,
+        "median_absolute_shift_pp": 1.5726670356513424,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 2.689087503202535,
+        "rows": 255
+      }
+    },
+    "income": {
+      "ballots-0.97": {
+        "max_absolute_shift_pp": 2.3425602399747305,
+        "median_absolute_shift_pp": 1.516730277597425,
+        "outside_15_setting_range": 101,
+        "p90_absolute_shift_pp": 1.8462906603476668,
+        "rows": 255
+      },
+      "ballots-1.03": {
+        "max_absolute_shift_pp": 2.4049571760508854,
+        "median_absolute_shift_pp": 1.5211958812111277,
+        "outside_15_setting_range": 96,
+        "p90_absolute_shift_pp": 1.8670755128802825,
+        "rows": 255
+      },
+      "contrast-0.5": {
+        "max_absolute_shift_pp": 8.663437190069779,
+        "median_absolute_shift_pp": 3.959082429839718,
+        "outside_15_setting_range": 157,
+        "p90_absolute_shift_pp": 7.156768977503726,
+        "rows": 255
+      },
+      "contrast-2.0": {
+        "max_absolute_shift_pp": 14.857991550041124,
+        "median_absolute_shift_pp": 7.370018245951336,
+        "outside_15_setting_range": 206,
+        "p90_absolute_shift_pp": 12.676214739671217,
+        "rows": 255
+      },
+      "frozen-reference": {
+        "max_absolute_shift_pp": 2.842170943040401e-14,
+        "median_absolute_shift_pp": 7.105427357601002e-15,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 1.4210854715202004e-14,
+        "rows": 255
+      },
+      "nonuniform-unknown": {
+        "max_absolute_shift_pp": 10.322583035135892,
+        "median_absolute_shift_pp": 4.505676593683205,
+        "outside_15_setting_range": 879,
+        "p90_absolute_shift_pp": 8.28365930860384,
+        "rows": 1275
+      },
+      "population-0.9": {
+        "max_absolute_shift_pp": 9.233765643558577,
+        "median_absolute_shift_pp": 5.621950804671648,
+        "outside_15_setting_range": 215,
+        "p90_absolute_shift_pp": 7.024781448747242,
+        "rows": 255
+      },
+      "population-1.1": {
+        "max_absolute_shift_pp": 6.913841520682325,
+        "median_absolute_shift_pp": 4.638368625306285,
+        "outside_15_setting_range": 189,
+        "p90_absolute_shift_pp": 5.578833472803136,
+        "rows": 255
+      },
+      "prior-year-2024": {
+        "max_absolute_shift_pp": 2.891901261899001,
+        "median_absolute_shift_pp": 1.749769903393343,
+        "outside_15_setting_range": 70,
+        "p90_absolute_shift_pp": 2.3507086690870223,
+        "rows": 255
+      },
+      "reference-year-2022": {
+        "max_absolute_shift_pp": 2.3032463329548705,
+        "median_absolute_shift_pp": 0.8815928221597531,
+        "outside_15_setting_range": 70,
+        "p90_absolute_shift_pp": 1.6684197032326609,
+        "rows": 255
+      },
+      "uniform-MAR": {
+        "max_absolute_shift_pp": 3.210239218696323,
+        "median_absolute_shift_pp": 1.3098159631217854,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 2.505871143373689,
+        "rows": 255
+      }
+    },
+    "race": {
+      "ballots-0.97": {
+        "max_absolute_shift_pp": 2.353157498232484,
+        "median_absolute_shift_pp": 1.5253313589682165,
+        "outside_15_setting_range": 59,
+        "p90_absolute_shift_pp": 1.881881498198905,
+        "rows": 255
+      },
+      "ballots-1.03": {
+        "max_absolute_shift_pp": 2.4329141091758757,
+        "median_absolute_shift_pp": 1.5361640217160115,
+        "outside_15_setting_range": 49,
+        "p90_absolute_shift_pp": 1.9202188190913743,
+        "rows": 255
+      },
+      "contrast-0.5": {
+        "max_absolute_shift_pp": 12.86651905198233,
+        "median_absolute_shift_pp": 4.87284720723008,
+        "outside_15_setting_range": 150,
+        "p90_absolute_shift_pp": 8.678253287370183,
+        "rows": 255
+      },
+      "contrast-2.0": {
+        "max_absolute_shift_pp": 20.618797227766343,
+        "median_absolute_shift_pp": 9.135709152121027,
+        "outside_15_setting_range": 185,
+        "p90_absolute_shift_pp": 15.414889606946439,
+        "rows": 255
+      },
+      "frozen-reference": {
+        "max_absolute_shift_pp": 3.197442310920451e-14,
+        "median_absolute_shift_pp": 7.105427357601002e-15,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 1.4210854715202004e-14,
+        "rows": 255
+      },
+      "nonuniform-unknown": {
+        "max_absolute_shift_pp": 15.12501809173088,
+        "median_absolute_shift_pp": 4.139374902998448,
+        "outside_15_setting_range": 574,
+        "p90_absolute_shift_pp": 9.360908273033376,
+        "rows": 1275
+      },
+      "population-0.9": {
+        "max_absolute_shift_pp": 9.49600870867458,
+        "median_absolute_shift_pp": 5.702500148513586,
+        "outside_15_setting_range": 168,
+        "p90_absolute_shift_pp": 7.278860069412446,
+        "rows": 255
+      },
+      "population-1.1": {
+        "max_absolute_shift_pp": 6.931639158305963,
+        "median_absolute_shift_pp": 4.594873101718505,
+        "outside_15_setting_range": 142,
+        "p90_absolute_shift_pp": 5.653153779561753,
+        "rows": 255
+      },
+      "prior-year-2024": {
+        "max_absolute_shift_pp": 8.482576663391377,
+        "median_absolute_shift_pp": 1.6650616934902729,
+        "outside_15_setting_range": 50,
+        "p90_absolute_shift_pp": 4.738187345460971,
+        "rows": 255
+      },
+      "reference-year-2022": {
+        "max_absolute_shift_pp": 1.2839026598691845,
+        "median_absolute_shift_pp": 0.20560503053264156,
+        "outside_15_setting_range": 15,
+        "p90_absolute_shift_pp": 0.6815053781860101,
+        "rows": 254
+      },
+      "uniform-MAR": {
+        "max_absolute_shift_pp": 6.455396443664675,
+        "median_absolute_shift_pp": 0.91601087199885,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 2.8323798896688244,
+        "rows": 255
+      }
+    },
+    "religion": {
+      "ballots-0.97": {
+        "max_absolute_shift_pp": 2.338028979093977,
+        "median_absolute_shift_pp": 1.5021953024705166,
+        "outside_15_setting_range": 193,
+        "p90_absolute_shift_pp": 1.8659822477590169,
+        "rows": 588
+      },
+      "ballots-1.03": {
+        "max_absolute_shift_pp": 2.3947985033475305,
+        "median_absolute_shift_pp": 1.495866552929698,
+        "outside_15_setting_range": 143,
+        "p90_absolute_shift_pp": 1.880062262037172,
+        "rows": 588
+      },
+      "contrast-0.5": {
+        "max_absolute_shift_pp": 17.108441100038256,
+        "median_absolute_shift_pp": 3.517155166849708,
+        "outside_15_setting_range": 246,
+        "p90_absolute_shift_pp": 7.485421291721102,
+        "rows": 588
+      },
+      "contrast-2.0": {
+        "max_absolute_shift_pp": 22.410533217934013,
+        "median_absolute_shift_pp": 6.778744287496231,
+        "outside_15_setting_range": 269,
+        "p90_absolute_shift_pp": 12.614899877275427,
+        "rows": 588
+      },
+      "frozen-reference": {
+        "max_absolute_shift_pp": 1.2789769243681803e-13,
+        "median_absolute_shift_pp": 4.263256414560601e-14,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 9.237055564881302e-14,
+        "rows": 588
+      },
+      "nonuniform-unknown": {
+        "max_absolute_shift_pp": 23.84465476614769,
+        "median_absolute_shift_pp": 6.105395763120136,
+        "outside_15_setting_range": 1177,
+        "p90_absolute_shift_pp": 12.269212152634775,
+        "rows": 2940
+      },
+      "population-0.9": {
+        "max_absolute_shift_pp": 9.164524029684316,
+        "median_absolute_shift_pp": 5.550352125297547,
+        "outside_15_setting_range": 235,
+        "p90_absolute_shift_pp": 7.096122218301102,
+        "rows": 588
+      },
+      "population-1.1": {
+        "max_absolute_shift_pp": 6.915766348240979,
+        "median_absolute_shift_pp": 4.570909441224764,
+        "outside_15_setting_range": 261,
+        "p90_absolute_shift_pp": 5.62517300523513,
+        "rows": 588
+      },
+      "prior-year-2024": {
+        "max_absolute_shift_pp": 31.855188757398253,
+        "median_absolute_shift_pp": 2.182623531649341,
+        "outside_15_setting_range": 217,
+        "p90_absolute_shift_pp": 8.574638630025651,
+        "rows": 588
+      },
+      "reference-year-2022": {
+        "max_absolute_shift_pp": 2.6795821957136283,
+        "median_absolute_shift_pp": 0.5739486840701602,
+        "outside_15_setting_range": 104,
+        "p90_absolute_shift_pp": 1.1500215420007365,
+        "rows": 569
+      },
+      "religion-reference-borrowing-100": {
+        "max_absolute_shift_pp": 0.811158728562944,
+        "median_absolute_shift_pp": 0.04535630280444991,
+        "outside_15_setting_range": 94,
+        "p90_absolute_shift_pp": 0.24050514049432653,
+        "rows": 588
+      },
+      "religion-reference-borrowing-25": {
+        "max_absolute_shift_pp": 0.2995930356143006,
+        "median_absolute_shift_pp": 0.011770309349422803,
+        "outside_15_setting_range": 89,
+        "p90_absolute_shift_pp": 0.07353340508845113,
+        "rows": 588
+      },
+      "uniform-MAR": {
+        "max_absolute_shift_pp": 13.607659207791766,
+        "median_absolute_shift_pp": 1.6588268050257344,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 8.58729763018415,
+        "rows": 588
+      }
+    },
+    "sex": {
+      "ballots-0.97": {
+        "max_absolute_shift_pp": 2.056939091324665,
+        "median_absolute_shift_pp": 1.5388868130635132,
+        "outside_15_setting_range": 86,
+        "p90_absolute_shift_pp": 1.83837549565367,
+        "rows": 102
+      },
+      "ballots-1.03": {
+        "max_absolute_shift_pp": 2.0598692900154845,
+        "median_absolute_shift_pp": 1.5380545678037763,
+        "outside_15_setting_range": 87,
+        "p90_absolute_shift_pp": 1.84025530833775,
+        "rows": 102
+      },
+      "contrast-0.5": {
+        "max_absolute_shift_pp": 0.4711493713627988,
+        "median_absolute_shift_pp": 0.42457140992471665,
+        "outside_15_setting_range": 52,
+        "p90_absolute_shift_pp": 0.45520506422507623,
+        "rows": 102
+      },
+      "contrast-2.0": {
+        "max_absolute_shift_pp": 0.9419035696549543,
+        "median_absolute_shift_pp": 0.8487435506748753,
+        "outside_15_setting_range": 64,
+        "p90_absolute_shift_pp": 0.9096763620248937,
+        "rows": 102
+      },
+      "frozen-reference": {
+        "max_absolute_shift_pp": 2.842170943040401e-14,
+        "median_absolute_shift_pp": 7.105427357601002e-15,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 1.4210854715202004e-14,
+        "rows": 102
+      },
+      "nonuniform-unknown": {
+        "max_absolute_shift_pp": 5.690876047450914,
+        "median_absolute_shift_pp": 3.088672328953649,
+        "outside_15_setting_range": 457,
+        "p90_absolute_shift_pp": 5.095542183556572,
+        "rows": 510
+      },
+      "population-0.9": {
+        "max_absolute_shift_pp": 7.64381627535829,
+        "median_absolute_shift_pp": 5.688545942839703,
+        "outside_15_setting_range": 102,
+        "p90_absolute_shift_pp": 6.826765013555949,
+        "rows": 102
+      },
+      "population-1.1": {
+        "max_absolute_shift_pp": 6.224134783991921,
+        "median_absolute_shift_pp": 4.662975275517219,
+        "outside_15_setting_range": 102,
+        "p90_absolute_shift_pp": 5.565051974136863,
+        "rows": 102
+      },
+      "prior-year-2024": {
+        "max_absolute_shift_pp": 0.9759677875438939,
+        "median_absolute_shift_pp": 0.8794375725457613,
+        "outside_15_setting_range": 64,
+        "p90_absolute_shift_pp": 0.9425661819350651,
+        "rows": 102
+      },
+      "reference-year-2022": {
+        "max_absolute_shift_pp": 0.03084943614547342,
+        "median_absolute_shift_pp": 0.006784259388542324,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 0.015928594729403757,
+        "rows": 102
+      },
+      "uniform-MAR": {
+        "max_absolute_shift_pp": 0.06146080050120162,
+        "median_absolute_shift_pp": 0.0553836815161759,
+        "outside_15_setting_range": 0,
+        "p90_absolute_shift_pp": 0.05937228805347488,
+        "rows": 102
+      }
+    }
+  },
+  "target2024_comparisons": [
+    {
+      "cells": 187,
+      "dimension": "age",
+      "flat_state_MAE": 8.369986246127679,
+      "selected_MAE": 3.3981672134609244,
+      "selected_method": "national",
+      "single_supported_group_states": 0,
+      "source_population_coverage_pct": 98.50835466056687,
+      "states": 51
+    },
+    {
+      "cells": 164,
+      "dimension": "education",
+      "flat_state_MAE": 10.560407964876058,
+      "selected_MAE": 2.3728372499694346,
+      "selected_method": "pooled-500",
+      "single_supported_group_states": 0,
+      "source_population_coverage_pct": 95.76481623269049,
+      "states": 51
+    },
+    {
+      "cells": 245,
+      "dimension": "income",
+      "flat_state_MAE": 8.859078411201395,
+      "selected_MAE": 3.5370006425291667,
+      "selected_method": "national",
+      "single_supported_group_states": 0,
+      "source_population_coverage_pct": 99.2179114206745,
+      "states": 51
+    },
+    {
+      "cells": 103,
+      "dimension": "race",
+      "flat_state_MAE": 5.847985536149028,
+      "selected_MAE": 2.311616436078885,
+      "selected_method": "pooled-500",
+      "single_supported_group_states": 17,
+      "source_population_coverage_pct": 92.73552197714673,
+      "states": 51
+    },
+    {
+      "cells": 102,
+      "dimension": "sex",
+      "flat_state_MAE": 1.6660872523269847,
+      "selected_MAE": 1.139489346171679,
+      "selected_method": "national",
+      "single_supported_group_states": 0,
+      "source_population_coverage_pct": 100.0,
+      "states": 51
+    },
+    {
+      "cells": 132,
+      "dimension": "religion",
+      "flat_state_MAE": 7.71523814689765,
+      "selected_MAE": 5.447199315190475,
+      "selected_method": "national",
+      "single_supported_group_states": 7,
+      "source_population_coverage_pct": 79.24990712565867,
+      "states": 37
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "status": "pass",
+  "offline": {
+    "status": "pass",
+    "archive_bytes": 14590570,
+    "archive_sha256": "ca21e1accba47a10e6b6917dd4583f8f73de9b87e8179e8e9cab266b91954c8d",
+    "members": 27,
+    "literal_command": "python3 reproduce.py",
+    "outputs_byte_identical": 12,
+    "focused_tests": 7,
+    "external_operations": 0,
+    "entire_original_repair_nested": true,
+    "optional_independent_command_passed": true,
+    "independent_checks": 432785
+  },
+  "independent_audit": {
+    "status": "pass",
+    "independent_checks": 432785,
+    "expanded_prediction_rows": 97888,
+    "stress_rows": 76763,
+    "SQL_score_rows": 1736,
+    "independent_solver": "additive log-odds, no audit/producer imports",
+    "final_output_pins": {
+      "complete-2026-additional-stress.csv": {
+        "bytes": 13635559,
+        "sha256": "7c319d46e43650ed57278754bdab76795a6bb102901ade1b356f3fd40afa0cd4"
+      },
+      "complete-additional-rank-reversals.csv": {
+        "bytes": 249107,
+        "sha256": "59bef1f02488342f7734c716fef1688896484e1bd34204e7dde36edeef61c0af"
+      },
+      "complete-corrected-evidence-decisions.csv": {
+        "bytes": 352688,
+        "sha256": "6d8f35be46e1d666b7014468dfe843f57b6ed60c47331a61f262694952a3cc53"
+      },
+      "complete-expanded-historical-predictions.csv": {
+        "bytes": 15525491,
+        "sha256": "23828bf63afe6dfa9c6c7021fc84c958f7cc81afeae1f484f1488c48d31c723d"
+      },
+      "complete-expanded-historical-scores.csv": {
+        "bytes": 357035,
+        "sha256": "b7a677d49872ec8bcab1eb176150930cd5688ef5ae20e6d3c8ce08bd15ccea10"
+      },
+      "complete-identification-versus-grid.csv": {
+        "bytes": 105605,
+        "sha256": "ce4151a3f5db04122f00c9100ccf7ae2dd63cb87dc95261d0962c8956f7c04a4"
+      },
+      "complete-national-income-allocation-audit.csv": {
+        "bytes": 10609,
+        "sha256": "9d778b43a9fbfabed5f0bbd9f9ea28cd643cfbdedf9bc67218d2656454a1a3ea"
+      },
+      "complete-nonuniform-unknown-envelopes.csv": {
+        "bytes": 359418,
+        "sha256": "9ec19a6ab3c63d65c6d247251631f4dddfa2e2c7f87152ac14331b0be50057d4"
+      },
+      "complete-reference-partition-coverage.csv": {
+        "bytes": 7820,
+        "sha256": "930d6f9e71e851e63d33839ccf097b7539b0d6c0080d595af59ee091621bac3b"
+      },
+      "complete-selection-stability.csv": {
+        "bytes": 106918,
+        "sha256": "820ac1a6b45a3e5bf1d10bab21a5c330f5b2bd94d864695f0e69ee0b153ca78d"
+      },
+      "complete-source-frame-audit.csv": {
+        "bytes": 849385,
+        "sha256": "54f5eb9812e7018f46e4a3acb59c73148497d21534d87e050748ffb84a4c048c"
+      },
+      "summary.json": {
+        "bytes": 29987,
+        "sha256": "bb1a732f73cdfdb335af1b2ee7549173a7878e3bf9ed20bb3fb55526c40351db"
+      }
+    }
+  },
+  "actual_live_binding": {
+    "status": "pass",
+    "live_explorer_sha256": "f2d352aa3a903bb60dd97dbbd4331d198ca4ab5bf21547a5448e155f603d53ac",
+    "live_demographic_module_sha256": "8a8e4cf29da48a164c1d99639c5acef3da4980fc3fc4ee6ed68d2d08661023b4",
+    "served_science": "0aa752eec935fab8421cb95c6f13fd0e3c91b941",
+    "same_as_accepted_website": "e75bd1d51ba1850acd0ea06c6dfffd25bccaafd6",
+    "repair_science_not_silently_served": true,
+    "standalone_HTML_script_tag_not_required": true,
+    "page_sha256": "8bd409d693535919b45616295542204f36796979e56fce797c8513e42a26a159"
+  },
+  "coupled_tests": 28,
+  "all2024_outcomes_already_seen": true,
+  "model_points_changed": false,
+  "correction": "Complete evidence ledger adds reference-partition/sample-zero and2022prior-support fields; all1686conditionalpoints unchanged",
+  "original_archive_preserved": true
+}

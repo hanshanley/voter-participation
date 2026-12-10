@@ -1,0 +1,16 @@
+{
+  "scope": "Independent post-repair statistical audit; no critical arithmetic/native identity error established",
+  "findings": [
+    {"id":"H1","severity":"high","kind":"statistical_identification_limitation","title":"Grid spread does not identify population turnout","evidence":"complete-identification-versus-grid.csv","affected":"all six dimensions; all255state-income feasible ranges0-100%","disposition":"retain conditional research; withhold measured2026and confidence/identification interpretations"},
+    {"id":"H2","severity":"high","kind":"missingness_limitation","title":"Uniform missingness grid misses group-specific alternatives","evidence":"complete-nonuniform-unknown-envelopes.csv; complete-additional-rank-reversals.csv","affected":"all102sex/all255income/517of588religion cells have an alternative outside15setting range","disposition":"publish complete nonuniform missingness stress separately; not a confidence interval"},
+    {"id":"H3","severity":"high","kind":"population_transport_limitation","title":"Reference population and prior transport are outside the smaller grid","evidence":"complete-2026-additional-stress.csv","affected":"all six dimensions; frozen2024citizen reference versus2026UFballots","disposition":"withhold current population qualification pending compatible independent frames; retain all stress/infeasible decisions"},
+    {"id":"H4","severity":"high","kind":"source_support_limitation","title":"All-state access does not establish all-group accuracy","evidence":"complete-expanded-historical-scores.csv; complete-corrected-evidence-decisions.csv","affected":"religionn100132cells/37states;308of563named-faith priors below30","disposition":"keep all queries with exact support/weight coverage; no automatic population inference from statewide badges"},
+    {"id":"M1","severity":"medium","kind":"implementation_disclosure_omission","title":"Incomplete reference partitions and actual prior-year support need explicit flags","evidence":"complete-reference-partition-coverage.csv; complete-corrected-evidence-decisions.csv","affected":"30state religion partitions;321selected state/country rows","disposition":"corrected in new complete evidence ledger; every numeric point unchanged; no silent live-site promotion","fixed":true},
+    {"id":"M2","severity":"medium","kind":"measurement_limitation","title":"Income editing/carry-forward is associated with voting nonresponse","evidence":"complete-national-income-allocation-audit.csv","affected":"four CPS years;2024unchanged8.87%unknown versus32.77%carried/37.57%allocated","disposition":"publish exact broad national classes and denominators; do not treat exclusion as an unbiased correction"}
+  ],
+  "retained_positive_findings": ["native matched CPS income is a real improvement", "selected conditional methods beat flat-state baseline", "original18900predictions independently reproduced", "historical selection mostly stable to one-state scoring exclusions", "seven incomplete country groups remain held", "Pew composition is correctly kept as independent adult context"],
+  "numerical_model_retuned": false,
+  "live_website_changed": false,
+  "all2024outcomes_already_seen": true,
+  "design_confidence_intervals_claimed": false
+}
