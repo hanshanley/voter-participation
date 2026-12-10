@@ -1,5 +1,30 @@
 # Voter-participation source ledger
 
+## December 10: full-state/group temporal pooling and explicit modeled references
+
+The [new full-coverage research product](data/all-state-group-pooling/20261210-01/README.txt)
+supplies all1,768country/state/DC/group scenarios across34qualified source groups.
+Regularized multielection state/group residuals use same-election-type national
+anchors. CPS methods are selected only on rolling2020/2022targets using lagged
+composition and supplied state totals;2024checks are exploratory, already seen.
+On matching2024comparison rules, temporal pooling lowers state-macro error from
+2.742to2.667ppage,2.373to2.199race,0.935to0.909sex and2.295to2.127education.
+Income and religion retain the simpler national prior; not every state improves.
+All306state comparison decisions retain worsened and unsupported evaluations.
+
+Explicit national-pseudocount25reference borrowing supplies75sample-zero state
+groups and seven formerly partial national groups with modeled calculations,
+not new observations or recovered private cells. National groups sum all51state/DC
+models. The107,536expanded stress rows keep group-specific unknown responses,
+population/ballot/prior/reference/contrast/method sensitivities alongside exact
+feasible limits; no confidence intervals or measured2026population rates are claimed.
+
+A self-contained country/state reader has checked all1,768rows at390/1280px,
+natural group ordering, explicit source-zero warnings and no automatic network
+requests. Full new inputs/queries/source/tests and the entire original repaired
+packet are included in the complete download. The live website and older
+scientific releases remain unchanged; this is a separate research successor.
+
 ## December 10: independent audit of the statistical repair
 
 The [complete repair audit](data/demographic-repair-audit/20261210-01/AUDIT.txt)

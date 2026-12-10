@@ -1,0 +1,74 @@
+{
+  "status": "pass",
+  "offline": {
+    "status": "pass",
+    "members": 23,
+    "archive_bytes": 14413892,
+    "archive_sha256": "1b1333c6f3f3c78e31e5692793c8557c2755fb21e587ec2781ff2507b3f6cbe3",
+    "numerical_outputs_byte_identical": 7,
+    "reader_byte_identical": true,
+    "focused_tests": 7,
+    "coupled_tests": 35,
+    "external_operations": 0,
+    "entire_original_repair_nested": true,
+    "optional_independent_checks": 915091
+  },
+  "independent": {
+    "status": "pass",
+    "independent_checks": 915091,
+    "selected_methods": {
+      "age": "temporal-2000-h4",
+      "race": "temporal-100-h4",
+      "sex": "temporal-2000-h4",
+      "education": "temporal-500-hinf",
+      "income": "national",
+      "religion": "national"
+    },
+    "verified_state_vectors": 15402,
+    "verified_scenario_rows": 107536,
+    "full_scope_rows": 1768,
+    "modeled_reference_zero_state_rows": 75,
+    "no_audit_or_model_imports": true,
+    "output_pins": {
+      "complete-2026-expanded-scenarios.csv": "987edc03ea0f21d0a4ec76983b0cd93906ce868d0a5518a1c64385106835f141",
+      "complete-all-state-group-estimates.csv": "a5af0b8614482c655ac352f3df0d78ee143fbd82c99357ea56b8db154e25c3e0",
+      "complete-historical-selection.csv": "a1e9e5200ffc0ec93ed86d8c1326dc1cc1723ce79f68d27862a17e50a7d1deab",
+      "complete-rolling-historical-predictions.csv": "8e5ee8aad8c07eaa0d82e5ae472c96a0f487364d14b01a3192562b672199e2c8",
+      "complete-rolling-historical-scores.csv": "1a1c425ee8fc3192f499cc0c4909a30ea3afab50a417b178324c9231d46d0269",
+      "complete-state-improvement-decisions.csv": "e0d49a60a20aea5a7f2641e209108c792fa9096a7dfeedd2373314d28ace76b2",
+      "summary.json": "a414bbf28c9dca6f5003c7c0277f910b0f1bffc8af16f09f768876affd8dafec"
+    }
+  },
+  "browser": {
+    "status": "pass",
+    "reader_sha256": "9abf71aa4ffe20306cb566b12bb827039d76a3cd613d53a771fe04c8ddbc8565",
+    "matrices": [
+      {
+        "width": 390,
+        "exact_model_rows": 1768,
+        "page_errors": [],
+        "overflow": false
+      },
+      {
+        "width": 1280,
+        "exact_model_rows": 1768,
+        "page_errors": [],
+        "overflow": false
+      }
+    ],
+    "no_javascript_country_rows": 4,
+    "automatic_external_requests": 0
+  },
+  "final_reader_binding": {
+    "status": "pass",
+    "final_reader_uses_byte_identical_primary_CSV": true,
+    "reader_sha256": "9abf71aa4ffe20306cb566b12bb827039d76a3cd613d53a771fe04c8ddbc8565",
+    "models_and_scenarios_unchanged_by_boundary_fix": true,
+    "coupled_tests": 35,
+    "independent_final_checks": 915091
+  },
+  "coupled_tests": 35,
+  "complete_rows": 1768,
+  "modeled_sample_zero_state_rows": 75,
+  "live_website_changed": false
+}

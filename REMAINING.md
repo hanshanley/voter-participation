@@ -1,5 +1,22 @@
 # Remaining work: participation and election-transition estimates
 
+## December 10: every qualified state/group now has an explicit modeled calculation
+
+The [full-coverage pooled research successor](data/all-state-group-pooling/20261210-01/)
+provides34source-defined groups for all50states/DC and the country, including
+explicitly borrowed references at75state sample zeros. This addresses modeled
+coverage and stabilizes historical conditional allocation; it does not create
+observed faith populations or qualify every state's population accuracy.
+Expanded missingness/reference/population stress and full positive/negative
+state comparisons remain accessible in the complete download/offline reader.
+
+Independent current group population frames, design variance, missingness and
+current validated demographic outcomes remain genuine scientific prerequisites.
+Income/religion retain national priors rather than force a more complex model.
+Some state/group errors worsen despite lower averages, and all2024results were
+already inspected. No new local polygon allocation, personal sensitive label,
+confidence interval or silent live-reader replacement is justified by this work.
+
 ## December 10: repair audit distinguishes improvement from population validation
 
 The [independent repair audit](data/demographic-repair-audit/20261210-01/)
