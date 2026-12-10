@@ -1,5 +1,26 @@
 # Voter-participation source ledger
 
+## December 10: 2026 is the explicit primary election
+
+The [2026 country/state/group reader and complete queries](data/participation2026-primary/20261210-01/README.txt)
+put November 3, 2026 first. All 1,768 conditional model values are unchanged;
+new election-year/date/measure fields distinguish them from 2024 references
+and historical tests. No current partisan results were used to retune them.
+
+Alongside the model, 73 already-held 2026 SSRS/CNN religion tables supply 225
+compatible-label source comparisons across 45 states and US50. Voter composition
+is not turnout. Alternative ballot-scaled/reference-population ratios remain
+conditional; 16 infeasible combinations are retained, never clipped. Every
+office/question remains separate within the same study. US50 comparisons exclude
+D.C. in both terms, unlike the all-51-jurisdiction country model. The complete
+49,798-row NC2026native record-fraction query is included, with 20 state rows
+shown separately, not relabeled eligible-population turnout or CPS age groups.
+
+[Complete 2026 research release](https://github.com/hanshanley/voter-participation/releases/tag/participation2026-primary-20261210).
+Extract the full ZIP and open index.html; all source-defined groups/states,
+queries, code, tests and the whole pooling predecessor remain downloadable.
+This publication does not change the live website default or prior releases.
+
 ## December 10: full-state/group temporal pooling and explicit modeled references
 
 The [new full-coverage research product](data/all-state-group-pooling/20261210-01/README.txt)

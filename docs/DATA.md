@@ -1,5 +1,19 @@
 # Complete analysis downloads
 
+## 2026 primary country/state demographic participation estimates
+
+[Complete release and offline reader](https://github.com/hanshanley/voter-participation/releases/tag/participation2026-primary-20261210).
+The19-member15,693,233-byte complete ZIP has SHA256
+`97dd629ec17850bf9e3837dd2a5b4bcf5eca89a88abd15758d17c3963f6c6e7e`.
+It includes all1,768explicit2026model rows,225current-source religion comparisons,
+20NCstate record fractions,52complete scope decisions, all73native source tables,
+the full49,798-row NC source query and the ENTIRE accepted pooling predecessor.
+Allfour new CSVs are additionally available as complete lossless gzip downloads.
+Extract and open index.html; CPython3.12 `python reproduce.py` recalculates allfive
+outputs and the reader with no external operations, preserving legacy reader bytes.
+These are conditional participation estimates, not party choice or measured group
+turnout. No live website default or old download is replaced.
+
 ## November 18: Virginia automatic models and Oregon evidence verified live
 
 Thirteen House states now update all nine variants: 117 frames, up from 12/108; 20 formerly qualified states remain frozen. Oregon's six contests/20 candidates refresh automatically but retain their explicit write-in/model hold. Virginia supplies 11 reconciled contests/47 candidates. Actual hosted revision delivery, 22+171 public/offline outputs, unchanged no-op and 288 production model values pass. Participation coverage does not increase; 259 district comparisons and Senate reader/export agreement 28/28 remain. [Complete numerical handoff, sources, downloads and commands](../data/participation-access/20261118-or-va-automatic-models-01/REPORT.md). Two additional CO comparisons remain prepared, not deployed. Earlier coverage snapshots below are historical.

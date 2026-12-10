@@ -1,0 +1,33 @@
+{
+  "US_model_includes_DC": true,
+  "US_poll_comparisons_exclude_DC_in_both_terms": true,
+  "country2026_age": [
+    {
+      "conditional_pct": 27.796202028805666,
+      "group": "18-24"
+    },
+    {
+      "conditional_pct": 44.28025600441745,
+      "group": "25-44"
+    },
+    {
+      "conditional_pct": 57.92147989584819,
+      "group": "45-64"
+    },
+    {
+      "conditional_pct": 66.33167348175442,
+      "group": "65+"
+    }
+  ],
+  "current_religion_comparisons": 225,
+  "model_numbers_retuned": false,
+  "model_rows": 1768,
+  "native_NC_state_fraction_rows": 20,
+  "native_religion_tables": 73,
+  "poll_composition_not_within_group_turnout": true,
+  "scopes": 52,
+  "source_newly_acquired": false,
+  "states_with_current_religion_composition": 45,
+  "target_election_date": "2026-11-03",
+  "target_election_year": 2026
+}

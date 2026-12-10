@@ -36,15 +36,49 @@ geography.disabled=false;dimension.disabled=false;geography.addEventListener('ch
 </script></body></html>'''
 
 
-def build(original,results,output):
-    with (results/'complete-all-state-group-estimates.csv').open() as stream:rows=list(csv.DictReader(stream))
+EVIDENCE_SCRIPT='''
+function renderEvidence(state,field){const box=document.querySelector('#current-evidence');box.replaceChildren();
+if(field==='religion'){const evidence=payload.evidence.filter(r=>r.state_code===(state==='US'?'US50':state));
+box.append(node('h2','2026 survey evidence'+(state==='US'?' · 50 states, excluding D.C.':'')));
+if(!evidence.length){box.append(node('p','No state-specific table is supplied in this retained study. The 2026 estimates below remain modeled; national survey shares have not been assigned to this state.','note'));return}
+box.append(node('p','Voter-composition shares are not within-group turnout. The alternative rate scales those shares by 2026 ballots and the assumed group population. Different office/question views are the same study, not independent samples.','note'));
+const sources=[...new Set(evidence.map(r=>r.race_type+'|'+r.source_question_id))].sort((a,b)=>Number(b.split('|')[1])-Number(a.split('|')[1])||a.localeCompare(b));
+for(const [i,key] of sources.entries()){const parts=evidence.filter(r=>r.race_type+'|'+r.source_question_id===key);const details=document.createElement('details');details.open=i===0;const first=parts[0];details.append(node('summary',({HG:'House',SG:'Senate',GG:'Governor'}[first.race_type]||first.race_type)+' survey context · '+(first.source_question_id==='100326'?'detailed religion':'broad religion')));
+for(const r of parts){const supplied=r.source_voter_composition_pct!=='';const value=r.poll_scaled_conditional_rate_pct===''?(supplied?'infeasible assumed frames; not clipped':'not supplied'):Number(r.poll_scaled_conditional_rate_pct).toFixed(1)+'%';const evidenceRow=node('p',r.group+': '+(supplied?Number(r.source_voter_composition_pct).toFixed(0)+'% of 2026 poll voters':'2026 poll share not supplied')+'; ballot-scaled/reference-population scenario '+value+'.','range');Object.assign(evidenceRow.dataset,{office:r.race_type,question:r.source_question_id,group:r.group,share:r.source_voter_composition_pct,rate:r.poll_scaled_conditional_rate_pct});details.append(evidenceRow)}
+details.append(node('p','Native source timestamp: '+first.source_native_timestamp+'. Rounded shares and population correspondence remain uncertain. No confidence interval is supplied.','support'));box.append(details)}
+}else if(state==='NC'&&['age','race','sex'].includes(field)){const kinds={age:['age'],race:['race_code','ethnic_code'],sex:['sex_code']};const evidence=payload.nc.filter(r=>kinds[field].includes(r.dimension));
+box.append(node('h2','Official NC 2026 record fractions'));
+box.append(node('p','History credits divided by the election-day registration stock—not eligible-population turnout or necessarily unique ballots. These native categories/age boundaries are not matched to the modeled groups below. Race and ethnicity are separate, overlapping partitions.','note'));
+for(const r of evidence)box.append(node('p',r.dimension+' · '+(r.group_code||'native blank')+': '+Number(r.source_registered_fraction_pct).toFixed(1)+'% ('+Number(r.history_credits).toLocaleString('en-US')+' history credits / '+Number(r.election_day_registration_stock).toLocaleString('en-US')+' registered source records).','support'));
+}}
+'''
+
+
+def build(original,results,output,*,focus2026=False):
+    with (results/('complete-2026-model-estimates.csv' if focus2026 else 'complete-all-state-group-estimates.csv')).open() as stream:rows=list(csv.DictReader(stream))
     with zipfile.ZipFile(original) as archive:uf=json.loads(archive.read('inputs/UF-original-qualified-frame.json'))
     names={r['state_code']:r['state'] for r in uf['rows']};names['US']='United States'
     scopes=['US']+sorted((s for s in names if s!='US'),key=lambda s:names[s])
     options=''.join('<option value="'+html.escape(s)+'">'+html.escape(names[s])+'</option>' for s in scopes)
     fallback=''.join('<article class="row"><div class="row-head"><h3 class="group">'+html.escape(r['group'])+'</h3><div class="point">'+format(float(r['conditional_pct']),'.1f')+'%</div></div><p class="range">Conditional modeled reference; not observed turnout.</p></article>' for r in rows if r['state']=='US' and r['dimension']=='age')
-    data=json.dumps(dict(names=names,rows=rows),sort_keys=True,separators=(',',':')).replace('<',r'\u003c')
-    body=TEMPLATE.replace('@@OPTIONS@@',options).replace('@@FALLBACK@@',fallback).replace('@@DATA@@',data).encode()
+    payload=dict(names=names,rows=rows);template=TEMPLATE
+    if focus2026:
+        if any(r['election_year']!='2026' or r['election_date']!='2026-11-03' for r in rows):raise ValueError('Reader target must be explicit2026')
+        with (results/'complete-2026-current-religion-comparisons.csv').open() as stream:payload['evidence']=list(csv.DictReader(stream))
+        with (results/'complete-2026-NC-state-record-fractions.csv').open() as stream:payload['nc']=list(csv.DictReader(stream))
+        template=template.replace('Participation scenarios: every state and supported group','2026 participation estimates: every state and supported group')
+        template=template.replace('<h1>Participation scenarios</h1><p>Every state and supported group, with the assumptions visible.</p>',
+                                  '<h1>2026 participation estimates</h1><p>November 3, 2026 general election · Country, all 50 states and D.C.</p>')
+        template=template.replace('<strong>Not measured 2026 turnout.</strong>', '<strong>Model-estimated, not observed group turnout.</strong> The target is 2026; 2024 is a reference year and historical test, not the result year.')
+        template=template.replace('United States · Age</h2>','2026 · United States · Age</h2>')
+        template=template.replace('Conditional participation percentage within each assumed group.','2026 conditional participation percentage within each assumed group.')
+        template=template.replace('<main id="rows"','<section id="current-evidence"></section><main id="rows"')
+        template=template.replace("payload.names[state]+' · '+labels[field]","'2026 · '+payload.names[state]+' · '+labels[field]")
+        template=template.replace('rows.dataset.dimension=field;}', 'rows.dataset.dimension=field;renderEvidence(state,field);}')
+        template=template.replace('geography.disabled=false;',EVIDENCE_SCRIPT+'\ngeography.disabled=false;')
+        template=template.replace('all-state-group-pooling-20261210','participation2026-primary-20261210')
+    data=json.dumps(payload,sort_keys=True,separators=(',',':')).replace('<',r'\u003c')
+    body=template.replace('@@OPTIONS@@',options).replace('@@FALLBACK@@',fallback).replace('@@DATA@@',data).encode()
     with output.open('xb') as stream:stream.write(body)
     return len(body)
 
@@ -52,4 +86,5 @@ def build(original,results,output):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     for name in ('original','results','output'):parser.add_argument('--'+name,type=Path,required=True)
-    args=parser.parse_args();print(build(args.original,args.results,args.output))
+    parser.add_argument('--focus2026',action='store_true')
+    args=parser.parse_args();print(build(args.original,args.results,args.output,focus2026=args.focus2026))

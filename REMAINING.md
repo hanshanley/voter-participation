@@ -1,5 +1,22 @@
 # Remaining work: participation and election-transition estimates
 
+## Primary target: 2026, not the historical test election
+
+The [2026-focused research product](data/participation2026-primary/20261210-01/)
+now names the target in its reader and every modeled export. All 1,768 estimates
+remain conditional. Current2026religion composition and NC native registered-
+source fractions are displayed as distinct evidence tiers, not interchangeable
+population turnout. Current-source alternatives can differ substantially from
+historical-pattern points: the US50Muslim example is 20.3% versus 76.7% under
+the same assumed population. This is sensitivity, not a validated correction.
+
+Matched 2026 group-population denominators, design variance and validated current
+outcomes remain genuine needs. No native state religion table is supplied here
+for IN/MO/ND/UT/WA or D.C.; national shares are not assigned to those states.
+Sixteen current-source/population combinations imply rates above100% and remain
+explicitly infeasible. Historical2024tests do not establish2026population truth.
+The live website and older complete releases are preserved unchanged.
+
 ## December 10: every qualified state/group now has an explicit modeled calculation
 
 The [full-coverage pooled research successor](data/all-state-group-pooling/20261210-01/)

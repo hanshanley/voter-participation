@@ -1,0 +1,34 @@
+{
+  "README.txt": {
+    "bytes": 5204,
+    "sha256": "bb7380a0525e65d6a1132b64fafd7dbcbb9ede8fa4c53970d96ea1ce781c9d32"
+  },
+  "complete-2026-NC-state-record-fractions.csv.gz": {
+    "bytes": 935,
+    "sha256": "d83d2fb398ec9ae147506d7b0298c5cf21a217f7d54232c595b0e92ceaa8a8c6"
+  },
+  "complete-2026-current-religion-comparisons.csv.gz": {
+    "bytes": 22432,
+    "sha256": "e09b850a522f84d6f96a88f7eb9a891fbe696ecb0f98b2f254a79eeb8460b438"
+  },
+  "complete-2026-evidence-coverage.csv.gz": {
+    "bytes": 452,
+    "sha256": "7ae89fa6a9adabee59134c00b93ed68e479c0dda6b385e060d664ccb85469b85"
+  },
+  "complete-2026-model-estimates.csv.gz": {
+    "bytes": 134750,
+    "sha256": "3c3a4e0f5042f3695a4f5505d40e1b4e09481b32347990a8f182eef6b2485d7e"
+  },
+  "complete-analysis.zip": {
+    "bytes": 15693233,
+    "sha256": "97dd629ec17850bf9e3837dd2a5b4bcf5eca89a88abd15758d17c3963f6c6e7e"
+  },
+  "index.html": {
+    "bytes": 2392397,
+    "sha256": "68cebaeb96856c7a52e63c9f7e8838ecd4c267c90622edf27a44bcef055276e1"
+  },
+  "summary.json": {
+    "bytes": 828,
+    "sha256": "4eca7068ef9772baaad3a625fb0fdc7298a44d194b326f0707976221c93716f6"
+  }
+}
