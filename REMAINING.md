@@ -20,6 +20,9 @@ does not replace the old broader grid or eliminate the wide exact feasible limit
 The live website remains the prior separately labeled conditional product, not
 this research successor. No new local polygon allocation or measured 2026 group
 turnout is qualified, and independent population-validation prerequisites stay open.
+The bounded repair/source-discovery release is delivered: [complete download](https://github.com/hanshanley/voter-participation/releases/tag/demographic-participation-repair-20261210).
+Its eight-output literal offline replay and complete anonymous public-byte checks
+pass; that delivery does not close the population-qualification gaps above.
 
 ## December 10: statistical audit keeps the nationwide layer scenario-only
 

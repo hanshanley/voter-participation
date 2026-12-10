@@ -27,6 +27,13 @@ not promote 2026 scenarios into observed population turnout.
 Seven incomplete country religion groups stay held; all 105 partial-state sums
 are separately retained with missing-state lists, never presented as national.
 
+[Complete release and query downloads](https://github.com/hanshanley/voter-participation/releases/tag/demographic-participation-repair-20261210)
+are published and fully byte-verified: all 13 release assets and 19 committed
+source bodies. The 8,970,817-byte, 38-member ZIP reproduces all eight numerical
+outputs through its literal offline command; seven portable tests and 21 coupled
+tests pass. GitHub reports server immutability false; exact checksums and the
+commit-pinned archive are supplied rather than claiming a server lock.
+
 ## December 10: statistical scrutiny of nationwide demographic scenarios
 
 The [complete statistical audit](data/nationwide-demographic-statistical-audit/20261210-01/AUDIT.txt)
