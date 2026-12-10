@@ -1,0 +1,46 @@
+{
+  "README.txt": {
+    "bytes": 8831,
+    "sha256": "86a479cc8482440da4b5757036f4efe7c33c667aea3fe460b458fe8c67d36afd"
+  },
+  "complete-2026-conditional-scenarios.csv.gz": {
+    "bytes": 678150,
+    "sha256": "b9a276ddf48bf541dbf9ee5e80f12b700956ef5d36c2356d190098ea87676c45"
+  },
+  "complete-2026-partial-country-allocations.csv.gz": {
+    "bytes": 3553,
+    "sha256": "fe95052ad72a5c374fd0557c48bf34ed6894894356324b34b1b3d360adfd2153"
+  },
+  "complete-2026-scope-decisions.csv.gz": {
+    "bytes": 6755,
+    "sha256": "36769ce13b980f7e3d76257bb586f24b76a23f8986d4b418a03520601249da36"
+  },
+  "complete-2026-selected-and-ranges.csv.gz": {
+    "bytes": 96511,
+    "sha256": "eb32e562efd8663ae650799955a27910cfed2c6102ea1c1fc34aa42011fa7572"
+  },
+  "complete-analysis.zip": {
+    "bytes": 8970817,
+    "sha256": "6a81e6a4a06bb0198905828cc2a99ef142af510a1bb79278a96ca832f2d7faff"
+  },
+  "complete-historical-predictions.csv.gz": {
+    "bytes": 571595,
+    "sha256": "e2351a1f2e790fdfa480d54bf1020ae35996e9b9b634105da50321a5cda5f828"
+  },
+  "complete-historical-scores.csv.gz": {
+    "bytes": 1983,
+    "sha256": "41884ff9ddd5c9ca368fb825594e5a138be9cb8b0b3f79d0af09f0eda3b6bfcd"
+  },
+  "complete-historical-source-classifications.csv.gz": {
+    "bytes": 521634,
+    "sha256": "91a4d9162ab6ea4491b48d6f2a2d1408ff69c9cf8c72efd45f19b2f6cf0b28c4"
+  },
+  "complete-public-Pew-RLS-composition.csv.gz": {
+    "bytes": 2613,
+    "sha256": "15538aedf2792cc1243f58724786693b91010fc30e6de48dfd51d7f510b74404"
+  },
+  "summary.json": {
+    "bytes": 29932,
+    "sha256": "f1f7bf9620f552ae47d2680d356cff8b09780ccc5e4451f44a6a8eba5ddcd181"
+  }
+}

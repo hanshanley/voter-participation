@@ -1,5 +1,32 @@
 # Voter-participation source ledger
 
+## December 10: matched-income and historical-selection repair
+
+The [corrected research analysis](data/demographic-participation-repair/20261210-01/README.txt)
+uses CPS-native family income and citizen voting denominators in 2018/2020/2022/2024,
+instead of the earlier hypothetical CES-to-CPS income composition. Pooling is
+selected on 2018->2022 before the new 2024 CPS income outcomes are calculated.
+On that new given-total/source-composition check, state-macro error is 3.537 pp
+versus 4.316 for fixed weak pooling, across 245 n>=100 cells in all 51 states/DC.
+Other 2024 dimensions had already been inspected and remain exploratory checks.
+
+Held CES common-content files supply direct citizenship, post-wave adult weights
+and actual recorded-voting classifications for religion; unresolved records and
+contradictory reports remain unknown. Newly captured public Pew RLS aggregates
+supply 261 broad religion-composition cells across 87 geographies, including every
+state/DC. These adult-affiliation percentages are independent context, not fine
+religious citizen denominators or turnout. Account-gated respondent data are not
+used. Declared CPS replicate weights remain access-held, so no design CIs are
+invented. Native codebooks caution approximately 20 percent income allocation.
+
+The complete download contains all 5,894 historical source rows, 18,900 historical
+predictions, 25,290 conditional scenarios and all 1,768 scope decisions, plus the
+complete inputs/code/tests and literal offline replay. Original science, audit,
+live defaults and historical downloads are preserved. This separate repair does
+not promote 2026 scenarios into observed population turnout.
+Seven incomplete country religion groups stay held; all 105 partial-state sums
+are separately retained with missing-state lists, never presented as national.
+
 ## December 10: statistical scrutiny of nationwide demographic scenarios
 
 The [complete statistical audit](data/nationwide-demographic-statistical-audit/20261210-01/AUDIT.txt)

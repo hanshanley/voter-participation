@@ -1,0 +1,73 @@
+{
+  "status": "pass",
+  "packet": {
+    "status": "pass",
+    "members": 38,
+    "outputs": 8,
+    "focused_tests": 7,
+    "external_operations": 0,
+    "archive_bytes": 8970817,
+    "archive_sha256": "6a81e6a4a06bb0198905828cc2a99ef142af510a1bb79278a96ca832f2d7faff",
+    "actual_command": "python3 reproduce.py"
+  },
+  "independent_source_math": 129090,
+  "independent_backtest_checks": 80000,
+  "independent_Pew_cells": 261,
+  "country_completeness_correction": {
+    "status": "pass",
+    "independent_comparisons": 25438,
+    "previous_independent_native_checks_reused": 129090,
+    "previous_independent_backtest_checks_reused": 80000,
+    "selection_functions_AST_unchanged": [
+      "rate",
+      "pooled_rate",
+      "calibrate",
+      "backtest",
+      "scores",
+      "select_models"
+    ],
+    "all_historical_outputs_byte_identical": true,
+    "complete_scenarios": 25290,
+    "partial_country_rows": 105,
+    "incomplete_country_groups": 7,
+    "rows_neither_deleted_nor_zero_filled": true,
+    "prior_native_verification_sha256": "f7b7bfa69ab2bd2b054f2fddd38c23d80f4624640c634ce2198e66e9b410e76f",
+    "final_outputs": {
+      "complete-2026-conditional-scenarios.csv": {
+        "bytes": 3648453,
+        "sha256": "44b83b109ebe8a6e38f8bbc810df8463897c4b1b9dae4f1655af457a873c18bc"
+      },
+      "complete-2026-partial-country-allocations.csv": {
+        "bytes": 26058,
+        "sha256": "2506538a63e8865906caf9d63588ef20889ef5e1e5edc5af56da75930c66542e"
+      },
+      "complete-2026-scope-decisions.csv": {
+        "bytes": 119742,
+        "sha256": "b3fce29a7bb1fd328c28a9a7c27861b763e8bce34b7159259238a41c0c493a09"
+      },
+      "complete-2026-selected-and-ranges.csv": {
+        "bytes": 316272,
+        "sha256": "51396af5dc701d414997ce664f348eb2b28fd1d3ea1f6bc2015cd196dfe8a9f0"
+      },
+      "complete-historical-predictions.csv": {
+        "bytes": 2492680,
+        "sha256": "b5f782ceb939620d6369b26ee4b98ad4958dad845276813cb8e34b2363fb0a40"
+      },
+      "complete-historical-scores.csv": {
+        "bytes": 5995,
+        "sha256": "a1a556dd8b915c24106ff6dfc71e101bfbeb2ae51a916fcda2db72ea6be6a5fe"
+      },
+      "complete-historical-source-classifications.csv": {
+        "bytes": 1283450,
+        "sha256": "5fde3d2c6f6bd3cf03d637963810adbb6712af45f25b7d7ce2dbccc05a4303ac"
+      },
+      "summary.json": {
+        "bytes": 29932,
+        "sha256": "f1f7bf9620f552ae47d2680d356cff8b09780ccc5e4451f44a6a8eba5ddcd181"
+      }
+    }
+  },
+  "coupled_tests": 21,
+  "website_changed": false,
+  "population_2026_qualified": false
+}

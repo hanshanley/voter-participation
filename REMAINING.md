@@ -1,5 +1,26 @@
 # Remaining work: participation and election-transition estimates
 
+## December 10: statistical repairs implemented; population qualification remains open
+
+The [new repaired research product](data/demographic-participation-repair/20261210-01/)
+replaces hypothetical income composition with CPS-native family-income/turnout
+pairs, selects stronger pooling using 2018->2022 only, and upgrades religion to
+CES common-content recorded-voting/post-wave classifications. A genuinely new
+2024 CPS income target improves on the common-support weak-pooling comparator;
+this is conditional allocation evidence, not a 2026 forecast validation. Every
+method and complete query remains downloadable; old science/live data are intact.
+
+Still unresolved: contemporary group population frames, missing-history and
+survey nonresponse error, income imputation, fine religious citizen denominators,
+and actual design variance. New Pew public all-state/DC broad adult affiliation
+tables help assess composition but cannot silently supply those denominators.
+CPS replicate-weight sources are stopped; no alternative-client/mirror bypass
+or invented intervals is justified. The limited new 15-setting assumption stress
+does not replace the old broader grid or eliminate the wide exact feasible limits.
+The live website remains the prior separately labeled conditional product, not
+this research successor. No new local polygon allocation or measured 2026 group
+turnout is qualified, and independent population-validation prerequisites stay open.
+
 ## December 10: statistical audit keeps the nationwide layer scenario-only
 
 The [numerical statistical audit](data/nationwide-demographic-statistical-audit/20261210-01/)
