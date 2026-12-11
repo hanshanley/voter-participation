@@ -1,0 +1,21 @@
+{
+  "status": "new_public_product_descriptions_reviewed_not_promoted_to_demographic_turnout",
+  "scope": "Nationwide RDH release directory inspected through December 10, 2026; new general-election entries include AL, DE, FL, GA, LA, MD, MS, NE, NM, SC, SD, VT and WY.",
+  "directory": "https://redistrictingdatahub.org/data/whats-new/",
+  "Florida": {
+    "page": "https://redistrictingdatahub.org/dataset/florida-2026-general-election-precinct-level-results-and-boundaries/",
+    "metadata": "https://redistrictingdatahub.org/wp-content/uploads/2026/11/readme_fl_2026_gen_prec.txt",
+    "reviewed_findings": "Candidate election results; publisher explicitly allocates some county votes to precincts using precinct vote shares in nine counties. Boundaries primarily use 2024 references with selected county edits; its post-general-election voter-file boundary check is still prospective.",
+    "allocation_counties": ["Brevard", "Broward", "Charlotte", "Collier", "Hillsborough", "Leon", "Miami", "Palm Beach", "Pinellas"],
+    "disposition": "Not independent native precinct demographic turnout truth; no allocated votes relabeled ballots, no allocation used for Census validation."
+  },
+  "Maryland": {
+    "page": "https://redistrictingdatahub.org/dataset/maryland-2026-general-election-precinct-level-results/",
+    "metadata": "https://redistrictingdatahub.org/wp-content/uploads/2026/12/readme_md_2026_gen_prec_csv.txt",
+    "reviewed_findings": "December 4 release with election-district/precinct identifiers and candidate/ballot-question vote columns. Source describes election returns, not matched within-group participation numerators and population denominators.",
+    "disposition": "Useful candidate-result lead, not a qualified demographic turnout validation source."
+  },
+  "new_binary_numerical_data_downloaded": false,
+  "restricted_products_or_stopped_sources_retried": false,
+  "claims_based_on_full_native_dataset_extraction": false
+}

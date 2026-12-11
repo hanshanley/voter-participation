@@ -1,5 +1,29 @@
 # Remaining work: participation and election-transition estimates
 
+## December 11: national precinct probe completed; group accuracy is not universal
+
+The [all-state precinct validation](data/precinct-demographic-validation/20261211-01/)
+checks every jurisdiction and all currently matched precinct/context sources,
+not an NC-only national substitute. Live controls and supported demographic
+values pass on phone and desktop; full inventories, native source differences,
+498,940 predictions and every negative comparison remain downloadable.
+
+Still needed: compatible 2026 local participation counts, group-specific
+registration/eligible-population denominators and election-effective geography
+outside supported frames. Direct precinct group truth in this comparison is
+supplied by NC only. Its history-credit/registered-stock fractions do not validate
+national VEP group turnout or individual nonvoting. Matching aggregate totals
+does not identify demographic rates: proportional allocation beats the historical
+ecological race alternative here, and unregularized ecological fits are unstable.
+Do not silently promote a new default or call those errors population validation.
+
+Resident religion is not supplied by Census, allocated candidate votes are not
+independent precinct participation truth, and matching a reference hash does not
+certify legal election boundaries. Every state remains in the source-decision
+query with its actual supported footprint and next evidence requirement. The
+prior country/state conditional estimates, old downloads and source-access stops
+remain protected; none is mechanically allocated to unsupported precincts.
+
 ## December 11: update transport repaired; scientific coverage limits remain separate
 
 The shared release-read repair is published and its actual hosted publisher

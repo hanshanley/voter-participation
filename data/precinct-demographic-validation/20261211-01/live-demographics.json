@@ -1,0 +1,761 @@
+{
+  "status": "PASS_actual_public_catalog_integrated_resident_reader",
+  "dataset_version": "55600f7238c96fc8c3c36b5a7470c70609cb3f5c6e0ce1789781059c41c3e0c4",
+  "cases": [
+    {
+      "width": 1440,
+      "state": "Alabama",
+      "native_county_options": 67
+    },
+    {
+      "width": 1440,
+      "state": "Alaska",
+      "native_county_options": 30
+    },
+    {
+      "width": 1440,
+      "state": "Arizona",
+      "native_county_options": 15
+    },
+    {
+      "width": 1440,
+      "state": "Arkansas",
+      "native_county_options": 75
+    },
+    {
+      "width": 1440,
+      "state": "California",
+      "native_county_options": 58
+    },
+    {
+      "width": 1440,
+      "state": "Colorado",
+      "native_county_options": 64
+    },
+    {
+      "width": 1440,
+      "state": "Connecticut",
+      "native_county_options": 9
+    },
+    {
+      "width": 1440,
+      "state": "Delaware",
+      "native_county_options": 3
+    },
+    {
+      "width": 1440,
+      "state": "District of Columbia",
+      "native_county_options": 1
+    },
+    {
+      "width": 1440,
+      "state": "Florida",
+      "native_county_options": 67
+    },
+    {
+      "width": 1440,
+      "state": "Georgia",
+      "native_county_options": 159
+    },
+    {
+      "width": 1440,
+      "state": "Hawaii",
+      "native_county_options": 5
+    },
+    {
+      "width": 1440,
+      "state": "Idaho",
+      "native_county_options": 44
+    },
+    {
+      "width": 1440,
+      "state": "Illinois",
+      "native_county_options": 102
+    },
+    {
+      "width": 1440,
+      "state": "Indiana",
+      "native_county_options": 92
+    },
+    {
+      "width": 1440,
+      "state": "Iowa",
+      "native_county_options": 99
+    },
+    {
+      "width": 1440,
+      "state": "Kansas",
+      "native_county_options": 105
+    },
+    {
+      "width": 1440,
+      "state": "Kentucky",
+      "native_county_options": 120
+    },
+    {
+      "width": 1440,
+      "state": "Louisiana",
+      "native_county_options": 64
+    },
+    {
+      "width": 1440,
+      "state": "Maine",
+      "native_county_options": 16
+    },
+    {
+      "width": 1440,
+      "state": "Maryland",
+      "native_county_options": 24
+    },
+    {
+      "width": 1440,
+      "state": "Massachusetts",
+      "native_county_options": 14
+    },
+    {
+      "width": 1440,
+      "state": "Michigan",
+      "native_county_options": 83
+    },
+    {
+      "width": 1440,
+      "state": "Minnesota",
+      "native_county_options": 87
+    },
+    {
+      "width": 1440,
+      "state": "Mississippi",
+      "native_county_options": 82
+    },
+    {
+      "width": 1440,
+      "state": "Missouri",
+      "native_county_options": 115
+    },
+    {
+      "width": 1440,
+      "state": "Montana",
+      "native_county_options": 56
+    },
+    {
+      "width": 1440,
+      "state": "Nebraska",
+      "native_county_options": 93
+    },
+    {
+      "width": 1440,
+      "state": "Nevada",
+      "native_county_options": 17
+    },
+    {
+      "width": 1440,
+      "state": "New Hampshire",
+      "native_county_options": 10
+    },
+    {
+      "width": 1440,
+      "state": "New Jersey",
+      "native_county_options": 21
+    },
+    {
+      "width": 1440,
+      "state": "New Mexico",
+      "native_county_options": 33
+    },
+    {
+      "width": 1440,
+      "state": "New York",
+      "native_county_options": 62
+    },
+    {
+      "width": 1440,
+      "state": "North Carolina",
+      "native_county_options": 100
+    },
+    {
+      "width": 1440,
+      "state": "North Dakota",
+      "native_county_options": 53
+    },
+    {
+      "width": 1440,
+      "state": "Ohio",
+      "native_county_options": 88
+    },
+    {
+      "width": 1440,
+      "state": "Oklahoma",
+      "native_county_options": 77
+    },
+    {
+      "width": 1440,
+      "state": "Oregon",
+      "native_county_options": 36
+    },
+    {
+      "width": 1440,
+      "state": "Pennsylvania",
+      "native_county_options": 67
+    },
+    {
+      "width": 1440,
+      "state": "Rhode Island",
+      "native_county_options": 5
+    },
+    {
+      "width": 1440,
+      "state": "South Carolina",
+      "native_county_options": 46
+    },
+    {
+      "width": 1440,
+      "state": "South Dakota",
+      "native_county_options": 66
+    },
+    {
+      "width": 1440,
+      "state": "Tennessee",
+      "native_county_options": 95
+    },
+    {
+      "width": 1440,
+      "state": "Texas",
+      "native_county_options": 254
+    },
+    {
+      "width": 1440,
+      "state": "Utah",
+      "native_county_options": 29
+    },
+    {
+      "width": 1440,
+      "state": "Vermont",
+      "native_county_options": 14
+    },
+    {
+      "width": 1440,
+      "state": "Virginia",
+      "native_county_options": 133
+    },
+    {
+      "width": 1440,
+      "state": "Washington",
+      "native_county_options": 39
+    },
+    {
+      "width": 1440,
+      "state": "West Virginia",
+      "native_county_options": 55
+    },
+    {
+      "width": 1440,
+      "state": "Wisconsin",
+      "native_county_options": 72
+    },
+    {
+      "width": 1440,
+      "state": "Wyoming",
+      "native_county_options": 23
+    },
+    {
+      "width": 1440,
+      "county": "12087",
+      "direct_context": true,
+      "unknown_income_preserved": false
+    },
+    {
+      "width": 1440,
+      "county": "35011",
+      "direct_context": true,
+      "unknown_income_preserved": true
+    },
+    {
+      "width": 1440,
+      "state": "MN",
+      "exact_reference_key": "MN|01|0005",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "NH",
+      "exact_reference_key": "NH|Concord|Ward:1",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "NM",
+      "exact_reference_key": "35001000001",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "MI",
+      "exact_reference_key": "WP-017-04080-00001",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "MA",
+      "exact_reference_key": "MA|Boston:Ward:10:Precinct:1",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "AK",
+      "exact_reference_key": "AK|source-unit-100",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "IN",
+      "exact_reference_key": "IN|18105|1",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "ID",
+      "exact_reference_key": "ID|Ada County|1001",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "VA",
+      "exact_reference_key": "VA:007:0401:5",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "ND",
+      "exact_reference_key": "ND|38003|2401",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "ND",
+      "held_reference": "ND|38001|3901",
+      "source_scope_hold_retained": true,
+      "whole_unit_not_clipped_area": true,
+      "no_stale_profile_or_county_substitution": true
+    },
+    {
+      "width": 1440,
+      "state": "DC",
+      "exact_reference_key": "DC|11001|100|6",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 1440,
+      "state": "DC",
+      "held_reference": "DC|11001|1|6",
+      "source_scope_hold_retained": true,
+      "whole_unit_not_clipped_area": true,
+      "no_stale_profile_or_county_substitution": true
+    },
+    {
+      "width": 1440,
+      "prior_year_cannot_retain_current_reference": true
+    },
+    {
+      "width": 390,
+      "state": "Alabama",
+      "native_county_options": 67
+    },
+    {
+      "width": 390,
+      "state": "Alaska",
+      "native_county_options": 30
+    },
+    {
+      "width": 390,
+      "state": "Arizona",
+      "native_county_options": 15
+    },
+    {
+      "width": 390,
+      "state": "Arkansas",
+      "native_county_options": 75
+    },
+    {
+      "width": 390,
+      "state": "California",
+      "native_county_options": 58
+    },
+    {
+      "width": 390,
+      "state": "Colorado",
+      "native_county_options": 64
+    },
+    {
+      "width": 390,
+      "state": "Connecticut",
+      "native_county_options": 9
+    },
+    {
+      "width": 390,
+      "state": "Delaware",
+      "native_county_options": 3
+    },
+    {
+      "width": 390,
+      "state": "District of Columbia",
+      "native_county_options": 1
+    },
+    {
+      "width": 390,
+      "state": "Florida",
+      "native_county_options": 67
+    },
+    {
+      "width": 390,
+      "state": "Georgia",
+      "native_county_options": 159
+    },
+    {
+      "width": 390,
+      "state": "Hawaii",
+      "native_county_options": 5
+    },
+    {
+      "width": 390,
+      "state": "Idaho",
+      "native_county_options": 44
+    },
+    {
+      "width": 390,
+      "state": "Illinois",
+      "native_county_options": 102
+    },
+    {
+      "width": 390,
+      "state": "Indiana",
+      "native_county_options": 92
+    },
+    {
+      "width": 390,
+      "state": "Iowa",
+      "native_county_options": 99
+    },
+    {
+      "width": 390,
+      "state": "Kansas",
+      "native_county_options": 105
+    },
+    {
+      "width": 390,
+      "state": "Kentucky",
+      "native_county_options": 120
+    },
+    {
+      "width": 390,
+      "state": "Louisiana",
+      "native_county_options": 64
+    },
+    {
+      "width": 390,
+      "state": "Maine",
+      "native_county_options": 16
+    },
+    {
+      "width": 390,
+      "state": "Maryland",
+      "native_county_options": 24
+    },
+    {
+      "width": 390,
+      "state": "Massachusetts",
+      "native_county_options": 14
+    },
+    {
+      "width": 390,
+      "state": "Michigan",
+      "native_county_options": 83
+    },
+    {
+      "width": 390,
+      "state": "Minnesota",
+      "native_county_options": 87
+    },
+    {
+      "width": 390,
+      "state": "Mississippi",
+      "native_county_options": 82
+    },
+    {
+      "width": 390,
+      "state": "Missouri",
+      "native_county_options": 115
+    },
+    {
+      "width": 390,
+      "state": "Montana",
+      "native_county_options": 56
+    },
+    {
+      "width": 390,
+      "state": "Nebraska",
+      "native_county_options": 93
+    },
+    {
+      "width": 390,
+      "state": "Nevada",
+      "native_county_options": 17
+    },
+    {
+      "width": 390,
+      "state": "New Hampshire",
+      "native_county_options": 10
+    },
+    {
+      "width": 390,
+      "state": "New Jersey",
+      "native_county_options": 21
+    },
+    {
+      "width": 390,
+      "state": "New Mexico",
+      "native_county_options": 33
+    },
+    {
+      "width": 390,
+      "state": "New York",
+      "native_county_options": 62
+    },
+    {
+      "width": 390,
+      "state": "North Carolina",
+      "native_county_options": 100
+    },
+    {
+      "width": 390,
+      "state": "North Dakota",
+      "native_county_options": 53
+    },
+    {
+      "width": 390,
+      "state": "Ohio",
+      "native_county_options": 88
+    },
+    {
+      "width": 390,
+      "state": "Oklahoma",
+      "native_county_options": 77
+    },
+    {
+      "width": 390,
+      "state": "Oregon",
+      "native_county_options": 36
+    },
+    {
+      "width": 390,
+      "state": "Pennsylvania",
+      "native_county_options": 67
+    },
+    {
+      "width": 390,
+      "state": "Rhode Island",
+      "native_county_options": 5
+    },
+    {
+      "width": 390,
+      "state": "South Carolina",
+      "native_county_options": 46
+    },
+    {
+      "width": 390,
+      "state": "South Dakota",
+      "native_county_options": 66
+    },
+    {
+      "width": 390,
+      "state": "Tennessee",
+      "native_county_options": 95
+    },
+    {
+      "width": 390,
+      "state": "Texas",
+      "native_county_options": 254
+    },
+    {
+      "width": 390,
+      "state": "Utah",
+      "native_county_options": 29
+    },
+    {
+      "width": 390,
+      "state": "Vermont",
+      "native_county_options": 14
+    },
+    {
+      "width": 390,
+      "state": "Virginia",
+      "native_county_options": 133
+    },
+    {
+      "width": 390,
+      "state": "Washington",
+      "native_county_options": 39
+    },
+    {
+      "width": 390,
+      "state": "West Virginia",
+      "native_county_options": 55
+    },
+    {
+      "width": 390,
+      "state": "Wisconsin",
+      "native_county_options": 72
+    },
+    {
+      "width": 390,
+      "state": "Wyoming",
+      "native_county_options": 23
+    },
+    {
+      "width": 390,
+      "county": "12087",
+      "direct_context": true,
+      "unknown_income_preserved": false
+    },
+    {
+      "width": 390,
+      "county": "35011",
+      "direct_context": true,
+      "unknown_income_preserved": true
+    },
+    {
+      "width": 390,
+      "state": "MN",
+      "exact_reference_key": "MN|01|0005",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "NH",
+      "exact_reference_key": "NH|Concord|Ward:1",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "NM",
+      "exact_reference_key": "35001000001",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "MI",
+      "exact_reference_key": "WP-017-04080-00001",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "MA",
+      "exact_reference_key": "MA|Boston:Ward:10:Precinct:1",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "AK",
+      "exact_reference_key": "AK|source-unit-100",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "IN",
+      "exact_reference_key": "IN|18105|1",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "ID",
+      "exact_reference_key": "ID|Ada County|1001",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "VA",
+      "exact_reference_key": "VA:007:0401:5",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "ND",
+      "exact_reference_key": "ND|38003|2401",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "ND",
+      "held_reference": "ND|38001|3901",
+      "source_scope_hold_retained": true,
+      "whole_unit_not_clipped_area": true,
+      "no_stale_profile_or_county_substitution": true
+    },
+    {
+      "width": 390,
+      "state": "DC",
+      "exact_reference_key": "DC|11001|100|6",
+      "conditional_profile": true,
+      "verified_actual_geometry_hash": true,
+      "county_not_substituted": true
+    },
+    {
+      "width": 390,
+      "state": "DC",
+      "held_reference": "DC|11001|1|6",
+      "source_scope_hold_retained": true,
+      "whole_unit_not_clipped_area": true,
+      "no_stale_profile_or_county_substitution": true
+    },
+    {
+      "width": 390,
+      "prior_year_cannot_retain_current_reference": true
+    }
+  ],
+  "production": true,
+  "fixture_is_publication_proof": false,
+  "test_fixture_used": false,
+  "no_resident_values_used_as_voter_composition": true,
+  "native_participation_values_unchanged": true
+}

@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "numerical_outputs": 13,
+  "unit_tests": 4,
+  "guard_probes": 3,
+  "external_operations": 0,
+  "independent_verification": {
+    "status": "passed",
+    "checks": 3208297,
+    "jurisdictions": 51,
+    "full_predictions_verified": 498940,
+    "mapped_source_rows_verified": 10720,
+    "complete_Census_profiles": 11447,
+    "estimator_imported": false,
+    "new_native_source_reduction_claimed": false
+  },
+  "literal_extracted_command": "python3.12 reproduce.py",
+  "archive_sha256": "a76ce61805962518fb2e4af455e11f57ffe7329d4256b2e008a90ab2e20320a0"
+}

@@ -1,5 +1,36 @@
 # Voter-participation source ledger
 
+## December 11: all-state precinct demographic and midterm validation
+
+The [complete nationwide precinct validation](data/precinct-demographic-validation/20261211-01/)
+retains all 50 states and D.C. It checks 10,720 mapped source-unit appearances,
+7,334 exact count/Census-context joins, all 11,447 county/precinct Census profiles
+and 6,660 overlapping reporting-table appearances. Source denominators, missing
+counts and explicit reference exclusions remain separate; these are not additive
+people or nationwide measured demographic turnout. No partition arithmetic
+discrepancy or numerical reader defect was found. Actual production checks pass
+126 precinct-source/navigation cases and 134 demographic-context cases across
+both phone and desktop, including every state and 22 supported precinct profiles.
+
+Direct 2026 group validation uses NC public history-credit/registration aggregates
+at all 2,626 nonblank precinct labels, with all 100 counties represented. Complete
+498,940 predictions compare 2022 and 2024 priors, fixed-ridge/unregularized
+ecological allocations, proportional allocations and unconditional historical
+rates. Entire counties are held out; conditional methods receive actual precinct
+totals, so their errors are not unconditional turnout forecast errors. At native
+group stocks >=100, 2022-prior calibrated age MAE is 3.29pp versus proportional
+12.46pp, but proportional race MAE 4.72pp beats fixed ridge 5.44pp. Unregularized
+sex MAE is 20.30pp. No method is promoted or tuned on these results.
+
+The -3,731 NC history-versus-administrative-ballot difference and distinct source
+stocks/clocks remain explicit, not repaired or interpreted as abstention. Census
+composition is resident context, not voter composition; religion is not inferred.
+New RDH 2026 products are reviewed as leads, including explicit Florida county-
+to-precinct vote allocation, not silently used as independent demographic truth.
+The full packet contains 156 complete source/numerical inputs, every query,
+exact code/tests and offline replay; older science and the live frontend remain
+unchanged. See the report for the all-state coverage table and source limitations.
+
 ## December 11: shared update recovery, with every state retained
 
 Three failed publishers stopped at the authenticated GitHub release-asset GET

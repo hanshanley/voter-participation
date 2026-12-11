@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": 3208297,
+  "jurisdictions": 51,
+  "full_predictions_verified": 498940,
+  "mapped_source_rows_verified": 10720,
+  "complete_Census_profiles": 11447,
+  "estimator_imported": false,
+  "new_native_source_reduction_claimed": false
+}

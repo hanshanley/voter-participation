@@ -1,0 +1,51 @@
+{
+  "status": "scientific_replay_and_live_reader_checks_passed",
+  "all_state_jurisdictions": 51,
+  "mapped_precinct_appearances": 10720,
+  "qualified_count_context_joins": 7334,
+  "source_reporting_appearances": 6660,
+  "Census_profiles_checked": 11447,
+  "complete_group_predictions": 498940,
+  "group_score_rows": 190,
+  "county_score_rows": 4000,
+  "production_precinct_cases": 126,
+  "production_demographic_cases": 134,
+  "focused_tests": 7,
+  "independent_checks": 3208297,
+  "offline_replay": {
+    "status": "passed",
+    "numerical_outputs": 13,
+    "unit_tests": 4,
+    "guard_probes": 3,
+    "external_operations": 0,
+    "independent_verification": {
+      "status": "passed",
+      "checks": 3208297,
+      "jurisdictions": 51,
+      "full_predictions_verified": 498940,
+      "mapped_source_rows_verified": 10720,
+      "complete_Census_profiles": 11447,
+      "estimator_imported": false,
+      "new_native_source_reduction_claimed": false
+    },
+    "literal_extracted_command": "python3.12 reproduce.py",
+    "archive_sha256": "a76ce61805962518fb2e4af455e11f57ffe7329d4256b2e008a90ab2e20320a0"
+  },
+  "full_packet": {
+    "bytes": 78706775,
+    "sha256": "a76ce61805962518fb2e4af455e11f57ffe7329d4256b2e008a90ab2e20320a0",
+    "members": 194,
+    "complete_input_files": 156
+  },
+  "source_model_defaults_changed": false,
+  "live_website_frontend_changed": false,
+  "source_runtime_version": "7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674",
+  "direct_group_truth_jurisdictions": [
+    "NC"
+  ],
+  "nationwide_measured_group_turnout_validated": false,
+  "individual_religion_inferred": false,
+  "prior_sources_and_complete_downloads_preserved": true,
+  "browser_harness_corrections": "Pinned metadata instead of a local build file; genuine ancestor disclosures; literal JSON avoids Python-protocol negative-zero conversion. No data or style response override.",
+  "full_query_download": "https://github.com/hanshanley/voter-participation/releases/download/precinct-demographic-validation-20261211-01/complete-analysis.zip"
+}
