@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "production": true,
+  "response_overrides": false,
+  "automatic_runtime_advanced_during_audit": true,
+  "cases": [
+    {
+      "family": "matched/DC",
+      "exact_current_source_rows": 144
+    },
+    {
+      "family": "matched/ID",
+      "exact_current_source_rows": 448
+    },
+    {
+      "family": "matched/ND",
+      "exact_current_source_rows": 338
+    },
+    {
+      "family": "matched/VA",
+      "exact_current_source_rows": 710
+    },
+    {
+      "family": "precinct/AK",
+      "exact_current_source_rows": 81
+    },
+    {
+      "family": "precinct/IN",
+      "exact_current_source_rows": 83
+    },
+    {
+      "family": "precinct/KY",
+      "exact_current_source_rows": 529
+    },
+    {
+      "family": "precinct/MA",
+      "exact_current_source_rows": 307
+    },
+    {
+      "family": "precinct/MI",
+      "exact_current_source_rows": 58
+    },
+    {
+      "family": "precinct/MN",
+      "exact_current_source_rows": 4105
+    },
+    {
+      "family": "precinct/NH",
+      "exact_current_source_rows": 37
+    },
+    {
+      "family": "precinct/NM",
+      "exact_current_source_rows": 2177
+    },
+    {
+      "family": "precinct/PA",
+      "exact_current_source_rows": 1703
+    }
+  ],
+  "active": {
+    "runtime": "4984b63a5ebcadd6165196e43eab689d64da2869fc07ff06644f040c4ced05fc",
+    "native_version": "51ce0f58bad509ae2fdd730d16413a8da478ad573346b10cc2fc30efec25ab5e",
+    "counts_version": "e1337d7dab3d33569828ae5a4984387f59e77becbf90049d0be743a9462c2ee7",
+    "native_automatic": true,
+    "counts_automatic": true,
+    "rejections": []
+  },
+  "exact_precinct_rows_verified": 10720
+}
