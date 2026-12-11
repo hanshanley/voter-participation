@@ -1,0 +1,29 @@
+{
+  "status": "published_and_byte_verified",
+  "producer": "e4539e1042c4e1800981393471166a7b59202027",
+  "release_id": 478667309,
+  "tag": "precinct-demographic-validation-20261211-01",
+  "immutable": false,
+  "release_url": "https://github.com/hanshanley/voter-participation/releases/tag/precinct-demographic-validation-20261211-01",
+  "assets": {
+    "complete-analysis.zip": {
+      "asset_id": 866683565,
+      "bytes": 78706775,
+      "sha256": "a76ce61805962518fb2e4af455e11f57ffe7329d4256b2e008a90ab2e20320a0",
+      "url": "https://github.com/hanshanley/voter-participation/releases/download/precinct-demographic-validation-20261211-01/complete-analysis.zip",
+      "authenticated_draft_verified": true,
+      "anonymous_published_verified": true
+    },
+    "README.md": {
+      "asset_id": 866683564,
+      "bytes": 7426,
+      "sha256": "5d290f3af38e54c30b46b2478a04731be2d4a8e9dac01e04d4c94180ea316e81",
+      "url": "https://github.com/hanshanley/voter-participation/releases/download/precinct-demographic-validation-20261211-01/README.md",
+      "authenticated_draft_verified": true,
+      "anonymous_published_verified": true
+    }
+  },
+  "offline_replay_archive_sha256": "a76ce61805962518fb2e4af455e11f57ffe7329d4256b2e008a90ab2e20320a0",
+  "commit_pinned_complete_archive": "https://raw.githubusercontent.com/hanshanley/voter-participation/e4539e1042c4e1800981393471166a7b59202027/data/precinct-demographic-validation/20261211-01/complete-analysis.zip",
+  "records_only_recovery": "The original publication succeeded; a local receipt dict had duplicate keyword names. No release, upload, calculation, source acquisition or replay was repeated."
+}
