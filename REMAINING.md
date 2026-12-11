@@ -1,5 +1,21 @@
 # Remaining work: participation and election-transition estimates
 
+## December 11: update transport repaired; scientific coverage limits remain separate
+
+The shared release-read repair is published and its actual hosted publisher
+succeeded. It preserves all-state counts, native layers, model values and
+source holds; no new model fit or frontend rebuild is needed for this repair.
+[Complete coverage queries, full downloads and acceptance](data/participation-access/20261211-all-state-update-repair-01/README.txt)
+distinguish all 50 states plus D.C. from the separate 50-state voting-House model.
+
+Every country/state/DC research scope has the same 34 conditional demographic
+groups. This does not supply newly observed 2026 group turnout, complete local
+coverage, independent religious-population denominators or design intervals.
+The latest research reader remains separately downloadable rather than silently
+replacing the live Groups default. The population, missingness, geographic and
+source-access limitations below remain genuine; the transport fix does not
+remove them or retry stopped source products.
+
 ## 2026 population iteration: expose denominator sensitivity, retain weak-identification limits
 
 The [current population-reference comparison](data/participation2026-population/20261210-01/)

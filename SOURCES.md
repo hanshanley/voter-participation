@@ -1,5 +1,29 @@
 # Voter-participation source ledger
 
+## December 11: shared update recovery, with every state retained
+
+Three failed publishers stopped at the authenticated GitHub release-asset GET
+after successful complete numerical replay. The old wrapper discarded stderr;
+the underlying HTTP or transport cause cannot be recovered from those logs.
+Producer `6ef3f4b` adds bounded read-only recovery and sanitized diagnostics.
+Writes, permission denials, certificate failures and integrity failures are not
+retried. Consumer `b433f452` changes only the reviewed workflow pin, not the UI.
+
+[Actual repaired publisher](https://github.com/hanshanley/margin_of_error/actions/runs/48803219350)
+succeeded. Its entire 392,550,337-byte public archive has 644 verified members;
+literal downloaded-packet replay reproduces all 320 outputs with networking
+blocked. All 53 count files, 37 native files and the complete 50-state House
+model remain byte-identical to their accepted predecessors. D.C. retains
+participation data but does not acquire a voting House seat or model.
+
+The [complete all-state coverage queries and acceptance](data/participation-access/20261211-all-state-update-repair-01/README.txt)
+link the full immutable runtime, original inputs/code/tests and exact replay,
+not metadata-only downloads. Existing demographic research downloads retain
+1,768 conditional estimates and 2,184 reference alternatives: 34 groups and
+42 alternatives in each of 52 country/state/DC scopes. Their ballot benchmarks
+still match the accepted source. No statistical retuning, new measured group
+turnout, state-to-precinct allocation or silent live Groups replacement occurs.
+
 ## December 10: actual2026population-frame alternatives and CDC survival inputs
 
 The [new2026reference comparison](data/participation2026-population/20261210-01/README.txt)

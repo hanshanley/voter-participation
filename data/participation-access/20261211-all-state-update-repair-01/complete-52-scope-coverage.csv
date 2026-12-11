@@ -1,0 +1,53 @@
+state_code,state_name,election_year,source_ballots,source_vep,source_vap,source_vep_rate,source_vap_rate,source_status_literal,independently_certified,conditional_demographic_groups,population_reference_alternatives,frozen_demographic_ballot_benchmark,latest_minus_frozen_ballots,current_count_catalog_present,statewide_house_model_present,house_scope,measured_2026_group_turnout_qualified
+AK,Alaska,2026,290483,543594,569435,53.44,51.01,Official,False,34,42,290483,0,True,True,statewide_conditional,False
+AL,Alabama,2026,1700000,3959631,4118726,42.93,41.27,,False,34,42,1700000,0,True,True,statewide_conditional,False
+AR,Arkansas,2026,895505,2258698,2446155,39.65,36.61,Official,False,34,42,895505,0,True,True,statewide_conditional,False
+AZ,Arizona,2026,2608919,5582558,6134224,46.73,42.53,Official,False,34,42,2608919,0,True,True,statewide_conditional,False
+CA,California,2026,13560000,26975668,31353978,50.27,43.25,,False,34,42,13560000,0,True,True,statewide_conditional,False
+CO,Colorado,2026,2738648,4529484,4836458,60.46,56.63,Official,False,34,42,2738648,0,True,True,statewide_conditional,False
+CT,Connecticut,2026,1307062,2764230,2996754,47.28,43.62,Official,False,34,42,1307062,0,True,True,statewide_conditional,False
+DC,District of Columbia,2026,237342,525068,573218,45.2,41.41,Official,False,34,42,237342,0,True,False,unsupported_nonvoting_DC_seat,False
+DE,Delaware,2026,384862,798311,864649,48.21,44.51,Official,False,34,42,384862,0,True,True,statewide_conditional,False
+FL,Florida,2026,8345654,17082876,19303654,48.85,43.23,Official,False,34,42,8345654,0,True,True,statewide_conditional,False
+GA,Georgia,2026,4218118,8109595,8946409,52.01,47.15,Official,False,34,42,4218118,0,True,True,statewide_conditional,False
+HI,Hawaii,2026,392428,1061698,1152515,36.96,34.05,Final,False,34,42,392428,0,True,True,statewide_conditional,False
+IA,Iowa,2026,1382511,2402474,2537706,57.55,54.48,Official,False,34,42,1382511,0,True,True,statewide_conditional,False
+ID,Idaho,2026,734140,1506064,1597634,48.75,45.95,Official,False,34,42,734140,0,True,True,statewide_conditional,False
+IL,Illinois,2026,4283581,9308092,10171209,46.02,42.11,Official,False,34,42,4283581,0,True,True,statewide_conditional,False
+IN,Indiana,2026,1980742,5183690,5459386,38.21,36.28,Official,False,34,42,1980742,0,True,True,statewide_conditional,False
+KS,Kansas,2026,1120000,2174165,2318762,51.51,48.3,,False,34,42,1120000,0,True,True,statewide_conditional,False
+KY,Kentucky,2026,1448000,3419315,3626692,42.35,39.93,,False,34,42,1448000,0,True,True,statewide_conditional,False
+LA,Louisiana,2026,1493171,3395047,3588088,43.98,41.61,Official,False,34,42,1493171,0,True,True,statewide_conditional,False
+MA,Massachusetts,2026,2749609,5281884,5861585,52.06,46.91,Official,False,34,42,2749609,0,True,True,statewide_conditional,False
+MD,Maryland,2026,2385000,4527315,4970148,52.68,47.99,,False,34,42,2385000,0,True,True,statewide_conditional,False
+ME,Maine,2026,731486,1155427,1182627,63.31,61.85,Final,False,34,42,731486,0,True,True,statewide_conditional,False
+MI,Michigan,2026,4849519,7795255,8128616,62.21,59.66,Official?,False,34,42,4849519,0,True,True,statewide_conditional,False
+MN,Minnesota,2026,2851615,4404656,4601709,64.74,61.97,Official,False,34,42,2851615,0,True,True,statewide_conditional,False
+MO,Missouri,2026,2125000,4808744,4956708,44.19,42.87,,False,34,42,2125000,0,True,True,statewide_conditional,False
+MS,Mississippi,2026,980000,2202083,2313169,44.5,42.37,,False,34,42,980000,0,True,True,statewide_conditional,False
+MT,Montana,2026,495000,907352,925257,54.55,53.5,,False,34,42,495000,0,True,True,statewide_conditional,False
+NC,North Carolina,2026,4245000,8435462,9024439,50.32,47.04,,False,34,42,4245000,0,True,True,statewide_conditional,False
+ND,North Dakota,2026,239445,599775,624110,39.92,38.37,Official,False,34,42,239445,0,True,True,statewide_conditional,False
+NE,Nebraska,2026,779787,1461019,1558468,53.37,50.04,Official,False,34,42,779787,0,True,True,statewide_conditional,False
+NH,New Hampshire,2026,641536,1145431,1182976,56.01,54.23,Final,False,34,42,641536,0,True,True,statewide_conditional,False
+NJ,New Jersey,2026,3025000,6717813,7628767,45.03,39.65,,False,34,42,3025000,0,True,True,statewide_conditional,False
+NM,New Mexico,2026,731602,1582834,1696908,46.22,43.11,Official,False,34,42,731602,0,True,True,statewide_conditional,False
+NV,Nevada,2026,1110000,2377039,2651886,46.7,41.86,,False,34,42,1110000,0,True,True,statewide_conditional,False
+NY,New York,2026,6400000,14437679,16148400,44.33,39.63,,False,34,42,6400000,0,True,True,statewide_conditional,False
+OH,Ohio,2026,4710000,9104755,9443582,51.73,49.88,,False,34,42,4710000,0,True,True,statewide_conditional,False
+OK,Oklahoma,2026,1124000,3031199,3206448,37.08,35.05,Official,False,34,42,1124000,0,True,True,statewide_conditional,False
+OR,Oregon,2026,2002000,3281307,3488276,61.01,57.39,,False,34,42,2002000,0,True,True,statewide_conditional,False
+PA,Pennsylvania,2026,5030000,10087026,10536627,49.87,47.74,,False,34,42,5030000,0,True,True,statewide_conditional,False
+RI,Rhode Island,2026,365493,858733,925888,42.56,39.47,Official,False,34,42,365493,0,True,True,statewide_conditional,False
+SC,South Carolina,2026,2054835,4310047,4528126,47.68,45.38,Official,False,34,42,2054835,0,True,True,statewide_conditional,False
+SD,South Dakota,2026,311000,695871,726691,44.69,42.8,,False,34,42,311000,0,True,True,statewide_conditional,False
+TN,Tennessee,2026,2120000,5473359,5824991,38.73,36.39,"Official, inflated from vote for highest office",False,34,42,2120000,0,True,True,statewide_conditional,False
+TX,Texas,2026,9975000,21229663,24629135,46.99,40.5,,False,34,42,9975000,0,True,True,statewide_conditional,False
+US,United States,2026,122819744,251588219,272847949,48.82,45.01,,False,34,42,122819744,0,False,False,separate_country_aggregate,False
+UT,Utah,2026,1058835,2485622,2679403,42.6,39.52,Official,False,34,42,1058835,0,True,True,statewide_conditional,False
+VA,Virginia,2026,3679847,6573770,7115673,55.98,51.71,Official,False,34,42,3679847,0,True,True,statewide_conditional,False
+VT,Vermont,2026,311510,525941,535581,59.23,58.16,Official,False,34,42,311510,0,True,True,statewide_conditional,False
+WA,Washington,2026,3258746,5876925,6473370,55.45,50.34,Official,False,34,42,3258746,0,True,True,statewide_conditional,False
+WI,Wisconsin,2026,2700000,4574796,4791126,59.02,56.35,,False,34,42,2700000,0,True,True,statewide_conditional,False
+WV,West Virginia,2026,466000,1392266,1424689,33.47,32.71,,False,34,42,466000,0,True,True,statewide_conditional,False
+WY,Wyoming,2026,191713,451426,466918,42.47,41.06,Official,False,34,42,191713,0,True,True,statewide_conditional,False

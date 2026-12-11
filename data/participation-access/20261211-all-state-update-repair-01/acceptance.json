@@ -1,0 +1,1308 @@
+{
+  "accepted_checks": {
+    "count-production.json": {
+      "active_legacy_count_requests": 0,
+      "all_state_UI_cases": 51,
+      "automatic_data_rejections": 0,
+      "cases": [
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 0,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": null,
+          "state_code": "AK",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 67,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 20312,
+          "state_code": "AL",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 75,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 4123,
+          "state_code": "AR",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 15,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 24087,
+          "state_code": "AZ",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 58,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 577773,
+          "state_code": "CA",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 64,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 205277,
+          "state_code": "CO",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 169,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 2214,
+          "state_code": "CT",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 1,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 185086,
+          "state_code": "DC",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 3,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 23112,
+          "state_code": "DE",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 67,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 105976,
+          "state_code": "FL",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 159,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 7931,
+          "state_code": "GA",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 4,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 254486,
+          "state_code": "HI",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 99,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 3227,
+          "state_code": "IA",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 44,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 232003,
+          "state_code": "ID",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 102,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 7507,
+          "state_code": "IL",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 92,
+          "missing_count_checked": true,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 8708,
+          "state_code": "IN",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 105,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 974,
+          "state_code": "KS",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 2,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 31918,
+          "state_code": "KY",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 64,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 4287,
+          "state_code": "LA",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 2,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 185569,
+          "state_code": "MA",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 24,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 21179,
+          "state_code": "MD",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 480,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 34,
+          "state_code": "ME",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 83,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 50246,
+          "state_code": "MI",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 87,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 9018,
+          "state_code": "MN",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 4,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 35258,
+          "state_code": "MO",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 82,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 1640,
+          "state_code": "MS",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 56,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 3361,
+          "state_code": "MT",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 100,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 68696,
+          "state_code": "NC",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 53,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 838,
+          "state_code": "ND",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 93,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 11210,
+          "state_code": "NE",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 10,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 38562,
+          "state_code": "NH",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 21,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 94256,
+          "state_code": "NJ",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 33,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 251878,
+          "state_code": "NM",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 17,
+          "missing_count_checked": true,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 9685,
+          "state_code": "NV",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 62,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 41488,
+          "state_code": "NY",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 88,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 3526,
+          "state_code": "OH",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 77,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 73,
+          "state_code": "OK",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 36,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 8383,
+          "state_code": "OR",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 43,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 57125,
+          "state_code": "PA",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 39,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 7987,
+          "state_code": "RI",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 46,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 3584,
+          "state_code": "SC",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 66,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 982,
+          "state_code": "SD",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 95,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 14862,
+          "state_code": "TN",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 13,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 1392280,
+          "state_code": "TX",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 29,
+          "missing_count_checked": true,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 2098,
+          "state_code": "UT",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 133,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 14367,
+          "state_code": "VA",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 247,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 755,
+          "state_code": "VT",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 39,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 2814,
+          "state_code": "WA",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 5,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 67812,
+          "state_code": "WI",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 55,
+          "missing_count_checked": true,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 48729,
+          "state_code": "WV",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 23,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 13408,
+          "state_code": "WY",
+          "width": 1440
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 0,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": null,
+          "state_code": "AK",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 67,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 20312,
+          "state_code": "AL",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 75,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 4123,
+          "state_code": "AR",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 15,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 24087,
+          "state_code": "AZ",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 58,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 577773,
+          "state_code": "CA",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 64,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 205277,
+          "state_code": "CO",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 169,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 2214,
+          "state_code": "CT",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 1,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 185086,
+          "state_code": "DC",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 3,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 23112,
+          "state_code": "DE",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 67,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 105976,
+          "state_code": "FL",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 159,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 7931,
+          "state_code": "GA",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 4,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 254486,
+          "state_code": "HI",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 99,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 3227,
+          "state_code": "IA",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 44,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 232003,
+          "state_code": "ID",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 102,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 7507,
+          "state_code": "IL",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 92,
+          "missing_count_checked": true,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 8708,
+          "state_code": "IN",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 105,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 974,
+          "state_code": "KS",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 2,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 31918,
+          "state_code": "KY",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 64,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 4287,
+          "state_code": "LA",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 2,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 185569,
+          "state_code": "MA",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 24,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 21179,
+          "state_code": "MD",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 480,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 34,
+          "state_code": "ME",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 83,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 50246,
+          "state_code": "MI",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 87,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 9018,
+          "state_code": "MN",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 4,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 35258,
+          "state_code": "MO",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 82,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 1640,
+          "state_code": "MS",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 56,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 3361,
+          "state_code": "MT",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 100,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 68696,
+          "state_code": "NC",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 53,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 838,
+          "state_code": "ND",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 93,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 11210,
+          "state_code": "NE",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 10,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 38562,
+          "state_code": "NH",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 21,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 94256,
+          "state_code": "NJ",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 33,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 251878,
+          "state_code": "NM",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 17,
+          "missing_count_checked": true,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 9685,
+          "state_code": "NV",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 62,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 41488,
+          "state_code": "NY",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 88,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 3526,
+          "state_code": "OH",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 77,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 73,
+          "state_code": "OK",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 36,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 8383,
+          "state_code": "OR",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 43,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 57125,
+          "state_code": "PA",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 39,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 7987,
+          "state_code": "RI",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 46,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 3584,
+          "state_code": "SC",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 66,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 982,
+          "state_code": "SD",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 95,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 14862,
+          "state_code": "TN",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 13,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 1392280,
+          "state_code": "TX",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 29,
+          "missing_count_checked": true,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 2098,
+          "state_code": "UT",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 133,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 14367,
+          "state_code": "VA",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 247,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 755,
+          "state_code": "VT",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 39,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 2814,
+          "state_code": "WA",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 5,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 67812,
+          "state_code": "WI",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 55,
+          "missing_count_checked": true,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 48729,
+          "state_code": "WV",
+          "width": 390
+        },
+        {
+          "compact_sidebar": true,
+          "county_or_locality_choices": 23,
+          "missing_count_checked": false,
+          "no_missing_as_zero": true,
+          "no_overflow": true,
+          "selected_source_count": 13408,
+          "state_code": "WY",
+          "width": 390
+        }
+      ],
+      "complete_current_snapshot_exact": true,
+      "exact_verified_public_complete_download": {
+        "bytes": 392550337,
+        "immutable": true,
+        "media_type": "application/zip",
+        "sha256": "b432b15a371132f18dbd52e5fc0fbc1df715f295195ad42cff46a4e606a63c59",
+        "url": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674/complete-analysis.zip",
+        "verified_anonymously": true
+      },
+      "full_field_frame_checkpoint_sha256": "0c915110a5f1cc7e2543a64532669a2329a0ddf26635a2c2251ae05bde92afd1",
+      "full_field_frames_verified": 306,
+      "production": true,
+      "runtime_version": "7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674",
+      "scope": "All state selectors and source counts; archive links follow the existing publication-removal policy, not the obsolete legacy checker assumptions.",
+      "source_script_response_overridden": false,
+      "status": "PASS_actual_public_catalog_all_306_bindings_state_UI_and_phone",
+      "test_fixture_used": false,
+      "widths": [
+        1440,
+        390
+      ]
+    },
+    "house-production.json": {
+      "base": "https://www.themarginoferror.com",
+      "nojs_all_50_states": true,
+      "rejected_input_frame_not_retained_as_current": true,
+      "results": [
+        {
+          "automatic": "true",
+          "both_contributions_and_ranges": true,
+          "exact_map_values": 200,
+          "legacy_restoration": true,
+          "state_selections": 200,
+          "version": "89415a5de09dfea7d90cce625dc7b8b8f5571a64911b6faef465d7a8232d3177",
+          "width": 320
+        },
+        {
+          "automatic": "true",
+          "both_contributions_and_ranges": true,
+          "exact_map_values": 200,
+          "legacy_restoration": true,
+          "state_selections": 200,
+          "version": "89415a5de09dfea7d90cce625dc7b8b8f5571a64911b6faef465d7a8232d3177",
+          "width": 390
+        },
+        {
+          "automatic": "true",
+          "both_contributions_and_ranges": true,
+          "exact_map_values": 200,
+          "legacy_restoration": true,
+          "state_selections": 200,
+          "version": "89415a5de09dfea7d90cce625dc7b8b8f5571a64911b6faef465d7a8232d3177",
+          "width": 768
+        },
+        {
+          "automatic": "true",
+          "both_contributions_and_ranges": true,
+          "exact_map_values": 200,
+          "legacy_restoration": true,
+          "state_selections": 200,
+          "version": "89415a5de09dfea7d90cce625dc7b8b8f5571a64911b6faef465d7a8232d3177",
+          "width": 1280
+        }
+      ],
+      "status": "passed",
+      "unavailable_models_not_zero_filled": true
+    },
+    "numerical-preservation.json": {
+      "all_50_state_house_model_body_byte_identical": true,
+      "all_older_sources_and_qualification_masks_preserved": true,
+      "native_files_byte_identical": 37,
+      "status": "passed",
+      "unchanged_count_files": 53
+    },
+    "packet-integrity.json": {
+      "all_source_UF_rows_exact": 52,
+      "archive": {
+        "bytes": 392550337,
+        "immutable": true,
+        "media_type": "application/zip",
+        "sha256": "b432b15a371132f18dbd52e5fc0fbc1df715f295195ad42cff46a4e606a63c59",
+        "url": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674/complete-analysis.zip",
+        "verified_anonymously": true
+      },
+      "count_jurisdictions": 51,
+      "members": 644,
+      "source_after": "0ed0d3048bb049908fc4b53478af59d36a95c8fdf52ec43d06c8765971c43a5c",
+      "source_before": "0ed0d3048bb049908fc4b53478af59d36a95c8fdf52ec43d06c8765971c43a5c",
+      "statewide_house_models": 50,
+      "status": "passed",
+      "transition_body_unchanged": true,
+      "unchanged_count_files": 53,
+      "verified_members": 643
+    },
+    "runtime-replay-acceptance.json": {
+      "archive": {
+        "bytes": 392550337,
+        "immutable": true,
+        "media_type": "application/zip",
+        "sha256": "b432b15a371132f18dbd52e5fc0fbc1df715f295195ad42cff46a4e606a63c59",
+        "url": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674/complete-analysis.zip",
+        "verified_anonymously": true
+      },
+      "literal_replay": {
+        "complete_outputs": 320,
+        "external_operations_blocked": true,
+        "network_requests": 0,
+        "passed": true
+      },
+      "status": "passed"
+    },
+    "statewide-production.json": {
+      "actual_production": true,
+      "cases": [
+        {
+          "mode": "uf_vep",
+          "native_rates_counts_labels_exact": true,
+          "runtime_version": "7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674",
+          "state_and_DC_values": 51,
+          "width": 390
+        },
+        {
+          "mode": "uf_vap",
+          "native_rates_counts_labels_exact": true,
+          "runtime_version": "7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674",
+          "state_and_DC_values": 51,
+          "width": 390
+        },
+        {
+          "mode": "uf_vep",
+          "native_rates_counts_labels_exact": true,
+          "runtime_version": "7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674",
+          "state_and_DC_values": 51,
+          "width": 1280
+        },
+        {
+          "mode": "uf_vap",
+          "native_rates_counts_labels_exact": true,
+          "runtime_version": "7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674",
+          "state_and_DC_values": 51,
+          "width": 1280
+        }
+      ],
+      "exact_rate_count_pairs_checked": 204,
+      "page_errors": 0,
+      "status": "passed",
+      "valid_data_overrides": false
+    }
+  },
+  "all_state_source_benchmarks_unchanged_from_frozen_demographic_queries": true,
+  "anonymous_complete_research_backups": {
+    "anonymous": true,
+    "complete_public_downloads": [
+      {
+        "bytes": 15693233,
+        "sha256": "97dd629ec17850bf9e3837dd2a5b4bcf5eca89a88abd15758d17c3963f6c6e7e",
+        "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/f6a07cbad36e1e85822a12685cb26ad71702b20d/data/participation2026-primary/20261210-01/complete-analysis.zip"
+      },
+      {
+        "bytes": 26157086,
+        "sha256": "e807ccc499367311df2def4c0293c5b80618bfe820e83a1ee861d52b594f7fa7",
+        "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/a98199536b6727214b86b065ad69536e9e900f73/data/participation2026-population/20261210-01/complete-analysis.zip"
+      }
+    ],
+    "status": "passed"
+  },
+  "browser_acceptance_protocol": {
+    "failed_harness_dispositions": {
+      "completed_full_field_live_frames": 306,
+      "failed_check_logs": {
+        "count-production-02.log": "b3b0dd03a9d164e0ca0482399705f7eadd4e5a0f14648dcda790bbd59aaa4a88",
+        "count-production-03.log": "279b1e908ddc76fde20b69f23ae86124abe39a02ba029f8e6dc85cc4d09db11f",
+        "count-production-04.log": "50a06daa2a1f74daf43053953c3dad1506f98f9cb3ef4031471c266b0e2e0717",
+        "count-production.log": "5b237b13df6c50199c969d4f527181555e7852d246ebb4f34fd1cc2dd101eac3",
+        "focused-count-ui-02.log": "5bc8012f2f75753925950f1058fe11c0121313332c302ff907dfe03378d3e1f2",
+        "focused-count-ui.log": "00b5ca8ec2035022db08af9cd8022dd35431925b1beaeaf692233e1ad2c968ae",
+        "statewide-production-02.log": "37001d344d22b5b296721605592ebf79d9a43383ad3817f2e3b627fb8c76aec7",
+        "statewide-production.log": "f8472e2248e44b6dc1c388c3e099daf407a6d15a92bbe44c7c3f8a58f62fe050"
+      },
+      "observations": [
+        "The previous all-state browser-protocol argument was oversized; complete state vectors were compared in bounded batches without omitting fields.",
+        "Native Options and Details disclosures must be opened before interacting; no DOM, style or valid-data response override was used.",
+        "UF source statuses include estimate, source-reported-but-not-independently-certified, and unrecognized; all native classes and labels were retained.",
+        "Automatic rows intentionally rebind complete_download_url to the verified current full archive and retain the prior URL as accepted_complete_download_url.",
+        "Existing publication UI intentionally removes archive links, including native government ZIP links; obsolete first-anchor assumptions are not data-source validation.",
+        "The accepted native Aitkin count is 9018 in available and official modes, not the legacy checker constant9019; no count was altered to satisfy that constant."
+      ],
+      "status": "recorded",
+      "website_or_data_changed_for_checker_failures": false
+    },
+    "final_rendered_images": {
+      "earlier_capture_disposition": "Initial captures did not await the selected map redraw. An initial direct-link check also incorrectly expected national initial navigation to auto-drill, and an intermediate check used the explanatory caption instead of the source-coverage footer. Failed logs and captures are retained; final checks use real state selection, exact title, geography-note and visible native count.",
+      "images": [
+        {
+          "caption": "",
+          "file": "count-catalog-1440.png",
+          "geography_note": "Minnesota \u00b7 87 county observations \u00b7 73 reviewed county rates on 2026 Census reference boundaries; 87 reviewed county identity joins. Gray does not mean zero participation; select a county to inspect its actual counts and missingness. Precinct mapping uses a separate, source-specific layer; use the sidebar where a qualified 2026 layer is available.",
+          "selected_count": 9018,
+          "sha256": "412eb495bcd4ae49e570582d8d82a423bf2f78d17fbbba1edfdf1898a4124691",
+          "title": "Local participation in Minnesota",
+          "width": 1440
+        },
+        {
+          "caption": "",
+          "file": "count-catalog-390.png",
+          "geography_note": "Minnesota \u00b7 87 county observations \u00b7 73 reviewed county rates on 2026 Census reference boundaries; 87 reviewed county identity joins. Gray does not mean zero participation; select a county to inspect its actual counts and missingness. Precinct mapping uses a separate, source-specific layer; use the sidebar where a qualified 2026 layer is available.",
+          "selected_count": 9018,
+          "sha256": "2e3e513c93fc2dc1b6c1c437b998e11cd040d4f0ec04400ec1193b709cce1dd4",
+          "title": "Local participation in Minnesota",
+          "width": 390
+        }
+      ],
+      "individual_images_visually_inspected": true,
+      "production": true,
+      "purpose": "Final rendered screenshots after matching-state map and local controls settle; the 102-case acceptance is reused unchanged.",
+      "response_overrides": false,
+      "runtime_version": "7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674",
+      "status": "passed",
+      "visual_findings": "Both settled maps and source-count details agree on Minnesota and Aitkin 9,018. Source-specific denominators and missing-rate shading remain separate. Existing long disclosure layout is unchanged, not redesigned."
+    },
+    "focused_checker_sha256": "ae150d3dcddb1c46773e3c40e7e650d4cf24bdb5f888c406a54894495bcc4958",
+    "focused_live_control_cases": 102,
+    "full_field_checkpoint_sha256": "0c915110a5f1cc7e2543a64532669a2329a0ddf26635a2c2251ae05bde92afd1",
+    "full_field_frames": 306,
+    "obsolete_archive_anchor_assertions_not_used": true
+  },
+  "checked_at": "2026-12-11T13:29:59.455846+00:00",
+  "complete_downloads_preserved": true,
+  "complete_research_queries": {
+    "complete-2026-model-estimates.csv.gz": {
+      "bytes": 134750,
+      "sha256": "3c3a4e0f5042f3695a4f5505d40e1b4e09481b32347990a8f182eef6b2485d7e"
+    },
+    "complete-2026-population-alternatives.csv.gz": {
+      "bytes": 123512,
+      "sha256": "b6143ad69f35186403f67d6f4f266fc7b8af5b78f1b7c332feb379c7f6725990"
+    }
+  },
+  "complete_runtime_download": {
+    "bytes": 392550337,
+    "immutable": true,
+    "media_type": "application/zip",
+    "sha256": "b432b15a371132f18dbd52e5fc0fbc1df715f295195ad42cff46a4e606a63c59",
+    "url": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674/complete-analysis.zip",
+    "verified_anonymously": true
+  },
+  "consumer": "b433f452f2b032bb844a0989a8875fef88c7adbc",
+  "count_catalog_jurisdictions": 51,
+  "count_checker_adaptation": {
+    "adapted_sha256": "a771eb1c2b71fe499eac7715342ddea7c9f9ea7826af4d43f50d1e4e63ade48b",
+    "all_full_field_comparisons_and_remaining_UI_assertions_preserved": true,
+    "change": "Send one complete state vector at a time instead of one unbounded all-state browser-protocol argument",
+    "exact_existing_download_decoration": "Rebind only automatic_source_refresh rows to the verified current archive; retain the exact preceding URL as accepted_complete_download_url",
+    "original_sha256": "c4899b95d3ccee635bf006064dc6d433e81a86b1bdcd9cbb0da85c8e21856b98",
+    "valid_source_or_script_response_overrides": false,
+    "visibility": "Open native ancestor Details disclosures before selecting controls; no forced selection or DOM/style override"
+  },
+  "coupled_tests_passed": 123,
+  "demographic_groups_per_country_state_DC_scope": 34,
+  "demographic_scopes": 52,
+  "failure_stage": "authenticated release-asset GET after successful complete offline replay",
+  "frontend_changed": false,
+  "input_source_version": "0ed0d3048bb049908fc4b53478af59d36a95c8fdf52ec43d06c8765971c43a5c",
+  "original_HTTP_or_transport_cause": "not retained by the old stderr-discarding wrapper; unknown",
+  "original_failed_runs": [
+    48780175567,
+    48765947624,
+    48697123945
+  ],
+  "producer": "6ef3f4bbe6b62377c5bfe8a5120c17d543689b52",
+  "publisher_run": 48803219350,
+  "publisher_url": "https://github.com/hanshanley/margin_of_error/actions/runs/48803219350",
+  "recovery": "at most three idempotent read attempts, bounded timeout, sanitized failure classifications; no write, denial, certificate or integrity retry",
+  "runtime_version": "7d5ee121cfd71a85152fc8b945ade8d2115a68f9db25581c2d800b36a2e0f674",
+  "source_models_refitted": false,
+  "statewide_house_models": 50,
+  "statistical_estimates_retuned": false,
+  "statistical_qualification": "All-state group estimates remain conditional research, not measured population turnout; no state-to-precinct demographic allocation.",
+  "status": "verified_live_update_repair"
+}
