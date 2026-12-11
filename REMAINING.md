@@ -1,5 +1,16 @@
 # Remaining work: participation and election-transition estimates
 
+## December 11: collector size failure recovered; scientific gaps stay separate
+
+The [collector state recovery](data/participation-access/20261211-collector-state-recovery-01/)
+is verified from the original saved capture through hosted activation, complete
+public downloads, 320-output offline replay and actual all-state phone/desktop
+readers. Exact duplicate factual payloads are losslessly indexed, not discarded;
+the 400 MB decoded-state guard remains unchanged. No source was recollected for
+the recovery and no website build or model refit was needed. This operational
+repair does not supply missing demographic populations or qualify new local
+geography. Those source/measurement limitations remain below.
+
 ## December 11: all-state source expansion delivered, not universal measured turnout
 
 The [complete additional source packet](data/state-demographic-sources/20261211-01/)

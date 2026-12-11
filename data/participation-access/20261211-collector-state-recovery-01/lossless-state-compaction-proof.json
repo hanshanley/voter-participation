@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "original_state": {
+    "bytes": 461127083,
+    "sha256": "befea70bf02c02ffce2ba6ddf31a2fff3811c9e41c25f4e805a72cffbc0c7169"
+  },
+  "compacted_state": {
+    "bytes": 343314815,
+    "sha256": "c8b7b695835396b9aa99193edf81a75f464b61b165ef07ab9acb1efd854dd1af"
+  },
+  "unchanged_limit": 400000000,
+  "packed_state": {
+    "bytes": 38230646,
+    "sha256": "af8cd79e5ebd4d4669a68bcfe4096f9bd5ffb6516bc0bd179c79c7fae594079f"
+  },
+  "all_hydrated_fields_equal": true,
+  "compaction_idempotent": true,
+  "original_failed_packet_unchanged": {
+    "bytes": 88217378,
+    "sha256": "fcb05d8dce7971886a716e92b67f1c3d27722917a9eb55f1698c8f898e4b324d"
+  }
+}

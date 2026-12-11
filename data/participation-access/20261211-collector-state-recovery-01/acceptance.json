@@ -1,0 +1,658 @@
+{
+  "status": "complete_and_verified_live",
+  "failed_collector_run": 48875546549,
+  "storage": {
+    "status": "passed",
+    "original_state": {
+      "bytes": 461127083,
+      "sha256": "befea70bf02c02ffce2ba6ddf31a2fff3811c9e41c25f4e805a72cffbc0c7169"
+    },
+    "compacted_state": {
+      "bytes": 343314815,
+      "sha256": "c8b7b695835396b9aa99193edf81a75f464b61b165ef07ab9acb1efd854dd1af"
+    },
+    "unchanged_limit": 400000000,
+    "packed_state": {
+      "bytes": 38230646,
+      "sha256": "af8cd79e5ebd4d4669a68bcfe4096f9bd5ffb6516bc0bd179c79c7fae594079f"
+    },
+    "all_hydrated_fields_equal": true,
+    "compaction_idempotent": true,
+    "original_failed_packet_unchanged": {
+      "bytes": 88217378,
+      "sha256": "fcb05d8dce7971886a716e92b67f1c3d27722917a9eb55f1698c8f898e4b324d"
+    }
+  },
+  "source": {
+    "status": "passed",
+    "collector_run": 48884181060,
+    "producer": "7663a46edfff4a80d4370117c5c5c83feddf0eda",
+    "activation_commit": "577032ac7855a90299cd0eacc6c26c10b0e7af0e",
+    "source_version": "ccfd6fbb081af8b1293a18ee639a37e8edfa10831d84e3a2ed73acbddd774210",
+    "source_pointer_url": "https://raw.githubusercontent.com/hanshanley/voter-participation/577032ac7855a90299cd0eacc6c26c10b0e7af0e/latest.json",
+    "original_checked_at": "2026-12-11T21:06:43.264914+00:00",
+    "validation_succeeded": true,
+    "source_collection_skipped": true,
+    "hosted_tests_passed": 1654,
+    "hosted_subtests_passed": 55,
+    "complete_public_bodies_verified": 24,
+    "complete_query_outputs": 23,
+    "complete_download": {
+      "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/126ef95028acb157b69649d7488888850ae6fb79/snapshots/ccfd6fbb081af8b1293a18ee639a37e8edfa10831d84e3a2ed73acbddd774210/complete-results.zip",
+      "bytes": 80659124,
+      "sha256": "0bf1a431d1e553a27754f7610bcc0d50ed4ea9967d3d107ced66f5ff871100ba"
+    },
+    "published_state_matches_verified_lossless_state": true,
+    "source_access_stops_preserved": true,
+    "literal_replay": {
+      "status": "passed",
+      "literal_extracted_command": true,
+      "complete_outputs": 23,
+      "external_operations": 0,
+      "archive_sha256": "0bf1a431d1e553a27754f7610bcc0d50ed4ea9967d3d107ced66f5ff871100ba"
+    }
+  },
+  "runtime": {
+    "status": "passed",
+    "publisher_run": 48887567253,
+    "consumer": "b433f452f2b032bb844a0989a8875fef88c7adbc",
+    "source_version": "ccfd6fbb081af8b1293a18ee639a37e8edfa10831d84e3a2ed73acbddd774210",
+    "runtime_version": "13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa",
+    "data_commit": "1d25796b58c2f66cd4ad7e96e9321240a75753a8",
+    "complete_download": {
+      "bytes": 396887685,
+      "immutable": true,
+      "media_type": "application/zip",
+      "sha256": "ae5579183088aa86c5f7a274a145ca2767e3340e2494ca2032d2dcf63b35e649",
+      "url": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa/complete-analysis.zip",
+      "verified_anonymously": true
+    },
+    "members": 644,
+    "public_count_and_native_files_verified": 90,
+    "count_jurisdictions": 51,
+    "source_UF_rows_exact": 52,
+    "statewide_house_models_exact": 50,
+    "source_models_refitted": false,
+    "geographic_joins_changed": false,
+    "website_builds_started": 0,
+    "preceding_runtime": "a69e172497c1b8844e30f1c7f4e0ea804ba111841bc0121ccbd5dc1aa76752d3",
+    "literal_extracted_replay": {
+      "complete_outputs": 320,
+      "external_operations_blocked": true,
+      "network_requests": 0,
+      "passed": true
+    }
+  },
+  "production": {
+    "status": "passed",
+    "production": true,
+    "response_overrides": false,
+    "source_or_style_overrides": false,
+    "cases": [
+      {
+        "width": 390,
+        "runtime": "13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa",
+        "source": "ccfd6fbb081af8b1293a18ee639a37e8edfa10831d84e3a2ed73acbddd774210",
+        "count_automatic": true,
+        "native_automatic": true,
+        "complete_download": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa/complete-analysis.zip",
+        "UF_rows": 52,
+        "states": [
+          {
+            "state": "AK",
+            "records": 3
+          },
+          {
+            "state": "AL",
+            "records": 1331
+          },
+          {
+            "state": "AR",
+            "records": 3146
+          },
+          {
+            "state": "AZ",
+            "records": 1810
+          },
+          {
+            "state": "CA",
+            "records": 293
+          },
+          {
+            "state": "CO",
+            "records": 322
+          },
+          {
+            "state": "CT",
+            "records": 339
+          },
+          {
+            "state": "DC",
+            "records": 1
+          },
+          {
+            "state": "DE",
+            "records": 8
+          },
+          {
+            "state": "FL",
+            "records": 339
+          },
+          {
+            "state": "GA",
+            "records": 958
+          },
+          {
+            "state": "HI",
+            "records": 15
+          },
+          {
+            "state": "IA",
+            "records": 500
+          },
+          {
+            "state": "ID",
+            "records": 1209
+          },
+          {
+            "state": "IL",
+            "records": 424
+          },
+          {
+            "state": "IN",
+            "records": 565
+          },
+          {
+            "state": "KS",
+            "records": 423
+          },
+          {
+            "state": "KY",
+            "records": 1130
+          },
+          {
+            "state": "LA",
+            "records": 4041
+          },
+          {
+            "state": "MA",
+            "records": 310
+          },
+          {
+            "state": "MD",
+            "records": 73
+          },
+          {
+            "state": "ME",
+            "records": 2132
+          },
+          {
+            "state": "MI",
+            "records": 1083
+          },
+          {
+            "state": "MN",
+            "records": 4717
+          },
+          {
+            "state": "MO",
+            "records": 37
+          },
+          {
+            "state": "MS",
+            "records": 166
+          },
+          {
+            "state": "MT",
+            "records": 116
+          },
+          {
+            "state": "NC",
+            "records": 504
+          },
+          {
+            "state": "ND",
+            "records": 521
+          },
+          {
+            "state": "NE",
+            "records": 1883
+          },
+          {
+            "state": "NH",
+            "records": 47
+          },
+          {
+            "state": "NJ",
+            "records": 109
+          },
+          {
+            "state": "NM",
+            "records": 2372
+          },
+          {
+            "state": "NV",
+            "records": 104
+          },
+          {
+            "state": "NY",
+            "records": 125
+          },
+          {
+            "state": "OH",
+            "records": 444
+          },
+          {
+            "state": "OK",
+            "records": 233
+          },
+          {
+            "state": "OR",
+            "records": 111
+          },
+          {
+            "state": "PA",
+            "records": 1882
+          },
+          {
+            "state": "RI",
+            "records": 120
+          },
+          {
+            "state": "SC",
+            "records": 187
+          },
+          {
+            "state": "SD",
+            "records": 871
+          },
+          {
+            "state": "TN",
+            "records": 250
+          },
+          {
+            "state": "TX",
+            "records": 1031
+          },
+          {
+            "state": "UT",
+            "records": 152
+          },
+          {
+            "state": "VA",
+            "records": 667
+          },
+          {
+            "state": "VT",
+            "records": 250
+          },
+          {
+            "state": "WA",
+            "records": 118
+          },
+          {
+            "state": "WI",
+            "records": 395
+          },
+          {
+            "state": "WV",
+            "records": 278
+          },
+          {
+            "state": "WY",
+            "records": 503
+          }
+        ],
+        "rejections": []
+      },
+      {
+        "width": 1280,
+        "runtime": "13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa",
+        "source": "ccfd6fbb081af8b1293a18ee639a37e8edfa10831d84e3a2ed73acbddd774210",
+        "count_automatic": true,
+        "native_automatic": true,
+        "complete_download": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa/complete-analysis.zip",
+        "UF_rows": 52,
+        "states": [
+          {
+            "state": "AK",
+            "records": 3
+          },
+          {
+            "state": "AL",
+            "records": 1331
+          },
+          {
+            "state": "AR",
+            "records": 3146
+          },
+          {
+            "state": "AZ",
+            "records": 1810
+          },
+          {
+            "state": "CA",
+            "records": 293
+          },
+          {
+            "state": "CO",
+            "records": 322
+          },
+          {
+            "state": "CT",
+            "records": 339
+          },
+          {
+            "state": "DC",
+            "records": 1
+          },
+          {
+            "state": "DE",
+            "records": 8
+          },
+          {
+            "state": "FL",
+            "records": 339
+          },
+          {
+            "state": "GA",
+            "records": 958
+          },
+          {
+            "state": "HI",
+            "records": 15
+          },
+          {
+            "state": "IA",
+            "records": 500
+          },
+          {
+            "state": "ID",
+            "records": 1209
+          },
+          {
+            "state": "IL",
+            "records": 424
+          },
+          {
+            "state": "IN",
+            "records": 565
+          },
+          {
+            "state": "KS",
+            "records": 423
+          },
+          {
+            "state": "KY",
+            "records": 1130
+          },
+          {
+            "state": "LA",
+            "records": 4041
+          },
+          {
+            "state": "MA",
+            "records": 310
+          },
+          {
+            "state": "MD",
+            "records": 73
+          },
+          {
+            "state": "ME",
+            "records": 2132
+          },
+          {
+            "state": "MI",
+            "records": 1083
+          },
+          {
+            "state": "MN",
+            "records": 4717
+          },
+          {
+            "state": "MO",
+            "records": 37
+          },
+          {
+            "state": "MS",
+            "records": 166
+          },
+          {
+            "state": "MT",
+            "records": 116
+          },
+          {
+            "state": "NC",
+            "records": 504
+          },
+          {
+            "state": "ND",
+            "records": 521
+          },
+          {
+            "state": "NE",
+            "records": 1883
+          },
+          {
+            "state": "NH",
+            "records": 47
+          },
+          {
+            "state": "NJ",
+            "records": 109
+          },
+          {
+            "state": "NM",
+            "records": 2372
+          },
+          {
+            "state": "NV",
+            "records": 104
+          },
+          {
+            "state": "NY",
+            "records": 125
+          },
+          {
+            "state": "OH",
+            "records": 444
+          },
+          {
+            "state": "OK",
+            "records": 233
+          },
+          {
+            "state": "OR",
+            "records": 111
+          },
+          {
+            "state": "PA",
+            "records": 1882
+          },
+          {
+            "state": "RI",
+            "records": 120
+          },
+          {
+            "state": "SC",
+            "records": 187
+          },
+          {
+            "state": "SD",
+            "records": 871
+          },
+          {
+            "state": "TN",
+            "records": 250
+          },
+          {
+            "state": "TX",
+            "records": 1031
+          },
+          {
+            "state": "UT",
+            "records": 152
+          },
+          {
+            "state": "VA",
+            "records": 667
+          },
+          {
+            "state": "VT",
+            "records": 250
+          },
+          {
+            "state": "WA",
+            "records": 118
+          },
+          {
+            "state": "WI",
+            "records": 395
+          },
+          {
+            "state": "WV",
+            "records": 278
+          },
+          {
+            "state": "WY",
+            "records": 503
+          }
+        ],
+        "rejections": []
+      }
+    ],
+    "complete_record_vectors_verified": 38648,
+    "jurisdiction_viewport_cases": 102
+  },
+  "additional_demographic_sources": {
+    "status": "complete_and_public",
+    "publication": {
+      "status": "passed",
+      "commit": "65495d494337b3334b684dfc4dfd7ab77eaa6e41",
+      "anonymous_public_bodies": {
+        "SOURCES.md": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/SOURCES.md",
+          "bytes": 660995,
+          "sha256": "7ceb040a3079aa19660af14e790bc0267f07f7c8dd7566906cc9d903941d8eaa"
+        },
+        "REMAINING.md": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/REMAINING.md",
+          "bytes": 421217,
+          "sha256": "47fa4aee954fdf340ee033d31335928810020ed6d702c0dc8d45411573a7031c"
+        },
+        "scripts/state_demographic_participation.py": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/scripts/state_demographic_participation.py",
+          "bytes": 20885,
+          "sha256": "af260ca698d52c5d9bb45c8869835c2b2e8d2c43787c4991c7e1e0b946429edf"
+        },
+        "scripts/build_state_demographic_sources.py": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/scripts/build_state_demographic_sources.py",
+          "bytes": 4659,
+          "sha256": "bd1a1d99b44f096c916d24e7057eafa9a3e074951476a49ec92303f8776ec3d3"
+        },
+        "scripts/replay_state_demographic_sources.py": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/scripts/replay_state_demographic_sources.py",
+          "bytes": 2752,
+          "sha256": "98c943d162f528da408397acfbaedc46b76499ae667c00d2138efbf607e9ad30"
+        },
+        "tests/test_state_demographic_participation.py": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/tests/test_state_demographic_participation.py",
+          "bytes": 4974,
+          "sha256": "ef89439fbdde13faf1cd755fce8b644992a59e64c7bb779aa09498252081a4c8"
+        },
+        "data/state-demographic-sources/20261211-01/README.md": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/README.md",
+          "bytes": 5771,
+          "sha256": "05672cb9f89498109320421b4d9147a049363cd747e63e76567ea3aa7cd6d48e"
+        },
+        "data/state-demographic-sources/20261211-01/acceptance.json": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/acceptance.json",
+          "bytes": 710,
+          "sha256": "c50f32fcbadcf29870bf3918ab4234de637f1613dfd13988f0198898e316ddeb"
+        },
+        "data/state-demographic-sources/20261211-01/complete-2026-model-estimates.csv.gz": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/complete-2026-model-estimates.csv.gz",
+          "bytes": 134750,
+          "sha256": "3c3a4e0f5042f3695a4f5505d40e1b4e09481b32347990a8f182eef6b2485d7e"
+        },
+        "data/state-demographic-sources/20261211-01/complete-AR-early-age-sex-2022-2024-2026.csv.gz": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/complete-AR-early-age-sex-2022-2024-2026.csv.gz",
+          "bytes": 22136,
+          "sha256": "185e575008cf636b8f276b535a210445476d27ef48ebd5f3e1ef012f26eed8ac"
+        },
+        "data/state-demographic-sources/20261211-01/complete-AR-source-frame-checks.csv.gz": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/complete-AR-source-frame-checks.csv.gz",
+          "bytes": 4976,
+          "sha256": "afb125f58e746d8a84170d516b209a12742fb6a8fb1cee7947593576c0727774"
+        },
+        "data/state-demographic-sources/20261211-01/complete-LA-2026-native-race-participation.csv.gz": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/complete-LA-2026-native-race-participation.csv.gz",
+          "bytes": 288608,
+          "sha256": "f92c978a2bff8b3a3592ac82bf328d43ca4a2793c0a6aac001bd4ba2d7b199ea"
+        },
+        "data/state-demographic-sources/20261211-01/complete-SC-2026-race-absentee-activity.csv.gz": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/complete-SC-2026-race-absentee-activity.csv.gz",
+          "bytes": 62606,
+          "sha256": "8f8048cee6156865d5f1f5c63982b5a46d241485a555b757311df0d54f21fb78"
+        },
+        "data/state-demographic-sources/20261211-01/complete-all-51-source-decisions.csv.gz": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/complete-all-51-source-decisions.csv.gz",
+          "bytes": 4657,
+          "sha256": "e8b20926c834eb61fca2691c3c8e0f91e06fd0cddbce4b7ee2edbb89d59f39a2"
+        },
+        "data/state-demographic-sources/20261211-01/complete-analysis.zip": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/complete-analysis.zip",
+          "bytes": 19537003,
+          "sha256": "a621957d604e55504588cd00805f64b388126d981502677375eebe4de363b956"
+        },
+        "data/state-demographic-sources/20261211-01/independent-verification.json": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/independent-verification.json",
+          "bytes": 214,
+          "sha256": "74237661c38329fbee7c67b58511597ffe55636af67b03768e7c187ce9d0767b"
+        },
+        "data/state-demographic-sources/20261211-01/source-observations.json": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/source-observations.json",
+          "bytes": 15037,
+          "sha256": "6f7c5c262bdb3e4ddb516d6be1060891f4d80671c5fa96d49e5e7afe63cf46e2"
+        },
+        "data/state-demographic-sources/20261211-01/summary.json": {
+          "url": "https://raw.githubusercontent.com/hanshanley/voter-participation/65495d494337b3334b684dfc4dfd7ab77eaa6e41/data/state-demographic-sources/20261211-01/summary.json",
+          "bytes": 7890,
+          "sha256": "e2ce87fcbdf948d32b3fe2c244626d8c11497e408b0d5a5eb99a0ef9126fdc80"
+        }
+      },
+      "full_archive_matches_literal_replay": true,
+      "complete_query_downloads": 6,
+      "older_documentation_links_preserved": true
+    },
+    "packet": {
+      "status": "passed",
+      "archive": {
+        "bytes": 19537003,
+        "sha256": "a621957d604e55504588cd00805f64b388126d981502677375eebe4de363b956"
+      },
+      "members": 25,
+      "literal_extracted_replay": {
+        "passed": true,
+        "tests": 4,
+        "complete_outputs": 8,
+        "external_operations": 0
+      },
+      "correction": "Canonical source-ledger CSV column ordering only",
+      "all_numerical_values_unchanged": true,
+      "failed_unpublished_archive_preserved": true,
+      "independent_verification": {
+        "independent_AR_original_factual_count_checks": 30324,
+        "independent_SC_original_cell_checks": 10152,
+        "primary_AR_selector_imported": false,
+        "primary_SC_XML_reader_imported": false,
+        "status": "passed"
+      }
+    },
+    "nationwide_measured_2026_group_turnout_qualified": false,
+    "website_changed": false
+  },
+  "website_source_unchanged": true,
+  "all_older_downloads_preserved": true
+}

@@ -1,0 +1,442 @@
+{
+  "status": "passed",
+  "production": true,
+  "response_overrides": false,
+  "source_or_style_overrides": false,
+  "cases": [
+    {
+      "width": 390,
+      "runtime": "13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa",
+      "source": "ccfd6fbb081af8b1293a18ee639a37e8edfa10831d84e3a2ed73acbddd774210",
+      "count_automatic": true,
+      "native_automatic": true,
+      "complete_download": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa/complete-analysis.zip",
+      "UF_rows": 52,
+      "states": [
+        {
+          "state": "AK",
+          "records": 3
+        },
+        {
+          "state": "AL",
+          "records": 1331
+        },
+        {
+          "state": "AR",
+          "records": 3146
+        },
+        {
+          "state": "AZ",
+          "records": 1810
+        },
+        {
+          "state": "CA",
+          "records": 293
+        },
+        {
+          "state": "CO",
+          "records": 322
+        },
+        {
+          "state": "CT",
+          "records": 339
+        },
+        {
+          "state": "DC",
+          "records": 1
+        },
+        {
+          "state": "DE",
+          "records": 8
+        },
+        {
+          "state": "FL",
+          "records": 339
+        },
+        {
+          "state": "GA",
+          "records": 958
+        },
+        {
+          "state": "HI",
+          "records": 15
+        },
+        {
+          "state": "IA",
+          "records": 500
+        },
+        {
+          "state": "ID",
+          "records": 1209
+        },
+        {
+          "state": "IL",
+          "records": 424
+        },
+        {
+          "state": "IN",
+          "records": 565
+        },
+        {
+          "state": "KS",
+          "records": 423
+        },
+        {
+          "state": "KY",
+          "records": 1130
+        },
+        {
+          "state": "LA",
+          "records": 4041
+        },
+        {
+          "state": "MA",
+          "records": 310
+        },
+        {
+          "state": "MD",
+          "records": 73
+        },
+        {
+          "state": "ME",
+          "records": 2132
+        },
+        {
+          "state": "MI",
+          "records": 1083
+        },
+        {
+          "state": "MN",
+          "records": 4717
+        },
+        {
+          "state": "MO",
+          "records": 37
+        },
+        {
+          "state": "MS",
+          "records": 166
+        },
+        {
+          "state": "MT",
+          "records": 116
+        },
+        {
+          "state": "NC",
+          "records": 504
+        },
+        {
+          "state": "ND",
+          "records": 521
+        },
+        {
+          "state": "NE",
+          "records": 1883
+        },
+        {
+          "state": "NH",
+          "records": 47
+        },
+        {
+          "state": "NJ",
+          "records": 109
+        },
+        {
+          "state": "NM",
+          "records": 2372
+        },
+        {
+          "state": "NV",
+          "records": 104
+        },
+        {
+          "state": "NY",
+          "records": 125
+        },
+        {
+          "state": "OH",
+          "records": 444
+        },
+        {
+          "state": "OK",
+          "records": 233
+        },
+        {
+          "state": "OR",
+          "records": 111
+        },
+        {
+          "state": "PA",
+          "records": 1882
+        },
+        {
+          "state": "RI",
+          "records": 120
+        },
+        {
+          "state": "SC",
+          "records": 187
+        },
+        {
+          "state": "SD",
+          "records": 871
+        },
+        {
+          "state": "TN",
+          "records": 250
+        },
+        {
+          "state": "TX",
+          "records": 1031
+        },
+        {
+          "state": "UT",
+          "records": 152
+        },
+        {
+          "state": "VA",
+          "records": 667
+        },
+        {
+          "state": "VT",
+          "records": 250
+        },
+        {
+          "state": "WA",
+          "records": 118
+        },
+        {
+          "state": "WI",
+          "records": 395
+        },
+        {
+          "state": "WV",
+          "records": 278
+        },
+        {
+          "state": "WY",
+          "records": 503
+        }
+      ],
+      "rejections": []
+    },
+    {
+      "width": 1280,
+      "runtime": "13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa",
+      "source": "ccfd6fbb081af8b1293a18ee639a37e8edfa10831d84e3a2ed73acbddd774210",
+      "count_automatic": true,
+      "native_automatic": true,
+      "complete_download": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa/complete-analysis.zip",
+      "UF_rows": 52,
+      "states": [
+        {
+          "state": "AK",
+          "records": 3
+        },
+        {
+          "state": "AL",
+          "records": 1331
+        },
+        {
+          "state": "AR",
+          "records": 3146
+        },
+        {
+          "state": "AZ",
+          "records": 1810
+        },
+        {
+          "state": "CA",
+          "records": 293
+        },
+        {
+          "state": "CO",
+          "records": 322
+        },
+        {
+          "state": "CT",
+          "records": 339
+        },
+        {
+          "state": "DC",
+          "records": 1
+        },
+        {
+          "state": "DE",
+          "records": 8
+        },
+        {
+          "state": "FL",
+          "records": 339
+        },
+        {
+          "state": "GA",
+          "records": 958
+        },
+        {
+          "state": "HI",
+          "records": 15
+        },
+        {
+          "state": "IA",
+          "records": 500
+        },
+        {
+          "state": "ID",
+          "records": 1209
+        },
+        {
+          "state": "IL",
+          "records": 424
+        },
+        {
+          "state": "IN",
+          "records": 565
+        },
+        {
+          "state": "KS",
+          "records": 423
+        },
+        {
+          "state": "KY",
+          "records": 1130
+        },
+        {
+          "state": "LA",
+          "records": 4041
+        },
+        {
+          "state": "MA",
+          "records": 310
+        },
+        {
+          "state": "MD",
+          "records": 73
+        },
+        {
+          "state": "ME",
+          "records": 2132
+        },
+        {
+          "state": "MI",
+          "records": 1083
+        },
+        {
+          "state": "MN",
+          "records": 4717
+        },
+        {
+          "state": "MO",
+          "records": 37
+        },
+        {
+          "state": "MS",
+          "records": 166
+        },
+        {
+          "state": "MT",
+          "records": 116
+        },
+        {
+          "state": "NC",
+          "records": 504
+        },
+        {
+          "state": "ND",
+          "records": 521
+        },
+        {
+          "state": "NE",
+          "records": 1883
+        },
+        {
+          "state": "NH",
+          "records": 47
+        },
+        {
+          "state": "NJ",
+          "records": 109
+        },
+        {
+          "state": "NM",
+          "records": 2372
+        },
+        {
+          "state": "NV",
+          "records": 104
+        },
+        {
+          "state": "NY",
+          "records": 125
+        },
+        {
+          "state": "OH",
+          "records": 444
+        },
+        {
+          "state": "OK",
+          "records": 233
+        },
+        {
+          "state": "OR",
+          "records": 111
+        },
+        {
+          "state": "PA",
+          "records": 1882
+        },
+        {
+          "state": "RI",
+          "records": 120
+        },
+        {
+          "state": "SC",
+          "records": 187
+        },
+        {
+          "state": "SD",
+          "records": 871
+        },
+        {
+          "state": "TN",
+          "records": 250
+        },
+        {
+          "state": "TX",
+          "records": 1031
+        },
+        {
+          "state": "UT",
+          "records": 152
+        },
+        {
+          "state": "VA",
+          "records": 667
+        },
+        {
+          "state": "VT",
+          "records": 250
+        },
+        {
+          "state": "WA",
+          "records": 118
+        },
+        {
+          "state": "WI",
+          "records": 395
+        },
+        {
+          "state": "WV",
+          "records": 278
+        },
+        {
+          "state": "WY",
+          "records": 503
+        }
+      ],
+      "rejections": []
+    }
+  ],
+  "complete_record_vectors_verified": 38648,
+  "jurisdiction_viewport_cases": 102
+}

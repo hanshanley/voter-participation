@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "publisher_run": 48887567253,
+  "consumer": "b433f452f2b032bb844a0989a8875fef88c7adbc",
+  "source_version": "ccfd6fbb081af8b1293a18ee639a37e8edfa10831d84e3a2ed73acbddd774210",
+  "runtime_version": "13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa",
+  "data_commit": "1d25796b58c2f66cd4ad7e96e9321240a75753a8",
+  "complete_download": {
+    "bytes": 396887685,
+    "immutable": true,
+    "media_type": "application/zip",
+    "sha256": "ae5579183088aa86c5f7a274a145ca2767e3340e2494ca2032d2dcf63b35e649",
+    "url": "https://github.com/hanshanley/margin_of_error/releases/download/automatic-participation-13cf4dd2e965923f322898aa71895e88b87c93ac8780c5f856d12661ed4836fa/complete-analysis.zip",
+    "verified_anonymously": true
+  },
+  "members": 644,
+  "public_count_and_native_files_verified": 90,
+  "count_jurisdictions": 51,
+  "source_UF_rows_exact": 52,
+  "statewide_house_models_exact": 50,
+  "source_models_refitted": false,
+  "geographic_joins_changed": false,
+  "website_builds_started": 0,
+  "preceding_runtime": "a69e172497c1b8844e30f1c7f4e0ea804ba111841bc0121ccbd5dc1aa76752d3",
+  "literal_extracted_replay": {
+    "complete_outputs": 320,
+    "external_operations_blocked": true,
+    "network_requests": 0,
+    "passed": true
+  }
+}

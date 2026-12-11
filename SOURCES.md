@@ -1,5 +1,24 @@
 # Voter-participation source ledger
 
+## December 11: collector publication storage repaired and recovered end-to-end
+
+Collection 48875546549 succeeded but publication exceeded the 400,000,000-byte
+decoded state guard. Exact duplicate product/feed facts are now checksum-indexed,
+not deleted: the same state shrinks from 461,127,083 to 343,314,815 bytes with
+every hydrated field preserved and the guard unchanged. All 91 local intake
+tests pass. Hosted recovery 48884181060 passes 1,654 tests plus 55 subtests,
+activates the saved capture and skips source collection. The original source
+clock, all 23 output bodies and later source-access stops remain intact.
+
+Actual downstream publisher 48887567253 consumes the recovered source. Its full
+644-member archive and 90 public count/native files verify, all 320 outputs
+literally replay offline with zero network requests, and actual phone/desktop
+readers accept all 51 jurisdiction vectors without runtime rejection. No website
+build, model refit or new geographic join occurs. The original failed run remains
+failed, not relabeled successful. [Recovery proofs and full source/runtime GitHub
+downloads](data/participation-access/20261211-collector-state-recovery-01/)
+preserve complete numerical data and every older download link.
+
 ## December 11: additional demographic sources, with all states retained
 
 The [complete state-source expansion](data/state-demographic-sources/20261211-01/)
