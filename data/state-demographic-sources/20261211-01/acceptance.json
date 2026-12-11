@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "archive": {
+    "bytes": 19537003,
+    "sha256": "a621957d604e55504588cd00805f64b388126d981502677375eebe4de363b956"
+  },
+  "members": 25,
+  "literal_extracted_replay": {
+    "passed": true,
+    "tests": 4,
+    "complete_outputs": 8,
+    "external_operations": 0
+  },
+  "correction": "Canonical source-ledger CSV column ordering only",
+  "all_numerical_values_unchanged": true,
+  "failed_unpublished_archive_preserved": true,
+  "independent_verification": {
+    "independent_AR_original_factual_count_checks": 30324,
+    "independent_SC_original_cell_checks": 10152,
+    "primary_AR_selector_imported": false,
+    "primary_SC_XML_reader_imported": false,
+    "status": "passed"
+  }
+}

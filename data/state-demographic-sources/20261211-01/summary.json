@@ -1,0 +1,229 @@
+{
+  "arkansas_frame_checks": 456,
+  "arkansas_group_rows": 1824,
+  "arkansas_state_checks": [
+    {
+      "area": "state",
+      "demographic_count": 499323,
+      "demographic_registration_partition": null,
+      "demographic_registration_total": null,
+      "dimension": "age",
+      "distinct_statewide_whole_registration": 1799136,
+      "unassigned_count_difference": 26727,
+      "whole_early_count": 526050,
+      "year": 2022
+    },
+    {
+      "area": "state",
+      "demographic_count": 498918,
+      "demographic_registration_partition": null,
+      "demographic_registration_total": null,
+      "dimension": "sex",
+      "distinct_statewide_whole_registration": 1799136,
+      "unassigned_count_difference": 27132,
+      "whole_early_count": 526050,
+      "year": 2022
+    },
+    {
+      "area": "state",
+      "demographic_count": 861859,
+      "demographic_registration_partition": null,
+      "demographic_registration_total": null,
+      "dimension": "age",
+      "distinct_statewide_whole_registration": 1828129,
+      "unassigned_count_difference": 15751,
+      "whole_early_count": 877610,
+      "year": 2024
+    },
+    {
+      "area": "state",
+      "demographic_count": 861377,
+      "demographic_registration_partition": null,
+      "demographic_registration_total": null,
+      "dimension": "sex",
+      "distinct_statewide_whole_registration": 1828129,
+      "unassigned_count_difference": 16233,
+      "whole_early_count": 877610,
+      "year": 2024
+    },
+    {
+      "area": "state",
+      "demographic_count": 612319,
+      "demographic_registration_partition": 1853981,
+      "demographic_registration_total": 1854135,
+      "dimension": "age",
+      "distinct_statewide_whole_registration": 1845417,
+      "unassigned_count_difference": 643,
+      "whole_early_count": 612962,
+      "year": 2026
+    },
+    {
+      "area": "state",
+      "demographic_count": 609930,
+      "demographic_registration_partition": 1844865,
+      "demographic_registration_total": 1854135,
+      "dimension": "sex",
+      "distinct_statewide_whole_registration": 1845417,
+      "unassigned_count_difference": 3032,
+      "whole_early_count": 612962,
+      "year": 2026
+    }
+  ],
+  "jurisdictions": 51,
+  "louisiana_group_rows": 11349,
+  "louisiana_new_precinct_group_rows": 11154,
+  "louisiana_original_checks": {
+    "group_rows": 11349,
+    "original_XML_count_percentage_checks": 34047,
+    "original_workbooks": 2,
+    "shared_primary_workbook_parser_imported": false,
+    "status": "passed"
+  },
+  "louisiana_statewide": [
+    {
+      "actual_precinct_polygon_join_added": false,
+      "candidate_choice_inferred": false,
+      "denominator_definition": "Native same-report post-election active and inactive registration stock; not an independently qualified legal eligibility denominator.",
+      "dimension": "native_registration_race",
+      "disposition": "same_report_descriptive_registered_stock_fraction",
+      "election_date": "2026-11-03",
+      "election_year": 2026,
+      "eligible_population_turnout_qualified": false,
+      "group_code": "white",
+      "group_label": "White",
+      "identity_row": 11,
+      "individual_nonvoting_identified": false,
+      "level": "state",
+      "native_column": "E",
+      "native_count_clock": null,
+      "native_group_crosswalk_to_CPS_or_Hispanic_ethnicity_qualified": false,
+      "native_id": "STATE",
+      "native_parent_id": null,
+      "native_printed_fraction_pct": "51.79",
+      "native_status": "Official",
+      "participants": 961891,
+      "participation_row": 12,
+      "percentage_row": 13,
+      "registered_stock": 1857434,
+      "sheet": "Sheet1",
+      "source_area": null,
+      "source_registered_fraction_pct": 51.7860123159154,
+      "source_sha256": "e3a4a4aaf7d41b54827729a953f70f5ad34678b854db37733312a05414a7bb34",
+      "source_unit": "Louisiana",
+      "source_url": "https://electionstatistics.sos.la.gov/Data/Post_Election_Statistics/statewide/2026_1103_sta.xlsx",
+      "state_code": "LA"
+    },
+    {
+      "actual_precinct_polygon_join_added": false,
+      "candidate_choice_inferred": false,
+      "denominator_definition": "Native same-report post-election active and inactive registration stock; not an independently qualified legal eligibility denominator.",
+      "dimension": "native_registration_race",
+      "disposition": "same_report_descriptive_registered_stock_fraction",
+      "election_date": "2026-11-03",
+      "election_year": 2026,
+      "eligible_population_turnout_qualified": false,
+      "group_code": "black",
+      "group_label": "Black",
+      "identity_row": 11,
+      "individual_nonvoting_identified": false,
+      "level": "state",
+      "native_column": "F",
+      "native_count_clock": null,
+      "native_group_crosswalk_to_CPS_or_Hispanic_ethnicity_qualified": false,
+      "native_id": "STATE",
+      "native_parent_id": null,
+      "native_printed_fraction_pct": "49.45",
+      "native_status": "Official",
+      "participants": 463358,
+      "participation_row": 12,
+      "percentage_row": 13,
+      "registered_stock": 936941,
+      "sheet": "Sheet1",
+      "source_area": null,
+      "source_registered_fraction_pct": 49.4543413085776,
+      "source_sha256": "e3a4a4aaf7d41b54827729a953f70f5ad34678b854db37733312a05414a7bb34",
+      "source_unit": "Louisiana",
+      "source_url": "https://electionstatistics.sos.la.gov/Data/Post_Election_Statistics/statewide/2026_1103_sta.xlsx",
+      "state_code": "LA"
+    },
+    {
+      "actual_precinct_polygon_join_added": false,
+      "candidate_choice_inferred": false,
+      "denominator_definition": "Native same-report post-election active and inactive registration stock; not an independently qualified legal eligibility denominator.",
+      "dimension": "native_registration_race",
+      "disposition": "same_report_descriptive_registered_stock_fraction",
+      "election_date": "2026-11-03",
+      "election_year": 2026,
+      "eligible_population_turnout_qualified": false,
+      "group_code": "other_race",
+      "group_label": "Other race",
+      "identity_row": 11,
+      "individual_nonvoting_identified": false,
+      "level": "state",
+      "native_column": "G",
+      "native_count_clock": null,
+      "native_group_crosswalk_to_CPS_or_Hispanic_ethnicity_qualified": false,
+      "native_id": "STATE",
+      "native_parent_id": null,
+      "native_printed_fraction_pct": "39.28",
+      "native_status": "Official",
+      "participants": 75275,
+      "participation_row": 12,
+      "percentage_row": 13,
+      "registered_stock": 191623,
+      "sheet": "Sheet1",
+      "source_area": null,
+      "source_registered_fraction_pct": 39.28286270437265,
+      "source_sha256": "e3a4a4aaf7d41b54827729a953f70f5ad34678b854db37733312a05414a7bb34",
+      "source_unit": "Louisiana",
+      "source_url": "https://electionstatistics.sos.la.gov/Data/Post_Election_Statistics/statewide/2026_1103_sta.xlsx",
+      "state_code": "LA"
+    }
+  ],
+  "models_reestimated": false,
+  "nationwide_measured_2026_group_turnout_qualified": false,
+  "new_eligible_population_rates_or_precinct_polygons_added": false,
+  "old_GitHub_downloads_retained": true,
+  "retained_model_rows": 1768,
+  "retained_model_scopes": 52,
+  "south_carolina_activity_queries": 10152,
+  "south_carolina_state_returned_ballots": [
+    {
+      "count": 44014,
+      "native_race": "ALL"
+    },
+    {
+      "count": 12092,
+      "native_race": "Black/AA"
+    },
+    {
+      "count": 30567,
+      "native_race": "White"
+    },
+    {
+      "count": 376,
+      "native_race": "Asian"
+    },
+    {
+      "count": 366,
+      "native_race": "Hispanic"
+    },
+    {
+      "count": 54,
+      "native_race": "Native American"
+    },
+    {
+      "count": 143,
+      "native_race": "Multiple"
+    },
+    {
+      "count": 163,
+      "native_race": "Other"
+    },
+    {
+      "count": 253,
+      "native_race": "Unknown"
+    }
+  ],
+  "target_year": 2026
+}

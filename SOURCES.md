@@ -1,5 +1,30 @@
 # Voter-participation source ledger
 
+## December 11: additional demographic sources, with all states retained
+
+The [complete state-source expansion](data/state-demographic-sources/20261211-01/)
+keeps every state and D.C., all 1,768 existing conditional 2026 group estimates,
+and the complete unchanged preceding study. All full numerical queries, used
+inputs, code, tests and offline replay remain downloadable on GitHub.
+
+Additional exports contain 11,349 Louisiana native race/registered-stock fractions
+(including 11,154 newly exposed precinct/group rows), 10,152 South Carolina
+race/area/scope absentee-activity queries, and 1,824 Arkansas state/county age/sex
+early-count observations for 2022, 2024 and 2026. Louisiana state/parish groups
+were already published; precinct export is the addition. SC applications/returns
+are not accepted votes or full turnout. Arkansas is a third-party source with
+explicit coverage/stock discrepancies; modeled ethnicity is excluded and current
+stocks are never reused as historical denominators. No new population-turnout
+qualification, precinct polygon join, model refit or website-default change occurs.
+
+The 51-jurisdiction ledger separates inspected/acquired/held evidence from search
+leads and missing qualification. Source denials remain stopped; neither a denial
+nor an inspected catalog establishes worldwide data absence. Fresh extracted
+offline replay passes four focused tests and reproduces all eight complete outputs
+byte-for-byte, with zero external operations. Original workbook checks retain all
+34,047 LA count/percentage comparisons and 10,152 independent SC cell comparisons;
+30,324 AR factual counts were independently compared with the acquired original.
+
 ## December 11: all-state precinct demographic and midterm validation
 
 The [complete nationwide precinct validation](data/precinct-demographic-validation/20261211-01/)

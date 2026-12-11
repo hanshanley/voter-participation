@@ -1,0 +1,347 @@
+{
+  "AK-statistics.html": {
+    "acquisition_time_utc": "2026-12-11T20:50:40.610818+00:00",
+    "error": "Source transport failed; no alternate route or empty replacement",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://www.elections.alaska.gov/research/statistics/"
+  },
+  "AR-county-reference.json": {
+    "acquisition_time_utc": "2026-12-11T21:10:59.396061+00:00",
+    "bytes": 61336,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "e7ed64b83989ca4071d335af0109b5767e5a6e913c4edba15ed6ca8b68a0c2da",
+      "http_etag": "\"ef98-65f620419405c\"",
+      "http_last_modified": "Tue, 03 Nov 2026 16:47:20 GMT",
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "e7ed64b83989ca4071d335af0109b5767e5a6e913c4edba15ed6ca8b68a0c2da",
+    "status": "acquired",
+    "url": "https://www.turnouttracker.com/cty.json"
+  },
+  "AR-early-vote-aggregate.json": {
+    "acquisition_time_utc": "2026-12-11T21:10:59.206132+00:00",
+    "bytes": 931087,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "f439b832ca4d0f2059849a6fbdb235195cd24d9c947daddf115e1c15196fcc0f",
+      "http_etag": "\"e350f-65f62041e978a\"",
+      "http_last_modified": "Tue, 03 Nov 2026 16:47:20 GMT",
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "f439b832ca4d0f2059849a6fbdb235195cd24d9c947daddf115e1c15196fcc0f",
+    "status": "acquired",
+    "url": "https://www.turnouttracker.com/ev.json"
+  },
+  "AR-turnout-tracker.html": {
+    "acquisition_time_utc": "2026-12-11T21:00:25.561728+00:00",
+    "bytes": 56219,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "2e84d0ee2615d926213738f8938ccfbac2e675db2fdd8e705d4b5275ece7e678",
+      "http_etag": "\"db9b-65f62041bb15b\"",
+      "http_last_modified": "Tue, 03 Nov 2026 16:47:20 GMT",
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "2e84d0ee2615d926213738f8938ccfbac2e675db2fdd8e705d4b5275ece7e678",
+    "status": "acquired",
+    "url": "https://www.turnouttracker.com/"
+  },
+  "CO-certified-release.html": {
+    "acquisition_time_utc": "2026-12-11T20:50:40.696808+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html"
+  },
+  "GA-turnout-hub.html": {
+    "acquisition_time_utc": "2026-12-11T20:47:33.735895+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://sos.ga.gov/turnout-data-hub"
+  },
+  "ID-data-dashboards.html": {
+    "acquisition_time_utc": "2026-12-11T21:00:24.595182+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://voteidaho.gov/data-and-dashboards/"
+  },
+  "KY-turnout-catalog.html": {
+    "acquisition_time_utc": "2026-12-11T21:07:58.191017+00:00",
+    "error": "Persisted source/product/host access hold",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://elect.ky.gov/Resources/Pages/Turnout.aspx"
+  },
+  "LA-post-election-turnout-lead.html": {
+    "acquisition_time_utc": "2026-12-11T20:47:33.870921+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://lailluminator.com/2026/11/25/louisiana-election-turnout/"
+  },
+  "MD-election-data-2026.html": {
+    "acquisition_time_utc": "2026-12-11T20:50:40.761452+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://elections.maryland.gov/elections/2026/election_data/index.html"
+  },
+  "NY-Flateau-about.html": {
+    "acquisition_time_utc": "2026-12-11T21:22:09.383661+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://flateau.elections.ny.gov/about"
+  },
+  "NY-Flateau.html": {
+    "acquisition_time_utc": "2026-12-11T21:22:09.337952+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://flateau.elections.ny.gov/"
+  },
+  "OR-voting-statistics.html": {
+    "acquisition_time_utc": "2026-12-11T21:00:25.232294+00:00",
+    "bytes": 136209,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "3ac6336718029a935159bcb55a2bda5569595081f1dd4e94985cb0ac4aa8b942",
+      "http_etag": null,
+      "http_last_modified": "Fri, 11 Dec 2026 21:00:24 GMT",
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "3ac6336718029a935159bcb55a2bda5569595081f1dd4e94985cb0ac4aa8b942",
+    "status": "acquired",
+    "url": "https://sos.oregon.gov/elections/Pages/electionsstatistics.aspx"
+  },
+  "RDH-data-scope.html": {
+    "acquisition_status": "original_acquired_receipt_serialization_recovered",
+    "bytes": 107455,
+    "error": "dict() got multiple values for keyword argument 'status'",
+    "error_type": "TypeError",
+    "first_attempt_observed_at_utc": "2026-12-11T20:47:33.971813+00:00",
+    "http_etag": null,
+    "http_last_modified": null,
+    "http_status": 200,
+    "no_new_request": true,
+    "receipt_recovered_at_utc": "2026-12-11T20:48:27.380993+00:00",
+    "sha256": "e5febfd4227c1904c004b480e07dafe0974177fd3931863f47729891859fee9f",
+    "status": "acquired",
+    "url": "https://redistrictingdatahub.org/data/about-our-data/"
+  },
+  "RDH-terms.html": {
+    "acquisition_time_utc": "2026-12-11T21:08:00.008683+00:00",
+    "bytes": 95854,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "617eb4bd24e5aa6bcbc38fe0007db34c094efc323dd1b5b7d54e63dece9d592c",
+      "http_etag": null,
+      "http_last_modified": null,
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "617eb4bd24e5aa6bcbc38fe0007db34c094efc323dd1b5b7d54e63dece9d592c",
+    "status": "acquired",
+    "url": "https://redistrictingdatahub.org/terms-and-conditions/"
+  },
+  "RDH-voter-file.html": {
+    "acquisition_time_utc": "2026-12-11T21:07:59.398857+00:00",
+    "bytes": 90493,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "ed375ac5e26f18ffa985566c398df14bd50e9cbf67bffa8f8de2742c68950a20",
+      "http_etag": null,
+      "http_last_modified": null,
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "ed375ac5e26f18ffa985566c398df14bd50e9cbf67bffa8f8de2742c68950a20",
+    "status": "acquired",
+    "url": "https://redistrictingdatahub.org/voter-file/"
+  },
+  "RI-declared-webmap.json": {
+    "acquisition_time_utc": "2026-12-11T21:22:09.593311+00:00",
+    "bytes": 20298,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "a25f0504a60e1e3db997199d819a44953472e81042a837e25d93799e95739cbb",
+      "http_etag": "\"19faf8e9d38\"",
+      "http_last_modified": null,
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "a25f0504a60e1e3db997199d819a44953472e81042a837e25d93799e95739cbb",
+    "status": "acquired",
+    "url": "https://www.arcgis.com/sharing/rest/content/items/b2d8bd859e9740dfb84dc166c05a1be4/data?f=json"
+  },
+  "RI-early-mail-application.json": {
+    "acquisition_time_utc": "2026-12-11T21:16:55.363570+00:00",
+    "bytes": 5642,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "f18a5d35d24532355f9799d976597b50ce05736161b9c458d84313a48259db79",
+      "http_etag": "\"19faf90ac90\"",
+      "http_last_modified": null,
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "f18a5d35d24532355f9799d976597b50ce05736161b9c458d84313a48259db79",
+    "status": "acquired",
+    "url": "https://www.arcgis.com/sharing/rest/content/items/ae2212ec857945e5990e2d0f5ce8b5ae/data?f=json"
+  },
+  "RI-registration-app.json": {
+    "acquisition_time_utc": "2026-12-11T21:11:30.583969+00:00",
+    "bytes": 1139,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "af26520cbabd8feecfaa6f0f3f01904125236a6d69c6e03c94ceec8515ec0791",
+      "http_etag": null,
+      "http_last_modified": null,
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "af26520cbabd8feecfaa6f0f3f01904125236a6d69c6e03c94ceec8515ec0791",
+    "status": "acquired",
+    "url": "https://www.arcgis.com/sharing/rest/content/items/ae2212ec857945e5990e2d0f5ce8b5ae?f=json"
+  },
+  "RI-site-page-1.json": {
+    "acquisition_time_utc": "2026-12-11T21:13:00.602533+00:00",
+    "error": "Source redirect left its registered public hosts",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://ridos.maps.arcgis.com/sharing/rest/content/items/603155f31e4240c1a217c1033f655167/data?f=json"
+  },
+  "RI-site-page-2.json": {
+    "acquisition_time_utc": "2026-12-11T21:13:00.667510+00:00",
+    "error": "Source redirect left its registered public hosts",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://ridos.maps.arcgis.com/sharing/rest/content/items/75dded9224f94ab5ac2f606633746520/data?f=json"
+  },
+  "RI-turnout-app.json": {
+    "acquisition_time_utc": "2026-12-11T21:11:30.527381+00:00",
+    "bytes": 1104,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "3102e2fab0a3c318b6abf1274440ebbcbcab57bfc9f397041ba46842434c13ba",
+      "http_etag": null,
+      "http_last_modified": null,
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "3102e2fab0a3c318b6abf1274440ebbcbcab57bfc9f397041ba46842434c13ba",
+    "status": "acquired",
+    "url": "https://www.arcgis.com/sharing/rest/content/items/b4d117df890e420e863654d047f1803b?f=json"
+  },
+  "RI-turnout-tracker.html": {
+    "acquisition_time_utc": "2026-12-11T21:07:58.401813+00:00",
+    "bytes": 36018,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "4d161f481fc1aba2d39ae87924b0da37271522df021e9583835bfa3371d14b45",
+      "http_etag": "W/\"8cb2-UpFJ18tu0KrNdEAzDCU2ATFr9h0\"",
+      "http_last_modified": null,
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "4d161f481fc1aba2d39ae87924b0da37271522df021e9583835bfa3371d14b45",
+    "status": "acquired",
+    "url": "https://ri-voter-turnout-tracker-ridos.hub.arcgis.com/"
+  },
+  "SC-2026-absentee-race.xlsx": {
+    "acquisition_time_utc": "2026-12-11T21:00:24.425208+00:00",
+    "bytes": 72561,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "0fcec6dfc74f363617d48d61c59a7305e0010b7896a1e46b920a7c441ac4e1c5",
+      "http_etag": "\"11b71-662017fd43170\"",
+      "http_last_modified": "Mon, 07 Dec 2026 01:53:59 GMT",
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "0fcec6dfc74f363617d48d61c59a7305e0010b7896a1e46b920a7c441ac4e1c5",
+    "status": "acquired",
+    "url": "https://scvotes.gov/wp-content/uploads/2026/11/2026-11-4-Absentee-Statistics-by-Race-for-Election.xlsx"
+  },
+  "SC-2026-participation-history.pdf": {
+    "acquisition_time_utc": "2026-12-11T21:00:24.524135+00:00",
+    "bytes": 94679,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "19576eaf8149fe8bbc157e28b8f21ea4f4839b3c44ea7aca8f87f8f3e38363bc",
+      "http_etag": "\"171d7-66201800c6428\"",
+      "http_last_modified": "Mon, 07 Dec 2026 01:54:03 GMT",
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "19576eaf8149fe8bbc157e28b8f21ea4f4839b3c44ea7aca8f87f8f3e38363bc",
+    "status": "acquired",
+    "url": "https://scvotes.gov/wp-content/uploads/2026/11/Voter-Participation-History-1998-2026.pdf"
+  },
+  "SC-participation.html": {
+    "acquisition_status": "original_acquired_receipt_serialization_recovered",
+    "bytes": 81995,
+    "error": "dict() got multiple values for keyword argument 'status'",
+    "error_type": "TypeError",
+    "first_attempt_observed_at_utc": "2026-12-11T20:47:33.677451+00:00",
+    "http_etag": null,
+    "http_last_modified": null,
+    "http_status": 200,
+    "no_new_request": true,
+    "receipt_recovered_at_utc": "2026-12-11T20:48:27.375441+00:00",
+    "sha256": "ae1e2e3fd44e8f4364e2954847758b63775c0e5aa14b4c5812bb9826df953a88",
+    "status": "acquired",
+    "url": "https://scvotes.gov/elections-statistics/voter-participation/"
+  },
+  "SC-voter-history-portal.html": {
+    "acquisition_time_utc": "2026-12-11T20:50:40.552481+00:00",
+    "bytes": 7004,
+    "http_status": 200,
+    "origin": "new_source_response",
+    "response_edition": {
+      "body_sha256": "fe54cbe1cc2f8113bb69ca37a14fd8b00bfb5d1877503b6964e85ba261fcfa99",
+      "http_etag": null,
+      "http_last_modified": null,
+      "qualification": "HTTP representation edition, not a native count-update clock"
+    },
+    "sha256": "fe54cbe1cc2f8113bb69ca37a14fd8b00bfb5d1877503b6964e85ba261fcfa99",
+    "status": "acquired",
+    "url": "https://vrems.scvotes.sc.gov/Statistics/VoterHistoryResults"
+  },
+  "TX-transparency-turnout.html": {
+    "acquisition_time_utc": "2026-12-11T21:00:25.295442+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://turnout.transparencyusa.org/2026-general/state/tx/"
+  },
+  "UT-interactive-data.html": {
+    "acquisition_time_utc": "2026-12-11T21:07:58.550003+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://vote.utah.gov/interactive-data-hub/"
+  },
+  "WA-general-2026.html": {
+    "acquisition_time_utc": "2026-12-11T20:47:33.804908+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://www.sos.wa.gov/elections/data-research/election-data-and-maps/election-results-and-voters-pamphlets/2026-general-election"
+  },
+  "WA-reports-data.html": {
+    "acquisition_time_utc": "2026-12-11T21:07:58.618227+00:00",
+    "error": "HTTP 403; original not replaced or retried",
+    "error_type": "IntakeError",
+    "status": "held",
+    "url": "https://www.sos.wa.gov/elections/data-research/election-data-and-maps/reports-data-and-statistics"
+  }
+}

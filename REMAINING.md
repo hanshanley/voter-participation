@@ -1,5 +1,25 @@
 # Remaining work: participation and election-transition estimates
 
+## December 11: all-state source expansion delivered, not universal measured turnout
+
+The [complete additional source packet](data/state-demographic-sources/20261211-01/)
+retains all 50 states, D.C. and every existing conditional 2026 group estimate.
+It adds Louisiana precinct-by-race registered-stock fractions, SC absentee-race
+activity and Arkansas age/sex early counts across 2022/2024/2026, with complete
+GitHub inputs, queries, code, tests and a byte-exact offline replay. These are
+source-specific additions, not measured group turnout for every state.
+
+Still needed: compatible full-election group participation and matched group
+registration/eligible-population denominators beyond supported native frames;
+current education/income/religion measurements; and qualified election-effective
+local geography before mapping new precinct results. SC returned ballots cannot
+be promoted to accepted votes. Arkansas's incomplete group coverage, differing
+stocks and absent historical group stocks remain explicit. LA native race is not
+a CPS race/Hispanic crosswalk or legal VEP population. No state model is spread
+over precinct polygons. The all-state ledger records scoped next-evidence needs
+without treating inspected-source gaps as global absence. Older full GitHub
+downloads, source stops, estimates and live defaults remain intact.
+
 ## December 11: national precinct probe completed; group accuracy is not universal
 
 The [all-state precinct validation](data/precinct-demographic-validation/20261211-01/)
