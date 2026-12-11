@@ -2462,6 +2462,60 @@ def test_complete_state_storage_preserves_legacy_unknown_zero_and_full_native_fa
         intake.unpack_state(envelope)
 
 
+def test_complete_product_data_is_losslessly_indexed_and_fits_the_same_guard(monkeypatch):
+    data = {"native_cells": [0, None, "literal source text"] * 1000, "source_clock": None}
+    entry = {"status": "reported", "data": data, "source": {"url": "https://official.test/report"}}
+    state = {"source_stops": copy.deepcopy(EMPTY_STOPS), "feeds": {"AL-source": copy.deepcopy(entry)},
+             "products": {"AL-source": copy.deepcopy(entry)}, "granular": {}}
+    original = copy.deepcopy(state)
+    compact = intake.compact_collector_state(state)
+    assert compact["feeds"]["AL-source"]["data"]["contract"] == intake.PRODUCT_ALIAS_CONTRACT
+    assert compact["products"]["AL-source"] == entry
+    assert state == original and intake.hydrate_collector_state(compact) == state
+    assert intake.compact_collector_state(compact) == compact
+    assert len(encoded(compact)) < len(encoded(state))
+    monkeypatch.setattr(intake, "MAX_STATE_BYTES", len(encoded(compact)))
+    assert intake.unpack_state(json.loads(intake.pack_state(state))) == compact
+    monkeypatch.setattr(intake, "MAX_STATE_BYTES", len(encoded(compact)) - 1)
+    with pytest.raises(ValueError, match="size guard"):
+        intake.pack_state(state)
+
+
+@pytest.mark.parametrize("mutation", ["pin", "target", "contract", "qualification", "extra", "missing", "nested"])
+def test_product_state_alias_refuses_corruption_and_missing_or_recursive_targets(mutation):
+    entry = {"data": {"cells": [0, None, "native"] * 100}}
+    state = intake.compact_collector_state({"source_stops": copy.deepcopy(EMPTY_STOPS),
+        "feeds": {"one": copy.deepcopy(entry)}, "products": {"one": copy.deepcopy(entry)}})
+    alias = state["feeds"]["one"]["data"]
+    if mutation == "pin":
+        alias["data_pin"]["sha256"] = "0" * 64
+    elif mutation == "target":
+        alias["product_key"] = "another"
+    elif mutation == "contract":
+        alias["contract"] = "unknown"
+    elif mutation == "qualification":
+        alias["qualification"] = "changed"
+    elif mutation == "extra":
+        alias["extra"] = True
+    elif mutation == "missing":
+        del state["products"]["one"]
+    else:
+        state["products"]["one"]["data"] = copy.deepcopy(alias)
+    for operation in (intake.compact_collector_state, intake.hydrate_collector_state, intake.pack_state):
+        with pytest.raises(ValueError):
+            operation(state)
+
+
+def test_product_alias_cannot_override_a_different_granular_source_frame():
+    entry = {"data": {"cells": [0, None, "native"] * 100}}
+    state = intake.compact_collector_state({"source_stops": copy.deepcopy(EMPTY_STOPS),
+        "feeds": {"one": copy.deepcopy(entry)}, "products": {"one": copy.deepcopy(entry)}})
+    state["granular"] = {"one": {"data": {"cells": [17]}}}
+    for operation in (intake.compact_collector_state, intake.hydrate_collector_state, intake.pack_state):
+        with pytest.raises(ValueError, match="granular full data"):
+            operation(state)
+
+
 def test_completed_collection_restores_without_transport_and_rejects_lost_stops(tmp_path, monkeypatch):
     from scripts import results_granular
 

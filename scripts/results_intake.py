@@ -126,6 +126,12 @@ GRANULAR_ALIAS_QUALIFICATION = (
     "Lossless duplicate indexed to the complete granular state entry.")
 GRANULAR_ALIAS_KEYS = {
     "contract", "granular_key", "data_pin", "qualification"}
+PRODUCT_ALIAS_CONTRACT = "participation.product_state_alias.v1"
+PRODUCT_ALIAS_QUALIFICATION = "Lossless duplicate indexed to the complete product state entry."
+SOURCE_ALIAS_SPECS = {
+    "granular": (GRANULAR_ALIAS_CONTRACT, "granular_key", GRANULAR_ALIAS_QUALIFICATION),
+    "products": (PRODUCT_ALIAS_CONTRACT, "product_key", PRODUCT_ALIAS_QUALIFICATION),
+}
 
 
 def _is_granular_alias_candidate(value):
@@ -149,12 +155,44 @@ def _validate_granular_alias(identity, alias, full_data):
         raise ValueError("Collector granular alias pin differs")
 
 
+def _source_alias_kind(value):
+    if not isinstance(value, dict):
+        return None
+    kinds = [section for section, (contract, key, _) in SOURCE_ALIAS_SPECS.items()
+             if value.get("contract") == contract or {key, "data_pin"} <= set(value)]
+    if len(kinds) > 1:
+        raise ValueError("Collector source alias target is ambiguous")
+    return kinds[0] if kinds else None
+
+
+def _source_alias_data(state, identity, alias, section):
+    contract, key, qualification = SOURCE_ALIAS_SPECS[section]
+    label = "Collector " + ("granular" if section == "granular" else "product")
+    targets = state.get(section, {})
+    if identity not in targets:
+        raise ValueError(label + " alias target is missing")
+    full_data = targets[identity].get("data")
+    if _source_alias_kind(full_data):
+        raise ValueError(label + " full data is an alias")
+    if full_data is None:
+        raise ValueError(label + " alias has no full data")
+    if (set(alias) != {"contract", key, "data_pin", "qualification"}
+            or alias.get("contract") != contract or alias.get(key) != identity
+            or alias.get("qualification") != qualification
+            or alias.get("data_pin") != pin(encoded(full_data))):
+        raise ValueError(label + " alias shape, target or pin differs")
+    return full_data
+
+
 def compact_collector_state(state):
     result = copy.deepcopy(state)
     granular = result.get("granular", {})
     feeds = result.get("feeds", {})
     for identity, entry in feeds.items():
         feed_data = entry.get("data")
+        kind = _source_alias_kind(feed_data)
+        if kind:
+            _source_alias_data(result, identity, feed_data, kind)
         if identity not in granular and _is_granular_alias_candidate(feed_data):
             raise ValueError("Collector granular alias target is missing")
     for identity, entry in granular.items():
@@ -169,6 +207,10 @@ def compact_collector_state(state):
                 raise ValueError("Collector granular alias has no full data")
             continue
         if feed_data != full_data:
+            if _source_alias_kind(feed_data) == "products":
+                if _source_alias_data(result, identity, feed_data, "products") != full_data:
+                    raise ValueError("Collector product alias differs from the granular full data")
+                continue
             _validate_granular_alias(identity, feed_data, full_data)
             continue
         full_data = copy.deepcopy(full_data)
@@ -180,6 +222,19 @@ def compact_collector_state(state):
             "data_pin": pin(encoded(full_data)),
             "qualification": GRANULAR_ALIAS_QUALIFICATION,
         }
+    for identity, entry in result.get("products", {}).items():
+        if identity not in feeds:
+            continue
+        full_data = entry.get("data")
+        if _source_alias_kind(full_data):
+            raise ValueError("Collector product full data is an alias")
+        feed_data = feeds[identity].get("data")
+        if full_data is None or feed_data != full_data:
+            continue
+        alias = {"contract": PRODUCT_ALIAS_CONTRACT, "product_key": identity,
+                 "data_pin": pin(encoded(full_data)), "qualification": PRODUCT_ALIAS_QUALIFICATION}
+        if len(encoded(alias)) < len(encoded(full_data)):
+            feeds[identity]["data"] = alias
     return result
 
 
@@ -188,6 +243,14 @@ def hydrate_collector_state(state):
     granular = result.get("granular", {})
     for identity, entry in result.get("feeds", {}).items():
         feed_data = entry.get("data")
+        kind = _source_alias_kind(feed_data)
+        if kind:
+            data = _source_alias_data(result, identity, feed_data, kind)
+            if (kind == "products" and identity in granular
+                    and granular[identity].get("data") not in (None, data)):
+                raise ValueError("Collector product alias differs from the granular full data")
+            entry["data"] = copy.deepcopy(data)
+            continue
         if identity not in granular:
             if _is_granular_alias_candidate(feed_data):
                 raise ValueError("Collector granular alias target is missing")
