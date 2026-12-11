@@ -5,6 +5,7 @@ from contextlib import contextmanager
 import copy
 from datetime import datetime
 import gzip
+import http.client
 import io
 import json
 import os
@@ -14,7 +15,9 @@ import socket
 import subprocess
 import sys
 import tempfile
+import time
 from urllib.parse import urlsplit
+import urllib.error
 import urllib.request
 import zipfile
 
@@ -1028,10 +1031,74 @@ def replay(package, output):
             "network_requests": len(attempts), "external_operations_blocked": True}
 
 
+READ_RETRY_DELAYS = (2, 5)
+
+
+def read_failure(error):
+    if isinstance(error, urllib.error.HTTPError):
+        return "HTTP " + str(error.code), 500 <= error.code < 600
+    if isinstance(error, subprocess.TimeoutExpired):
+        return "download timeout", True
+    if isinstance(error, (TimeoutError, ConnectionError, http.client.IncompleteRead)):
+        return "interrupted download", True
+    raw = error.stderr if isinstance(error, subprocess.CalledProcessError) else str(error)
+    message = raw.decode("utf-8", errors="replace") if isinstance(raw, bytes) else raw or ""
+    statuses = [int(code) for code in re.findall(r"\bHTTP\s+(\d{3})\b", message, re.I)]
+    if statuses:
+        denied = next((code for code in statuses if 400 <= code < 500), None)
+        code = denied or statuses[-1]
+        return "HTTP " + str(code), denied is None and 500 <= code < 600
+    if any(text in message.lower() for text in ("certificate verify failed", "certificate verification failed", "x509:", "unknown authority")):
+        return "TLS certificate verification failed", False
+    transient = bool(re.search(r"\beof\b", message, re.I)) or any(text in message.lower() for text in (
+        "unexpected eof", "connection reset", "connection timed out", "i/o timeout",
+        "tls handshake timeout", "temporary failure in name resolution",
+        "could not resolve host", "no such host", "remote end closed connection",
+        "connection was closed", "context deadline exceeded", "timeout exceeded",
+        "connection refused", "error reading response", "http2: stream closed"))
+    return ("interrupted download" if transient else "unclassified read failure"), transient
+
+
+def retry_read(operation):
+    for attempt in range(len(READ_RETRY_DELAYS) + 1):
+        try:
+            return operation()
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired,
+                urllib.error.URLError, TimeoutError, ConnectionError,
+                http.client.IncompleteRead) as error:
+            error.read_attempts = attempt + 1
+            if not read_failure(error)[1] or attempt == len(READ_RETRY_DELAYS):
+                raise
+            time.sleep(READ_RETRY_DELAYS[attempt])
+
+
 def gh(*arguments, body=None, check=True):
-    result = subprocess.run(["gh", *arguments], input=body, stdout=subprocess.PIPE,
-                            stderr=subprocess.PIPE, check=check)
-    return result.stdout
+    read_only = (arguments and arguments[0] == "api" and body is None
+                 and not any(arg in ("--method", "-X", "--input", "--field", "--raw-field", "-f", "-F")
+                             or arg.startswith(("--method=", "--input=", "--field=", "--raw-field=", "-X", "-f", "-F"))
+                             for arg in arguments[1:]))
+    if not read_only:
+        result = subprocess.run(["gh", *arguments], input=body, stdout=subprocess.PIPE,
+                                stderr=subprocess.PIPE, check=check)
+        return result.stdout
+
+    def download():
+        result = subprocess.run(["gh", *arguments], stdout=subprocess.PIPE,
+                                stderr=subprocess.PIPE, check=False, timeout=180)
+        if result.returncode:
+            error = subprocess.CalledProcessError(result.returncode, result.args,
+                                                  output=result.stdout, stderr=result.stderr)
+            if not check and read_failure(error)[0] == "HTTP 404":
+                return result.stdout
+            raise error
+        return result.stdout
+
+    try:
+        return retry_read(download)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
+        reason = read_failure(error)[0]
+        raise RuntimeError("GitHub read failed after " + str(error.read_attempts)
+                           + " attempt(s): " + reason + "; active runtime retained") from error
 
 
 def complete_release(repository, version, path, journal, checkpoint=lambda: None):
@@ -1075,8 +1142,10 @@ def complete_release(repository, version, path, journal, checkpoint=lambda: None
         raise ValueError("Automatic archive is not server-immutable; active website data retained")
     url = f"https://github.com/{repository}/releases/download/{tag}/complete-analysis.zip"
     # No authentication is supplied for this final public full-body verification.
-    with urllib.request.urlopen(url, timeout=180) as response:
-        public = response.read(expected["bytes"] + 1)
+    def anonymous_download():
+        with urllib.request.urlopen(url, timeout=180) as response:
+            return response.read(expected["bytes"] + 1)
+    public = retry_read(anonymous_download)
     if pin(public) != expected:
         raise ValueError("Anonymous complete archive verification failed")
     return {"url": url, **expected, "media_type": "application/zip",

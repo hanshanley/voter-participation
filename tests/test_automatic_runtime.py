@@ -1001,3 +1001,145 @@ def test_unqualified_extracted_replay_never_creates_a_release_or_promotes_data(p
     with pytest.raises(ValueError, match="extracted replay"):
         runtime.run("not-used", work)
     assert publisher.releases == publisher.promotions == 0
+
+
+def test_github_archive_read_retries_transport_and_discards_partial_bodies(monkeypatch):
+    calls, sleeps = [], []
+    failures = [b"gh: temporary upstream failure (HTTP 502)", b"unexpected EOF"]
+
+    def invoke(args, **kwargs):
+        calls.append((args, kwargs))
+        if len(calls) <= len(failures):
+            return subprocess.CompletedProcess(args, 1, b"partial", failures[len(calls) - 1])
+        return subprocess.CompletedProcess(args, 0, b"complete archive", b"")
+    monkeypatch.setattr(runtime.subprocess, "run", invoke)
+    monkeypatch.setattr(runtime.time, "sleep", sleeps.append)
+    assert runtime.gh("api", "repos/owner/repo/releases/assets/7", "-H", "Accept: application/octet-stream") == b"complete archive"
+    assert len(calls) == 3 and sleeps == [2, 5]
+    assert all(kwargs["timeout"] == 180 for _, kwargs in calls)
+
+
+@pytest.mark.parametrize("message", [
+    b"HTTP 401", b"unexpected EOF (HTTP 403)", b"HTTP 404", b"HTTP 429", b"unknown failure",
+    b"x509: certificate verification failed; EOF",
+])
+def test_github_read_denials_and_unclassified_failures_are_not_retried(monkeypatch, message):
+    calls, sleeps = [], []
+
+    def invoke(args, **kwargs):
+        calls.append(args)
+        return subprocess.CompletedProcess(args, 1, b"", message)
+    monkeypatch.setattr(runtime.subprocess, "run", invoke)
+    monkeypatch.setattr(runtime.time, "sleep", sleeps.append)
+    with pytest.raises(RuntimeError, match="GitHub read failed after 1 attempt"):
+        runtime.gh("api", "repos/owner/repo/releases/assets/7")
+    assert len(calls) == 1 and sleeps == []
+
+
+def test_github_absent_tag_remains_absent_but_exhausted_read_is_not_fake_absence(monkeypatch):
+    calls, sleeps = [], []
+    message = [b"gh: not found (HTTP 404)"]
+
+    def invoke(args, **kwargs):
+        calls.append(args)
+        return subprocess.CompletedProcess(args, 1, b'{"message":"Not Found"}', message[0])
+    monkeypatch.setattr(runtime.subprocess, "run", invoke)
+    monkeypatch.setattr(runtime.time, "sleep", sleeps.append)
+    assert json.loads(runtime.gh("api", "repos/owner/repo/releases/tags/version", check=False))["message"] == "Not Found"
+    message[0] = b"gh: service unavailable (HTTP 503)"
+    with pytest.raises(RuntimeError, match="after 3 attempt.*HTTP 503"):
+        runtime.gh("api", "repos/owner/repo/releases/tags/version", check=False)
+    assert len(calls) == 4 and sleeps == [2, 5]
+
+
+def test_github_read_timeout_recovers_without_retrying_writes(monkeypatch):
+    calls, sleeps = [], []
+
+    def invoke(args, **kwargs):
+        calls.append(args)
+        if len(calls) == 1:
+            raise subprocess.TimeoutExpired(args, 180)
+        if "POST" in args:
+            raise subprocess.CalledProcessError(1, args, stderr=b"HTTP 503")
+        return subprocess.CompletedProcess(args, 0, b"complete", b"")
+    monkeypatch.setattr(runtime.subprocess, "run", invoke)
+    monkeypatch.setattr(runtime.time, "sleep", sleeps.append)
+    assert runtime.gh("api", "repos/owner/repo/releases/7") == b"complete"
+    with pytest.raises(subprocess.CalledProcessError):
+        runtime.gh("api", "--method", "POST", "repos/owner/repo/releases", body=b"{}")
+    assert len(calls) == 3 and sleeps == [2]
+
+
+def test_github_read_bare_eof_is_transient_but_diagnostic_does_not_expose_signed_url(monkeypatch):
+    calls = []
+
+    def invoke(args, **kwargs):
+        calls.append(args)
+        return subprocess.CompletedProcess(args, 1, b"partial", b'Get "https://release-assets.test/file?secret=private": EOF')
+    monkeypatch.setattr(runtime.subprocess, "run", invoke)
+    monkeypatch.setattr(runtime.time, "sleep", lambda _: None)
+    with pytest.raises(RuntimeError, match="after 3 attempt.*interrupted download") as error:
+        runtime.gh("api", "repos/owner/repo/releases/assets/7")
+    assert "secret" not in str(error.value) and "private" not in str(error.value)
+    assert len(calls) == 3
+
+
+@pytest.mark.parametrize("failed_side", ["authenticated", "public"])
+def test_changed_archive_bytes_never_retry_or_bypass_verification(monkeypatch, tmp_path, failed_side):
+    body = b"complete archive"
+    path = tmp_path / "complete-analysis.zip"
+    path.write_bytes(body)
+    release = {"id": 7, "draft": True, "immutable": False,
+               "assets": [{"id": 8, "name": "complete-analysis.zip", "size": len(body)}]}
+    writes, reads, sleeps = [], [], []
+
+    def github(*args, **kwargs):
+        if "PATCH" in args:
+            writes.append(args)
+            release.update(draft=False, immutable=True)
+        if "releases/assets/8" in args[1]:
+            return b"changed" if failed_side == "authenticated" else body
+        return encoded(release)
+
+    def public(url, **kwargs):
+        reads.append(url)
+        return io.BytesIO(b"changed")
+    monkeypatch.setattr(runtime, "gh", github)
+    monkeypatch.setattr(runtime.urllib.request, "urlopen", public)
+    monkeypatch.setattr(runtime.time, "sleep", sleeps.append)
+    with pytest.raises(ValueError, match="archive.*match|archive verification"):
+        runtime.complete_release("owner/repo", "a" * 64, path, {"release_id": 7})
+    assert len(writes) == (failed_side == "public")
+    assert len(reads) == (failed_side == "public")
+    assert sleeps == []
+
+
+def test_public_archive_transport_recovers_without_reupload_or_duplicate_publish(monkeypatch, tmp_path):
+    body = b"complete archive"
+    path = tmp_path / "complete-analysis.zip"
+    path.write_bytes(body)
+    release = {"id": 7, "draft": True, "immutable": False,
+               "assets": [{"id": 8, "name": "complete-analysis.zip", "size": len(body)}]}
+    operations, reads, sleeps = [], [], []
+
+    def github(*args, **kwargs):
+        operations.append(args)
+        assert args[0] == "api"
+        if "PATCH" in args:
+            release.update(draft=False, immutable=True)
+        if "releases/assets/8" in args[1]:
+            return body
+        return encoded(release)
+
+    def public(url, **kwargs):
+        reads.append(url)
+        if len(reads) == 1:
+            raise runtime.urllib.error.HTTPError(url, 503, "temporary", {}, None)
+        return io.BytesIO(body)
+    monkeypatch.setattr(runtime, "gh", github)
+    monkeypatch.setattr(runtime.urllib.request, "urlopen", public)
+    monkeypatch.setattr(runtime.time, "sleep", sleeps.append)
+    result = runtime.complete_release("owner/repo", "a" * 64, path, {"release_id": 7})
+    assert result["sha256"] == pin(body)["sha256"]
+    assert len(reads) == 2 and reads[0] == reads[1] and sleeps == [2]
+    assert sum("PATCH" in operation for operation in operations) == 1
