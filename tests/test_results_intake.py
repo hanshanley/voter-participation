@@ -2481,6 +2481,55 @@ def test_complete_product_data_is_losslessly_indexed_and_fits_the_same_guard(mon
         intake.pack_state(state)
 
 
+def test_shared_feed_product_entry_keeps_full_target_and_original_unchanged():
+    entry = {"status": "reported", "data": {"cells": [0, None, "native"] * 100},
+             "source": {"url": "https://example.test/2026-general.csv"}}
+    state = {"source_stops": copy.deepcopy(EMPTY_STOPS),
+             "feeds": {"one": entry}, "products": {"one": entry}}
+    original = copy.deepcopy(state)
+    compact = intake.compact_collector_state(state)
+    assert compact["products"]["one"] == entry
+    assert compact["feeds"]["one"]["data"]["contract"] == intake.PRODUCT_ALIAS_CONTRACT
+    assert state == original
+    assert intake.hydrate_collector_state(compact) == original
+    assert intake.compact_collector_state(compact) == compact
+    assert intake.unpack_state(json.loads(intake.pack_state(compact))) == compact
+
+
+def test_discovered_product_publishes_and_survives_the_next_collection(tmp_path, monkeypatch):
+    registry = fixture(tmp_path)
+    config = intake.read(registry)
+    directory = "https://example.test/elections"
+    product = "https://example.test/2026-general-turnout.csv"
+    config["jurisdictions"]["CA"] = {"url": directory, "status": "directory_link_unverified"}
+    intake.write(registry, config)
+    bodies = {directory: ('<a href="' + product + '">2026 General turnout CSV</a>').encode(),
+              product: b"area,count\n" + b"Whole,7\n" * 100}
+
+    def acquire(self, url):
+        self.guard(url)
+        if url not in bodies:
+            raise IntakeError("source_unavailable", "Fixture transport unavailable")
+        body = bodies[url]
+        return body, {"origin": "new_source_response", **pin(body)}
+
+    monkeypatch.setattr(intake.Collector, "acquire", acquire)
+    first = tmp_path / "first"
+    first_report = intake.collect(registry, first, now=NOW)
+    stored = intake.read(first / "state.json")
+    identity, = stored["products"]
+    assert stored["feeds"][identity]["data"]["contract"] == intake.PRODUCT_ALIAS_CONTRACT
+    assert "tables" in stored["products"][identity]["data"]
+    packed = json.loads(intake.pack_state(stored))
+    second = tmp_path / "second"
+    second_report = intake.collect(registry, second, previous=intake.unpack_state(packed),
+                                   now=NOW + timedelta(hours=1))
+    assert first_report["version"] == second_report["version"]
+    assert intake.pack_state(intake.read(second / "state.json")) == intake.pack_state(stored)
+    for name in ("declared-numerical-queries.json.gz", "snapshot.json.gz"):
+        assert (first / name).read_bytes() == (second / name).read_bytes()
+
+
 @pytest.mark.parametrize("mutation", ["pin", "target", "contract", "qualification", "extra", "missing", "nested"])
 def test_product_state_alias_refuses_corruption_and_missing_or_recursive_targets(mutation):
     entry = {"data": {"cells": [0, None, "native"] * 100}}

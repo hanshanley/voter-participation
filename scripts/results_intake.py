@@ -234,6 +234,8 @@ def compact_collector_state(state):
         alias = {"contract": PRODUCT_ALIAS_CONTRACT, "product_key": identity,
                  "data_pin": pin(encoded(full_data)), "qualification": PRODUCT_ALIAS_QUALIFICATION}
         if len(encoded(alias)) < len(encoded(full_data)):
+            # Fresh collection can share this entry with the product target.
+            feeds[identity] = copy.deepcopy(feeds[identity])
             feeds[identity]["data"] = alias
     return result
 
