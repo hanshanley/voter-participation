@@ -19,6 +19,11 @@ CANDIDATES=('national','temporal-100-h4','temporal-500-h4','temporal-2000-h4',
             'temporal-100-hinf','temporal-500-hinf','temporal-2000-hinf')
 METHODS=CANDIDATES+('latest-local','latest-pooled500')
 DIMENSIONS=('age','race','sex','education','income','religion')
+# The 2026 ballots are UF counts, so the default population frame is UF's 2026 eligible population.
+FRAMES=('UF2026-state-VEP','CPS2024-civilian-citizen-legacy')
+SUPPORTED_N=100
+LIMITED_N=30
+ITEM_NONRESPONSE_GROUPS={('religion','Religion not supplied')}
 
 
 def encoded(value):return (json.dumps(value,indent=2,sort_keys=True,allow_nan=False)+'\n').encode()
@@ -39,6 +44,28 @@ def read_original(path):
         row['year']=int(row['year'])
         for key in NUMBERS:row[key]=int(row[key]) if key.endswith('_n') or key=='n' else float(row[key])
     return rows,benchmarks
+
+
+def population_frames(path,model,benchmarks,frame=FRAMES[0]):
+    if frame not in FRAMES:raise ValueError('Unknown2026population frame')
+    if frame==FRAMES[1]:return {s:model.index['CPS',2024,s,'overall','All']['weight'] for s in model.states}
+    with zipfile.ZipFile(Path(path)) as archive:uf=json.loads(archive.read('inputs/UF-original-qualified-frame.json'))
+    native={r['state_code']:r for r in uf['rows'] if r['state_code']!='US'}
+    if set(native)!=set(model.states) or any(native[s]['year']!=2026 for s in native):
+        raise ValueError('Incomplete2026eligible-population frame')
+    if any(native[s]['ballots']!=benchmarks[s] for s in model.states):
+        raise ValueError('Eligible-population frame and ballot benchmark come from different sources')
+    frames={s:float(native[s]['vep']) for s in model.states}
+    if any(not math.isfinite(v) or v<=benchmarks[s] for s,v in frames.items()):raise ValueError('Invalid2026eligible population')
+    return frames
+
+
+def evidence_tier(dimension,group,reference_cases,prior_anchor_cases):
+    if (dimension,group) in ITEM_NONRESPONSE_GROUPS:return 'item_nonresponse_not_population_group'
+    support=min(reference_cases,prior_anchor_cases)
+    if support>=SUPPORTED_N:return 'historically_scored_support'
+    if support>=LIMITED_N:return 'limited_state_evidence'
+    return 'insufficient_state_evidence_national_pattern'
 
 
 def source(dimension):return 'CES-common' if dimension=='religion' else 'CPS'
@@ -203,12 +230,12 @@ def select(metrics):
     return output,decisions
 
 
-def current_scenarios(model,selected,benchmarks):
+def current_scenarios(model,selected,benchmarks,frames):
     rows=[]
     for dimension in DIMENSIONS:
         groups=model.groups[dimension]
         for state in model.states:
-            total=model.index['CPS',2024,state,'overall','All']['weight']
+            total=frames[state]
             def case(name,method=None,reference=2024,anchor=None,contrast=1.,pseudo=25,popfactor=1.,ballotfactor=1.,rule=0,target_group=None):
                 method=method or selected[dimension]
                 shares,reference_borrowing=model.shares(reference,state,dimension,pseudo)
@@ -268,7 +295,7 @@ def current_scenarios(model,selected,benchmarks):
     return rows+national
 
 
-def envelopes(scenarios,model,benchmarks):
+def envelopes(scenarios,model,benchmarks,frames,frame=FRAMES[0]):
     grouped=defaultdict(list)
     for row in scenarios:grouped[row['state'],row['dimension'],row['group']].append(row)
     result=[]
@@ -278,16 +305,24 @@ def envelopes(scenarios,model,benchmarks):
         population=center['assumed_group_population']
         if state=='US':
             state_rows=[r for r in scenarios if r['state']!='US' and r['dimension']==dimension and r['group']==group and r['case']=='selected-reference']
-            lower=sum(max(0,benchmarks[r['state']]-(model.index['CPS',2024,r['state'],'overall','All']['weight']-r['assumed_group_population'])) for r in state_rows)
+            lower=sum(max(0,benchmarks[r['state']]-(frames[r['state']]-r['assumed_group_population'])) for r in state_rows)
             upper=sum(min(benchmarks[r['state']],r['assumed_group_population']) for r in state_rows)
+            frame_total=sum(frames.values())
         else:
-            whole=model.index['CPS',2024,state,'overall','All']['weight']
-            lower=max(0,benchmarks[state]-(whole-population));upper=min(benchmarks[state],population)
+            frame_total=frames[state]
+            lower=max(0,benchmarks[state]-(frame_total-population));upper=min(benchmarks[state],population)
+        tier=evidence_tier(dimension,group,center['reference_cases'],center['prior_anchor_cases'])
+        reported=tier in ('historically_scored_support','limited_state_evidence') and center['conditional_pct'] is not None
         result.append(dict(center,expanded_stress_min_pct=min(feasible),expanded_stress_max_pct=max(feasible),
                            exact_conditional_feasible_low_pct=100*lower/population,
                            exact_conditional_feasible_high_pct=100*upper/population,
                            assumption_range_is_confidence_interval=False,
-                           reference_status='modeled_national_borrowing_for_sample_zero' if center['reference_sample_zero'] else 'observed_source_composition_with_modeled_borrowing'))
+                           reference_status='modeled_national_borrowing_for_sample_zero' if center['reference_sample_zero'] else 'observed_source_composition_with_modeled_borrowing',
+                           population_frame=frame,population_frame_total=frame_total,
+                           evidence_support_cases=min(center['reference_cases'],center['prior_anchor_cases']),
+                           evidence_tier=tier,
+                           reported_state_estimate_pct=center['conditional_pct'] if reported else None,
+                           reported_estimate_withheld_not_zero=not reported))
     return result
 
 
@@ -312,15 +347,21 @@ def improvement_decisions(predictions,selected):
     return result
 
 
-def build(original,output):
+def build(original,output,frame=FRAMES[0]):
     cells,benchmarks=read_original(original);model=Model(cells)
+    frames=population_frames(original,model,benchmarks,frame)
     predictions=backtests(model);metrics=score(predictions);selected,decisions=select(metrics)
-    scenarios=current_scenarios(model,selected,benchmarks);points=envelopes(scenarios,model,benchmarks)
+    scenarios=current_scenarios(model,selected,benchmarks,frames);points=envelopes(scenarios,model,benchmarks,frames,frame)
     improvements=improvement_decisions(predictions,selected)
     if len(points)!=1768 or len({(r['state'],r['dimension'],r['group']) for r in points})!=1768:raise ValueError('Incomplete country/state/group product')
+    tiers=defaultdict(int)
+    for row in points:tiers[('US' if row['state']=='US' else 'state')+':'+row['evidence_tier']]+=1
     summary=dict(selected_methods=selected,all_states_and_DC=51,national_and_state_scopes=52,qualified_source_groups=34,
                  complete_selected_rows=len(points),modeled_sample_zero_state_rows=sum(r['reference_sample_zero'] for r in points if r['state']!='US'),
                  backtest_rows=len(predictions),score_rows=len(metrics),scenario_rows=len(scenarios),
+                 population_frame=frame,population_frame_total=sum(frames.values()),ballots=sum(benchmarks[s] for s in model.states),
+                 evidence_tiers=dict(sorted(tiers.items())),supported_case_threshold=SUPPORTED_N,limited_case_threshold=LIMITED_N,
+                 reported_state_rows=sum(r['reported_state_estimate_pct'] is not None for r in points if r['state']!='US'),
                  country_requires_all51states=True,all2024outcomes_already_seen=True,measured_population_turnout_qualified=False,
                  comparisons2024=[r for r in metrics if r['target_year']==2024 and r['screen']==100 and r['composition']=='lagged-reference25'
                                   and r['method'] in {selected[r['dimension']],'national','latest-pooled500'}])
@@ -335,5 +376,6 @@ def build(original,output):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--original',type=Path,required=True);parser.add_argument('--output',type=Path,required=True)
-    args=parser.parse_args();summary=build(args.original,args.output)
+    parser.add_argument('--frame',choices=FRAMES,default=FRAMES[0])
+    args=parser.parse_args();summary=build(args.original,args.output,args.frame)
     print(json.dumps({k:v for k,v in summary.items() if k!='comparisons2024'}))

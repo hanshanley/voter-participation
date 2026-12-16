@@ -1,5 +1,20 @@
 # Complete analysis downloads
 
+## 2026 corrected group participation (current)
+
+[Complete corrected release](../data/participation2026-corrected/20261216-01/)
+supersedes the December 10 point estimates without replacing them. Rates are now
+calibrated to UF 2026 ballots and divided by UF's own 2026 eligible population
+for each state (249,372,732 people), not the smaller 2024 CPS civilian-citizen
+frame (236,138,219). Country rates fall about 2.5-3 points, e.g. ages 18-24
+from 27.8% to 25.4%. Each row also has an evidence tier: state values with
+fewer than 30 cases, and CES religion nonresponse, are withheld rather than
+reported, while their modeled values stay in the full query. The 28,895,078-byte
+complete ZIP (SHA256 `58dfdcf8fc91d0b7a77db023812104514c9d1bd838aa62f8db3c2b44a3d87758`)
+contains pinned inputs, code, tests and all results; `python3.12 reproduce.py`
+rebuilds everything offline and proves the old frame still reproduces the
+previous release exactly.
+
 ## 2026 population references and survival diagnostics
 
 [Complete reference-comparison release](https://github.com/hanshanley/voter-participation/releases/tag/participation2026-population-20261210).

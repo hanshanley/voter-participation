@@ -1,5 +1,16 @@
 # Remaining work: participation and election-transition estimates
 
+## December 16: 2026 group denominator and evidence tiers corrected
+
+The [corrected 2026 release](data/participation2026-corrected/20261216-01/)
+fixes a numerator/denominator mismatch: rates calibrated to UF 2026 ballots
+had been divided by a 2024 CPS civilian-citizen population, inflating rates
+everywhere except Arkansas. They now use UF's own 2026 eligible population. 502 state rows with
+fewer than 30 cases and 51 religion-nonresponse rows are withheld, not reported.
+Still needed: observed 2026 group eligibility shares, more state survey cases
+for small groups, and confirmatory validation, since all historical targets
+were already seen. The core estimate tests are not yet part of CI.
+
 ## December 11: collector size failure recovered; scientific gaps stay separate
 
 The [collector state recovery](data/participation-access/20261211-collector-state-recovery-01/)

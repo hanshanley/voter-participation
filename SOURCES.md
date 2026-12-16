@@ -1,5 +1,14 @@
 # Voter-participation source ledger
 
+## December 16: corrected 2026 group frame uses already-pinned sources
+
+The [corrected 2026 release](data/participation2026-corrected/20261216-01/)
+acquires no new source. Its eligible-population frame is the UF 2026 file
+already pinned in the original repair packet (SHA256 `6a81e6a4…`), the same
+file that supplies the ballot benchmarks; the packager refuses a frame whose
+ballots differ. Its cross-check is the pinned population-reference alternative
+file (SHA256 `b6143ad6…`).
+
 ## December 11: collector publication storage repaired and recovered end-to-end
 
 Collection 48875546549 succeeded but publication exceeded the 400,000,000-byte

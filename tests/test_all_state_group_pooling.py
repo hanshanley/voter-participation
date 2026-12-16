@@ -66,5 +66,42 @@ class AllStateGroupPoolingTests(unittest.TestCase):
                 and r['composition']=='target-supplied' and r['method']=='latest-local']
         self.assertAlmostEqual(sum(r['predicted_pct'] for r in result),160,places=8)
 
+    def frame_archive(self,directory,ballots=40):
+        import json,zipfile
+        from pathlib import Path
+        path=Path(directory)/'original.zip'
+        rows=[dict(state_code='AL',year=2026,vep=200.,ballots=ballots),dict(state_code='US',year=2026,vep=210.,ballots=ballots)]
+        with zipfile.ZipFile(path,'w') as archive:archive.writestr('inputs/UF-original-qualified-frame.json',json.dumps(dict(rows=rows)))
+        return path
+
+    def test_2026_frame_is_the_same_source_as_the_ballot_benchmark(self):
+        import tempfile
+        from scripts.all_state_group_pooling import FRAMES,population_frames
+        model=Model([cell(2024,'AL','overall','All',100,60)])
+        with tempfile.TemporaryDirectory() as directory:
+            self.assertEqual(population_frames(self.frame_archive(directory),model,{'AL':40}),{'AL':200.})
+            self.assertEqual(population_frames(self.frame_archive(directory),model,{'AL':40},FRAMES[1]),{'AL':100})
+            with self.assertRaises(ValueError):population_frames(self.frame_archive(directory,ballots=41),model,{'AL':40})
+            with self.assertRaises(ValueError):population_frames(self.frame_archive(directory),model,{'AL':40},'unknown')
+
+    def test_thin_and_nonresponse_rows_keep_modeled_values_but_are_not_reported(self):
+        from scripts.all_state_group_pooling import envelopes,evidence_tier
+        self.assertEqual(evidence_tier('age','a',100,250),'historically_scored_support')
+        self.assertEqual(evidence_tier('age','a',250,30),'limited_state_evidence')
+        self.assertEqual(evidence_tier('age','a',29,250),'insufficient_state_evidence_national_pattern')
+        self.assertEqual(evidence_tier('religion','Religion not supplied',9999,9999),'item_nonresponse_not_population_group')
+        def row(group,cases,pct):
+            return dict(state='AL',dimension='religion',group=group,case='selected-reference',reference_cases=cases,
+                        prior_anchor_cases=cases,reference_sample_zero=cases==0,assumed_group_population=50.,conditional_pct=pct)
+        rows=envelopes([row('a',150,30.),row('b',5,50.),row('Religion not supplied',150,40.)],None,{'AL':60},{'AL':200.})
+        reported={r['group']:r['reported_state_estimate_pct'] for r in rows}
+        self.assertEqual(reported,{'a':30.,'b':None,'Religion not supplied':None})
+        self.assertEqual({r['group']:r['conditional_pct'] for r in rows},{'a':30.,'b':50.,'Religion not supplied':40.})
+        self.assertTrue(all(r['population_frame_total']==200. for r in rows))
+        self.assertEqual(rows[0]['exact_conditional_feasible_low_pct'],0)
+        self.assertEqual(rows[0]['exact_conditional_feasible_high_pct'],100)
+        tight=envelopes([row('a',150,90.)],None,{'AL':190},{'AL':200.})[0]
+        self.assertEqual(tight['exact_conditional_feasible_low_pct'],80)
+
 
 if __name__=='__main__':unittest.main()

@@ -24,6 +24,12 @@ Adult residents, adult citizens, active registrants and all registrants are
 different frames. CPS voting/registration marginal ratios do not establish an
 individual registered-voter joint or administrative registered-voter turnout.
 
+When modeled group rates are calibrated to official ballots, the population
+must come from the same source and universe as those ballots. Current 2026
+group estimates use UF's 2026 eligible population with UF's 2026 ballots.
+State group values supported by fewer than 30 survey cases, and survey
+nonresponse categories, are kept in the complete query but not reported.
+
 ## 2. Estimate group rates with the source's weights
 
 For a group `g`, participation class `v`, and source weight `w`:

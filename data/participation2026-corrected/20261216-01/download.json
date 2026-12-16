@@ -1,0 +1,26 @@
+{
+  "README.txt": {
+    "bytes": 3378,
+    "sha256": "a30bea768e989352885328646d23035e2df6909221653d29b0eee81930195895"
+  },
+  "complete-2026-corrected-estimates.csv.gz": {
+    "bytes": 149436,
+    "sha256": "0194c638de8638befccfb32148451e95b76b7ac06aa9ed4e6a2dfb615c5ebb20"
+  },
+  "complete-2026-corrected-scenarios.csv.gz": {
+    "bytes": 3228103,
+    "sha256": "d744fffc418efb9b0372077fef26b6d520ed3c7c9ec95b848171bad7dd88904d"
+  },
+  "complete-2026-frame-correction-comparison.csv.gz": {
+    "bytes": 112160,
+    "sha256": "abe2670f5515bb34ea169e3c05f0353664fee50e04e91eb1e5d738ffefe3540f"
+  },
+  "complete-analysis.zip": {
+    "bytes": 28895078,
+    "sha256": "58dfdcf8fc91d0b7a77db023812104514c9d1bd838aa62f8db3c2b44a3d87758"
+  },
+  "summary.json": {
+    "bytes": 8328,
+    "sha256": "853743d005008cfd8167c04398e7b4d14fe1336cb2c51766ae9ae470ed1f12fe"
+  }
+}

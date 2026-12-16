@@ -1,0 +1,274 @@
+{
+  "ballots": 122819744,
+  "country": [
+    {
+      "corrected_pct": 25.431720773264797,
+      "dimension": "age",
+      "evidence_tier": "historically_scored_support",
+      "group": "18-24",
+      "legacy_pct": 27.796202028805666
+    },
+    {
+      "corrected_pct": 41.39438399278794,
+      "dimension": "age",
+      "evidence_tier": "historically_scored_support",
+      "group": "25-44",
+      "legacy_pct": 44.28025600441745
+    },
+    {
+      "corrected_pct": 55.04668331034836,
+      "dimension": "age",
+      "evidence_tier": "historically_scored_support",
+      "group": "45-64",
+      "legacy_pct": 57.92147989584819
+    },
+    {
+      "corrected_pct": 63.71254101724926,
+      "dimension": "age",
+      "evidence_tier": "historically_scored_support",
+      "group": "65+",
+      "legacy_pct": 66.33167348175442
+    },
+    {
+      "corrected_pct": 24.405381160273446,
+      "dimension": "education",
+      "evidence_tier": "historically_scored_support",
+      "group": "9th-12th grade, no diploma",
+      "legacy_pct": 26.673550092275946
+    },
+    {
+      "corrected_pct": 63.48975064313508,
+      "dimension": "education",
+      "evidence_tier": "historically_scored_support",
+      "group": "Bachelor's degree or more",
+      "legacy_pct": 66.21386056003105
+    },
+    {
+      "corrected_pct": 37.270276061355176,
+      "dimension": "education",
+      "evidence_tier": "historically_scored_support",
+      "group": "High school / GED",
+      "legacy_pct": 40.018910708264755
+    },
+    {
+      "corrected_pct": 21.97423369103148,
+      "dimension": "education",
+      "evidence_tier": "historically_scored_support",
+      "group": "Less than 9th grade",
+      "legacy_pct": 24.161248316772046
+    },
+    {
+      "corrected_pct": 48.89598509383175,
+      "dimension": "education",
+      "evidence_tier": "historically_scored_support",
+      "group": "Some college / associate's degree",
+      "legacy_pct": 51.871134193151164
+    },
+    {
+      "corrected_pct": 55.627016715594664,
+      "dimension": "income",
+      "evidence_tier": "historically_scored_support",
+      "group": "$100,000-$149,999",
+      "legacy_pct": 58.41526213952709
+    },
+    {
+      "corrected_pct": 58.9676594164742,
+      "dimension": "income",
+      "evidence_tier": "historically_scored_support",
+      "group": "$150,000 or more",
+      "legacy_pct": 61.74508942678642
+    },
+    {
+      "corrected_pct": 41.20189400421926,
+      "dimension": "income",
+      "evidence_tier": "historically_scored_support",
+      "group": "$30,000-$49,999",
+      "legacy_pct": 43.92662045048396
+    },
+    {
+      "corrected_pct": 48.573568429884546,
+      "dimension": "income",
+      "evidence_tier": "historically_scored_support",
+      "group": "$50,000-$99,999",
+      "legacy_pct": 51.40984815823908
+    },
+    {
+      "corrected_pct": 34.53779188754899,
+      "dimension": "income",
+      "evidence_tier": "historically_scored_support",
+      "group": "Under $30,000",
+      "legacy_pct": 37.134560353352185
+    },
+    {
+      "corrected_pct": 37.88619656921422,
+      "dimension": "race",
+      "evidence_tier": "historically_scored_support",
+      "group": "Asian, non-Hispanic",
+      "legacy_pct": 40.804285301235474
+    },
+    {
+      "corrected_pct": 43.23137917922117,
+      "dimension": "race",
+      "evidence_tier": "historically_scored_support",
+      "group": "Black, non-Hispanic",
+      "legacy_pct": 45.99268086857103
+    },
+    {
+      "corrected_pct": 36.29116077729447,
+      "dimension": "race",
+      "evidence_tier": "historically_scored_support",
+      "group": "Hispanic, any race",
+      "legacy_pct": 39.28043178218706
+    },
+    {
+      "corrected_pct": 39.542278168387305,
+      "dimension": "race",
+      "evidence_tier": "historically_scored_support",
+      "group": "Other, non-Hispanic",
+      "legacy_pct": 42.30077453920032
+    },
+    {
+      "corrected_pct": 54.54057087318107,
+      "dimension": "race",
+      "evidence_tier": "historically_scored_support",
+      "group": "White, non-Hispanic",
+      "legacy_pct": 57.20856957393665
+    },
+    {
+      "corrected_pct": 53.53351344402947,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Agnostic",
+      "legacy_pct": 56.363289645426654
+    },
+    {
+      "corrected_pct": 59.64493289378342,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Atheist",
+      "legacy_pct": 62.38013659851333
+    },
+    {
+      "corrected_pct": 45.74075227999891,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Buddhist",
+      "legacy_pct": 48.62925098202917
+    },
+    {
+      "corrected_pct": 37.193017575903845,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Eastern or Greek Orthodox",
+      "legacy_pct": 39.89857579358658
+    },
+    {
+      "corrected_pct": 35.33020621175993,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Hindu",
+      "legacy_pct": 38.14464979005085
+    },
+    {
+      "corrected_pct": 64.37653491371617,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Jewish",
+      "legacy_pct": 66.99430602402738
+    },
+    {
+      "corrected_pct": 47.527781834825724,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Mormon",
+      "legacy_pct": 50.479426141045174
+    },
+    {
+      "corrected_pct": 18.488661648007902,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Muslim",
+      "legacy_pct": 20.23307314842045
+    },
+    {
+      "corrected_pct": 37.99588538256475,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Nothing in particular",
+      "legacy_pct": 40.738760333659336
+    },
+    {
+      "corrected_pct": 55.499498675957454,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Protestant",
+      "legacy_pct": 58.20836585355753
+    },
+    {
+      "corrected_pct": 47.07951287493485,
+      "dimension": "religion",
+      "evidence_tier": "item_nonresponse_not_population_group",
+      "group": "Religion not supplied",
+      "legacy_pct": 49.77282713651487
+    },
+    {
+      "corrected_pct": 48.624264031996816,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Roman Catholic",
+      "legacy_pct": 51.48966861462872
+    },
+    {
+      "corrected_pct": 42.94378286818143,
+      "dimension": "religion",
+      "evidence_tier": "historically_scored_support",
+      "group": "Something else",
+      "legacy_pct": 45.76472272418976
+    },
+    {
+      "corrected_pct": 50.07022655805407,
+      "dimension": "sex",
+      "evidence_tier": "historically_scored_support",
+      "group": "Female",
+      "legacy_pct": 52.82747411989151
+    },
+    {
+      "corrected_pct": 48.37850026521206,
+      "dimension": "sex",
+      "evidence_tier": "historically_scored_support",
+      "group": "Male",
+      "legacy_pct": 51.142166098896666
+    }
+  ],
+  "election_date": "2026-11-03",
+  "election_type": "general-midterm",
+  "election_year": 2026,
+  "evidence_tiers": {
+    "US:historically_scored_support": 33,
+    "US:item_nonresponse_not_population_group": 1,
+    "state:historically_scored_support": 924,
+    "state:insufficient_state_evidence_national_pattern": 502,
+    "state:item_nonresponse_not_population_group": 51,
+    "state:limited_state_evidence": 257
+  },
+  "group_eligibility_independently_qualified": false,
+  "historical_validation_unchanged": true,
+  "implied_overall_pct": 49.25147309209412,
+  "independent_2026_VEP_max_abs_difference_pp": 4.263256414560601e-14,
+  "legacy_frame_reproduced_exactly": true,
+  "limited_case_threshold": 30,
+  "measure": "conditional_modeled_within_group_participation",
+  "measured_group_turnout": false,
+  "model_rows": 1768,
+  "population_frame": "UF2026-state-VEP",
+  "population_frame_total": 249372732.0,
+  "reported_state_rows": 1181,
+  "scopes": 52,
+  "source_priors_refitted": false,
+  "state_change_pp_range": [
+    -5.141863270902242,
+    0.29094687074395864
+  ],
+  "supported_case_threshold": 100,
+  "withheld_state_rows": 553
+}
