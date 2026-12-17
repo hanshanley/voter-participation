@@ -1,5 +1,15 @@
 # Complete analysis downloads
 
+## Switching vs stay-home: all 50 states and DC
+
+[National county model](../data/switching-analysis/20261217-national-01/): turnout and two-party vote
+choice for 40 groups (race x age x college degree) in 3,098 county units, fitted to 2022 and 2026 county
+results and anchored to CPS 2022 and CES 2022. Who voted explains about 33% (31-36%) of the +15.0-point
+swing; vote choice within groups about two thirds. Differential turnout helped Democrats in every state,
+most in Louisiana, Alabama and Mississippi. Includes state, group and county tables, validation against
+official NC and LA counts, a 2024 pseudo-test, a county map and the complete ZIP (pinned inputs, code,
+tests, offline `reproduce.py`) as a GitHub release asset.
+
 ## Switching vs stay-home: North Carolina hierarchical model
 
 [NC model](../data/switching-analysis/20261217-nc-model-01/): precinct Senate results

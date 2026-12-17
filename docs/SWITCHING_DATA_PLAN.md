@@ -48,6 +48,16 @@ turnout explains about 31-41%. Precinct data cannot separate white Democrats fro
 white unaffiliated voters, and adding CES 2022 evidence for them barely moves the
 split. Precinct-level splits cover 1,033 matched precincts.
 
+**December 17, all states** ([analysis](../data/switching-analysis/20261217-national-01/)): a county model
+for all 50 states and DC (governor or Senate in both years in 39 states; county House results in DC and 9
+states; cross-office comparisons in ND and WV). Groups are race x age x college degree from ACS; turnout is
+anchored to CPS 2022 and choice to CES 2022 validated voters. Because no 2026 survey exists yet, 2026 uses
+the survey-anchored 2022 effects plus the change between purely ecological fits, the most accurate of three
+methods when 2024 was treated as a pseudo-2026. Who voted explains about 33% (31-36%) of the +15.0-point
+swing. Modeled changes in the White and Black shares of voters match official NC and LA counts within 0.4
+points. Party registration is not in the groups; the NC precinct model shows that omission understates the
+turnout share (41% vs 29% in NC).
+
 ## Why current estimates are not reliable
 
 Before-and-after vote totals fit many different stories, including one with no

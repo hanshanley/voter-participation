@@ -1,0 +1,386 @@
+{
+ "acs-manifest.json": {
+  "bytes": 8575,
+  "sha256": "f49f6db4c4bdfdab01870a5ded7f5a6686b2c8e7891d76c6e3e8c648ba009a86"
+ },
+ "acs5-2022-county-extract.zip": {
+  "bytes": 28218110,
+  "sha256": "0f167ab1447befa45f9f5898335fd2e92357c4a312470ee078b448a0346a90aa"
+ },
+ "acs5-2024-county-extract.zip": {
+  "bytes": 28305269,
+  "sha256": "6b0cb759f773774b3eef267859a3754effa5b892ff35ed69d355d6d3b4c8ca37"
+ },
+ "ces2022-validated-contest-cells.csv": {
+  "bytes": 20862,
+  "sha256": "15868051ffee0ab04dc320f9f57a35f76be69a9b9e4259a558c70543a5c0ad9f"
+ },
+ "ces2024-validated-president-cells.csv": {
+  "bytes": 21054,
+  "sha256": "42b61aeb8556d68db13326aa4cc033ef539c154d9dfaf81ed5a57950d37d8ad0"
+ },
+ "cps-state-demographic-participation.csv": {
+  "bytes": 1087540,
+  "sha256": "2a9e8286388851e9ad10781e0b295abd0f57b6f18db7a880f60bb55bc65318e0"
+ },
+ "geo/cb_2024_us_county_20m.zip": {
+  "bytes": 900230,
+  "sha256": "c9a54fd95422436b8822e0b070a45a9bc3de08eb13f943cdba66e7a9c2a135ff"
+ },
+ "geo/cb_2024_us_state_20m.zip": {
+  "bytes": 187671,
+  "sha256": "7bc773d83c01b6df69b8aada9c2b5983d97f22f4551947cc5c00b87c663223ef"
+ },
+ "house-sources/collect.py": {
+  "bytes": 24870,
+  "sha256": "7f29c4202a4d18ffbba04320d2a4ebc83c46dcde27a5f75ef4b13ce024bf8590"
+ },
+ "house-sources/coverage.json": {
+  "bytes": 51653,
+  "sha256": "aa8265f485fc6f61f670e9861e21d1270eff34cc40ec250c8701e2f716e91aa9"
+ },
+ "house-sources/house-county-results.csv": {
+  "bytes": 451906,
+  "sha256": "4eb9820eefe4346c6bc454e8ef1f28922a712d354080ce807624217a76a57db9"
+ },
+ "house-sources/raw/DC/2022-dc-local-precinct-general.zip": {
+  "bytes": 91736,
+  "sha256": "4cbc30e6dddec81290142c5e2143b8b92e9ee5185025106ae889fe9ef95b27f0"
+ },
+ "house-sources/raw/DC/2026-certified-results.pdf": {
+  "bytes": 115097,
+  "sha256": "64c36949ac518fff1e2bc876973506e4d844ceff5ddcfe1f38f5da3150d98fb0"
+ },
+ "house-sources/raw/DC/npr-2022-house.json": {
+  "bytes": 461700,
+  "sha256": "c28e98a9a88258052233e4899cef9f43675baf319ea4b3a75560f03232bf505d"
+ },
+ "house-sources/raw/DC/npr-2026-house.json": {
+  "bytes": 632920,
+  "sha256": "0e4fa104140247f0c8fc147b7ec0e415a30b502a53e629798384ff2ed6aa5a6c"
+ },
+ "house-sources/raw/DE/2022-de-local-precinct-general.zip": {
+  "bytes": 259732,
+  "sha256": "99b04eb6e7dbf73214fcf12347eb1a5b0513a31c3ea5ee7068e5e63c7b25f3f9"
+ },
+ "house-sources/raw/DE/2026-medsl-official.parquet": {
+  "bytes": 73546,
+  "sha256": "881b5379547eceb3b1205f2979d57a4d1434d0c694a81f6a3b4f950b4aae32d7"
+ },
+ "house-sources/raw/IN/2022-in-local-precinct-general.zip": {
+  "bytes": 663301,
+  "sha256": "a9a3713a230c8060cada7469052fe4912ff59cec727aa2e3bd16908b8c0c219c"
+ },
+ "house-sources/raw/IN/2022-official-house.json": {
+  "bytes": 131580,
+  "sha256": "74daf243a8a69080fd75a0b55eda5d6e8c1ffb90e3353e8f3779891a97b54a75"
+ },
+ "house-sources/raw/IN/2026-official-house.json": {
+  "bytes": 116491,
+  "sha256": "9ff81f2b76d0665c22e9460cfb7083ffd0ceae4716369f75744c5a45b6ae1895"
+ },
+ "house-sources/raw/MO/2022-mo-local-precinct-general.zip": {
+  "bytes": 850650,
+  "sha256": "f44de8fd7d2a11bfc0eed71b13ea7359bededd15174d71d48e85819c60f281e0"
+ },
+ "house-sources/raw/MO/2026-official-results-by-county.pdf": {
+  "bytes": 1259186,
+  "sha256": "c95b4349ef1fd71665c071b683efb4f962c9b6c60d5bc200b1b9e9bf45acd6e2"
+ },
+ "house-sources/raw/MS/2022-ms-local-precinct-general.zip": {
+  "bytes": 57158,
+  "sha256": "4bbbd6d204bd6f6357521843b75e558232c894631a04dc379a7213c5c7778981"
+ },
+ "house-sources/raw/MS/2026-official-statewide-recap.pdf": {
+  "bytes": 622930,
+  "sha256": "769b811e08e2fff7073b1bf59d2e0efcad196bf238fa2211cfe391c5bb24e49c"
+ },
+ "house-sources/raw/MT/2022-mt-local-precinct-general.zip": {
+  "bytes": 173571,
+  "sha256": "c96c84a7517551c44b598b97c1f688a9c99bca1abc1ef94fc053600dc4f70750"
+ },
+ "house-sources/raw/MT/2026-statewide-results.xlsx": {
+  "bytes": 38954,
+  "sha256": "b4d63e1c4fb527523c54264604c926f76442a3783bc9852eeec1b177f53d4cdc"
+ },
+ "house-sources/raw/ND/2022-nd-local-precinct-general.zip": {
+  "bytes": 187958,
+  "sha256": "9a44f1348c89ba39cccf4b61a09d3a4ca673c667536f5410e30a18ba10e33228"
+ },
+ "house-sources/raw/ND/2026-contest-list.json": {
+  "bytes": 375306,
+  "sha256": "d564cb82f326f0075a5ef2cc2c118c79b2e80a42673ddb9d414f87c79c84b937"
+ },
+ "house-sources/raw/ND/2026-contest-results.json": {
+  "bytes": 310442,
+  "sha256": "aeb40acbbf6ed2eb9f6ca47c3664a1ac4b19251f05292873dbd6c243cd9e552a"
+ },
+ "house-sources/raw/ND/2026-election-info.json": {
+  "bytes": 159124,
+  "sha256": "17548e291766191732bd7f5226c1ebd23a5496f9a156353431886b2d065ca278"
+ },
+ "house-sources/raw/NJ/2022-nj-local-precinct-general.zip": {
+  "bytes": 27442,
+  "sha256": "77a3545ea5dd038cb522342dc36c5fce375fbe0309fa2a528923ebc6d3e05fd8"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district1.pdf": {
+  "bytes": 26491,
+  "sha256": "9a192046469180bfeee2a9c85aef0ffb69a32abaac701020c88e616cf66c3ddd"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district10.pdf": {
+  "bytes": 16181,
+  "sha256": "da6da5327a058790a0a219a2bafa283f59999040eae614762dd89056bda5ed22"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district11.pdf": {
+  "bytes": 20196,
+  "sha256": "e76427d61760abba033506883619d37d6316aed41ba0c4e4b62f267a1f7f4362"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district12.pdf": {
+  "bytes": 18087,
+  "sha256": "b12c462663c0d23bbbaa041d3184672086a8f2203376d47352f66a6fdad9b68a"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district2.pdf": {
+  "bytes": 36268,
+  "sha256": "df6bbd097e46bd0a52524f388753695a63d9228c70a340a67e2376cda6a023c5"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district3.pdf": {
+  "bytes": 23258,
+  "sha256": "03654e692dda3b809124b5113550641f7eb08e2e3c3b671de579e7baf2dcf2d4"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district4.pdf": {
+  "bytes": 69273,
+  "sha256": "1c8a8907b86219e42ebf4a68676eaaf44dc83b9227d179cc5c9fc5d9f58db17e"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district5.pdf": {
+  "bytes": 29309,
+  "sha256": "08dd1ae785b0fae7656e9320c6d9bced9b5eb3d625d111a06f206305ef392c90"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district6.pdf": {
+  "bytes": 19633,
+  "sha256": "95372540651cc62af85987abdeee86f379ee29d9b2c6199e96ceb1bc01dc041d"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district7.pdf": {
+  "bytes": 27023,
+  "sha256": "d476ce47d1ef602f45f88a59666c93d5a25e4a67aecba80237b3fec5304d4607"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district8.pdf": {
+  "bytes": 16167,
+  "sha256": "4fa687347e8ac88a7eb93c8628ffc684440ca21aeb6870e5f4faed9f731ec06d"
+ },
+ "house-sources/raw/NJ/2022-official-general-us-house-district9.pdf": {
+  "bytes": 17723,
+  "sha256": "8e49747f8775381a5100e44e686beb297e4c87266662c4a7af4c96d8ff299022"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district1.pdf": {
+  "bytes": 141144,
+  "sha256": "9fe346017d2914823d8b5ca46c717f0db65f3a6d90af197998516fbacc76b9ad"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district10.pdf": {
+  "bytes": 137453,
+  "sha256": "097e873d1efaca25cef4c5df26d8969096047baf486446cdfd4540bd711e14f1"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district11.pdf": {
+  "bytes": 145448,
+  "sha256": "707741df267df4e855c31ae9525f58dd60d75fff17fd335495487883ad6b0a9e"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district12.pdf": {
+  "bytes": 142041,
+  "sha256": "4bbc6896dd3f1d1d02a66826c761e750b7781264f09ecc9c413bc617590f45ef"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district2.pdf": {
+  "bytes": 195631,
+  "sha256": "3a78d25c3d584c065c956d13bc9a452e368dc0d90853c657f8b647367b23f6e7"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district3.pdf": {
+  "bytes": 146314,
+  "sha256": "b41170e80663996a1d5b5f1c1c6519231088d95a24529894d3d4244ef22c0442"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district4.pdf": {
+  "bytes": 147770,
+  "sha256": "b4799e93eda3e46a94bf67a25ad5b4abfc412bdd0466719542c90867a124611b"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district5.pdf": {
+  "bytes": 187863,
+  "sha256": "c38bf56bce22fc874592be1da5e44f0daeb58bf9a1147597ce6e911b639b7073"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district6.pdf": {
+  "bytes": 167051,
+  "sha256": "aa02ef7dddcdea1692212c6cc457eb580a921977c7b48025add1589b6872fd45"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district7.pdf": {
+  "bytes": 155515,
+  "sha256": "66cad1b2b5686a483b2a448c63a18fce32b63825037d2d78777c2f7a9fa8e82f"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district8.pdf": {
+  "bytes": 136897,
+  "sha256": "00e641d74dc0525cd5997fcb296847cf6296f8f8f9856c8a3bf4be5a3b1cc442"
+ },
+ "house-sources/raw/NJ/2026-official-general-us-house-district9.pdf": {
+  "bytes": 137929,
+  "sha256": "d8a816887318aca4eede00fc4b55bec897038d2d421932919959df6aeaa00563"
+ },
+ "house-sources/raw/UT/2022-ut-local-precinct-general.zip": {
+  "bytes": 738094,
+  "sha256": "50df58615938799d77792d38137320f06f6ab01594b8089749886574bb420d58"
+ },
+ "house-sources/raw/UT/2026-house-district-01-breakdown.json": {
+  "bytes": 400463,
+  "sha256": "35eca22780ad47b8451256f8b8f18a00c6685eeac5001d78edb08b3a2d4afc49"
+ },
+ "house-sources/raw/UT/2026-house-district-02-breakdown.json": {
+  "bytes": 413206,
+  "sha256": "66802873f4f3985e3463d70aabcf6e71339365f0f7d90f5096a9b6b09b23f3a2"
+ },
+ "house-sources/raw/UT/2026-house-district-03-breakdown.json": {
+  "bytes": 466342,
+  "sha256": "8de5ca9ea0f26d6d91b49e6a9f176d9ee76a7f00abbbf9f167fb54535401145c"
+ },
+ "house-sources/raw/UT/2026-house-district-04-breakdown.json": {
+  "bytes": 415930,
+  "sha256": "08dfa09d78ed7f788e2a9a2b64ab19799f3a313fffa9e72d3bfa92d061b7ff7e"
+ },
+ "house-sources/raw/UT/2026-official-election-data.json": {
+  "bytes": 394539,
+  "sha256": "bf96697003e922f6bcf0933d0bdca0b16c55dcf2d3eef6807c950f06cfe0f57a"
+ },
+ "house-sources/raw/VA/2022-va-local-precinct-general.zip": {
+  "bytes": 260987,
+  "sha256": "8e0afc8399dbc7020cca680f8fd9c27dc1345cd04c492bd5244f79f71ce0c28c"
+ },
+ "house-sources/raw/VA/2026-house-district-01-breakdown.json": {
+  "bytes": 2091093,
+  "sha256": "01ddeaf40a5d047e750db40b065b4b7d11e046721599f524fa8914147fcff552"
+ },
+ "house-sources/raw/VA/2026-house-district-02-breakdown.json": {
+  "bytes": 2057419,
+  "sha256": "490216ecce102203aa4efc807f16f653881f9e4b38b88b910b1dca43b4bc0967"
+ },
+ "house-sources/raw/VA/2026-house-district-03-breakdown.json": {
+  "bytes": 2024740,
+  "sha256": "915ab877f101643002089b574fea083c49c164eb7e7bddea16b72880a69889c2"
+ },
+ "house-sources/raw/VA/2026-house-district-04-breakdown.json": {
+  "bytes": 2103682,
+  "sha256": "620fc9723db472a5bd937c5eb9f56abc3d3b9f569039c79a9eda434e85a74b09"
+ },
+ "house-sources/raw/VA/2026-house-district-05-breakdown.json": {
+  "bytes": 2182216,
+  "sha256": "604a6e83894b64818a24741ca119874ca2f41c9177c607e5663ee55e288cf29f"
+ },
+ "house-sources/raw/VA/2026-house-district-06-breakdown.json": {
+  "bytes": 2123882,
+  "sha256": "c7ae84583962c88140f9b0a47e6269735ae15c04a8b5431ab3ecacaa8aecd6df"
+ },
+ "house-sources/raw/VA/2026-house-district-07-breakdown.json": {
+  "bytes": 2138037,
+  "sha256": "62c1bb843a913cc8b48c5498c588bff88409a25a120701856a7a7c5ea4f7b9ad"
+ },
+ "house-sources/raw/VA/2026-house-district-08-breakdown.json": {
+  "bytes": 2013652,
+  "sha256": "7c12a82aa93e3a2d5af81d1774773864840a46bfcb4241962b9b0187feaef9ee"
+ },
+ "house-sources/raw/VA/2026-house-district-09-breakdown.json": {
+  "bytes": 2158888,
+  "sha256": "2e5b1387373bc269f15f37face701d97d0e03ca755e4fb1d96cb9c48e1ede223"
+ },
+ "house-sources/raw/VA/2026-house-district-10-breakdown.json": {
+  "bytes": 2030467,
+  "sha256": "30b3300522b97c9bb0824a7d5f8da8929d075e0a669461d2635c3560f258da13"
+ },
+ "house-sources/raw/VA/2026-house-district-11-breakdown.json": {
+  "bytes": 1985702,
+  "sha256": "fea3db11d8bc21e7afe4b427f42495969a5c254c3ac460808eb54345e130766c"
+ },
+ "house-sources/raw/VA/2026-official-election-data.json": {
+  "bytes": 1959146,
+  "sha256": "3ef70598fa6c93eba42ac59a03afd9e81f4e989d6a6d8381c805cf96ba9d785f"
+ },
+ "house-sources/raw/WA/2022-wa-local-precinct-general.zip": {
+  "bytes": 3334371,
+  "sha256": "b077669a89fee36a2b555ae1b67318ef3055c4b199b948ac689cc1330d4bf521"
+ },
+ "house-sources/raw/WA/2026-house-district-01-breakdown.json": {
+  "bytes": 563737,
+  "sha256": "779aaca59cdbfc01d74d3f50734ef26799dca9fb1df1499cd82c1ca571c4b9e2"
+ },
+ "house-sources/raw/WA/2026-house-district-02-breakdown.json": {
+  "bytes": 570518,
+  "sha256": "2f4284bbb58b14f0e93a829155576c2554f8d34a8993937340de434697680ff2"
+ },
+ "house-sources/raw/WA/2026-house-district-03-breakdown.json": {
+  "bytes": 575069,
+  "sha256": "c3dda07d5ba1f7ecca6529056c25dae282862107b1b1209a4757b36b64487704"
+ },
+ "house-sources/raw/WA/2026-house-district-04-breakdown.json": {
+  "bytes": 577268,
+  "sha256": "6cfbd038181fc7600bfab8765d8e5171a4dea8336174e4b92215022a41c4ef3f"
+ },
+ "house-sources/raw/WA/2026-house-district-05-breakdown.json": {
+  "bytes": 586367,
+  "sha256": "0ecd4269c24f93e9b419ae5d5a5a39ebc35461bf5f07d54d6835358b743d790c"
+ },
+ "house-sources/raw/WA/2026-house-district-06-breakdown.json": {
+  "bytes": 572752,
+  "sha256": "309b8b6d497591c6309cfa376244ee45f2cd5c87483eb39db1ede8f6c100136a"
+ },
+ "house-sources/raw/WA/2026-house-district-07-breakdown.json": {
+  "bytes": 561486,
+  "sha256": "54b22a71404001907d5ef590def9391c473a05bd77c80ca782ca02ed1a1c6bf0"
+ },
+ "house-sources/raw/WA/2026-house-district-08-breakdown.json": {
+  "bytes": 572745,
+  "sha256": "be822c26f423699cc8818973f28f775d9a19ab8d67145c3ea400eab5a59cfc36"
+ },
+ "house-sources/raw/WA/2026-house-district-09-breakdown.json": {
+  "bytes": 561476,
+  "sha256": "d3c3a21774956fa6d9766c140a4668340727c8d45846665e5b3e8f9231cd2517"
+ },
+ "house-sources/raw/WA/2026-house-district-10-breakdown.json": {
+  "bytes": 563768,
+  "sha256": "63a10b63977a490e66b035b3493814fa7310770d513ab2bee48163b2dbf83a4d"
+ },
+ "house-sources/raw/WA/2026-official-election-data.json": {
+  "bytes": 557439,
+  "sha256": "2f249e61e3afcc35f75ab0c92770a276f46e2da4c8fca5d4b9bfbfde9036624e"
+ },
+ "house-sources/raw/WV/2022-wv-local-precinct-general.zip": {
+  "bytes": 289981,
+  "sha256": "05f439d0a489c6831938ae4b4cd539994d955798d8e6bcd5252543632051aee7"
+ },
+ "house-sources/receipts.jsonl": {
+  "bytes": 31483,
+  "sha256": "d7e6298acc2ffb7c41529f066641d691d8646aee08514de8536184c921a53445"
+ },
+ "npr-2022.zip": {
+  "bytes": 768642,
+  "sha256": "7f559b49d9101e58e8658a3e93dbd1a04b4687606bf81f519228682fb3e815fa"
+ },
+ "npr-2024.zip": {
+  "bytes": 881207,
+  "sha256": "a6418d0c17f48f3809203f795a262ac6e98fcaa725658954dc106c197a4b628c"
+ },
+ "npr-2026.zip": {
+  "bytes": 1266833,
+  "sha256": "f8a4bb920c13efa76eae950ff6adbec42dfc69746350de886105453957636445"
+ },
+ "npr-manifest.json": {
+  "bytes": 564,
+  "sha256": "6dd7fb0b3347e4e3285c6b16c8143453c1f2ab4a542cc348d992cd05506a0290"
+ },
+ "official/la-2022_1108_sta.xls": {
+  "bytes": 1179584,
+  "sha256": "9ee47e876a5395825b97e1b0714b5603e744d3771fb769c80870b8acfc333e1e"
+ },
+ "official/la-2026_1103_sta.xlsx": {
+  "bytes": 398157,
+  "sha256": "e3a4a4aaf7d41b54827729a953f70f5ad34678b854db37733312a05414a7bb34"
+ },
+ "official/nc-history_stats_20221108.zip": {
+  "bytes": 3331233,
+  "sha256": "a24f7be44301bd214a51a47868eb5925fbb331a061a9b3d05d5dd88ed8a5fd3e"
+ },
+ "official/nc-history_stats_20261103.zip": {
+  "bytes": 3807668,
+  "sha256": "c890fce02095c2215637cc84d75c89c4cfd08f1b7551c718e4ead52ce29346fd"
+ }
+}
