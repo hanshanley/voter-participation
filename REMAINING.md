@@ -1,5 +1,15 @@
 # Remaining work: participation and election-transition estimates
 
+## December 17: data plan for switching versus stay-home estimates
+
+Switching and stay-home estimates are not yet reliable at any level: aggregate
+totals allow zero switching in all 89 comparable cases, the dominant mechanism
+survives sensitivity cases in only 17 of 50 states, and there is no national
+decomposition. The [data plan](docs/SWITCHING_DATA_PLAN.md) sets out the
+evidence needed: certified precinct ballots, matched boundaries, precinct
+turnout-history counts, validated benchmarks and complete contest accounting.
+It also lists the decisions needed before any voter-file route is used.
+
 ## December 16: 2026 group denominator and evidence tiers corrected
 
 The [corrected 2026 release](data/participation2026-corrected/20261216-01/)
