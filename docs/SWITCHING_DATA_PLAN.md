@@ -24,7 +24,10 @@ vote margin fixed, that turnout composition explains +3.7 to +5.7 points of the
 +22.8-point Senate margin swing; +17.1 to +19.2 points is vote-choice change
 within registration groups (switching, unaffiliated shift, candidate effects).
 Precinct ecological inference failed its 2020-to-2022 backtest against Pew and
-is published only as a documented failure. The Census download host, held
+is published only as a documented failure. [Version 02](../data/switching-analysis/20261217-02/)
+replaces assumed loyalty with CES 2022 validated-voter margins by party and age:
+turnout composition explains +4.9 points (+7.2 by party alone), about 16-32% of the
+swing across all methods. The Census download host, held
 after a single rate-limit response, is usable again for research downloads.
 
 ## Why current estimates are not reliable

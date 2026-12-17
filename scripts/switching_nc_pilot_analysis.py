@@ -17,6 +17,11 @@ import numpy as np
 from scripts.switching_data_nc_pilot import encoded, pin, results, stats
 
 BATCH_SHA = '873112abdc0f7fc3f50e81bbe78e59e3492ff5b32475934c80b12367a9ace2b5'
+CES_2022 = dict(doi='10.7910/DVN/PR4L8P', file_id=10140882, filename='CCES22_Common_OUTPUT_vv_topost.csv',
+                sha256='dcdaeba631e0bdf50f3d7dcf4dcde7cc980e4281ff5dab87efcaa7353ca089bc')
+AGES = ('Age 18 - 25', 'Age 26 - 40', 'Age 41 - 65', 'Age Over 66')
+CES_PARTY = {'2':'DEM', '3':'REP', '1':'UNA_OTHER', '4':'UNA_OTHER'}
+MIN_CELL = 30
 LOYALTY = (0.90, 0.925, 0.95, 0.97)
 OTHER_SHARE = 0.02
 CLEAN_SHARE = 0.01
@@ -25,6 +30,54 @@ CATS = ('D', 'R', 'O', 'A')
 
 
 def r6(value):return round(float(value), 6)
+
+
+def age_band(age):return AGES[0] if age <= 25 else AGES[1] if age <= 40 else AGES[2] if age <= 65 else AGES[3]
+
+
+def extract_ces_cells(path):
+    """Reduce CES 2022 validated NC Senate voters to weighted party x age cells (no respondent rows kept)."""
+    if hashlib.sha256(Path(path).read_bytes()).hexdigest() != CES_2022['sha256']:raise ValueError('Changed CES 2022 file')
+    weight, margin, count = Counter(), Counter(), Counter()
+    with open(path, encoding='utf-8-sig', newline='') as stream:
+        for row in csv.DictReader(stream):
+            if (row['inputstate'] != '37' or row['TS_g2022'] not in set('123456') or row['CC22_360'] not in CES_PARTY
+                    or row['vvweight_post'] in ('', 'NA') or row['CC22_411'] not in set('12345')
+                    or (row['SenCand1Party_post'], row['SenCand2Party_post']) != ('Democratic', 'Republican')):
+                continue
+            cell = (CES_PARTY[row['CC22_360']], age_band(2022 - int(row['birthyr'])))
+            value = float(row['vvweight_post'])
+            weight[cell] += value; count[cell] += 1
+            margin[cell] += value * {'1':1, '2':-1}.get(row['CC22_411'], 0)
+    return [dict(party=p, age=a, respondents=count[p, a], weight=r6(weight[p, a]), weighted_net_d=r6(margin[p, a]))
+            for p in ('DEM', 'REP', 'UNA_OTHER') for a in AGES]
+
+
+def ces_counterfactual(folder, cells, margin22, margin26):
+    party_w, party_m = Counter(), Counter()
+    for c in cells:party_w[c['party']] += c['weight']; party_m[c['party']] += c['weighted_net_d']
+    margin = {(c['party'], c['age']):(c['weighted_net_d'] / c['weight'] if c['respondents'] >= MIN_CELL
+                                      else party_m[c['party']] / party_w[c['party']]) for c in cells}
+    def composition(date):
+        out = Counter()
+        for row in stats(folder / f'nc-history_stats_{date}.zip')[0]:
+            out[row['party_cd'] if row['party_cd'] in ('DEM', 'REP') else 'UNA_OTHER', row['age']] += int(row['total_voters'])
+        if set(out) - set(margin):raise ValueError('Unexpected NC age or party cell')
+        return out
+    c22, c26 = composition('20221108'), composition('20261103')
+    t22, t26 = sum(c22.values()), sum(c26.values())
+    raw = sum(c22[k] * margin[k] for k in margin); shift = (margin22 - raw) / t22
+    held = sum(c26[k] * (margin[k] + shift) for k in margin)
+    party_held = sum(sum(c26[p, a] for a in AGES) * (party_m[p] / party_w[p] + shift) for p in party_w)
+    return dict(source='CES 2022 validated NC voters, self-reported party registration, vvweight_post', ces=CES_2022,
+                respondents=sum(c['respondents'] for c in cells), minimum_cell_respondents=MIN_CELL,
+                cell_net_d_margin={f'{p}|{a}':r6(v) for (p, a), v in sorted(margin.items())},
+                uncalibrated_2022_margin_pp=r6(100 * raw / t22), actual_2022_margin_pp=r6(100 * margin22 / t22),
+                uniform_calibration_shift_pp=r6(100 * shift),
+                party_by_age_turnout_composition_pp=r6(100 * (held / t26 - margin22 / t22)),
+                party_by_age_within_cell_vote_choice_pp=r6(100 * (margin26 - held) / t26),
+                party_only_turnout_composition_pp=r6(100 * (party_held / t26 - margin22 / t22)),
+                weights_calibrated_to_actual_senate_vote=True, registration_is_self_reported=True)
 
 
 def batch_inputs(path):
@@ -161,6 +214,10 @@ def build(inputs, output):
         turnout = party_turnout(folder, {'2022':'20221108', '2024':'20241105', '2026':'20261103'})
         margin22, margin26 = senate_margin(folder, '20221108'), senate_margin(folder, '20261103')
         scenarios = counterfactual(turnout, margin22, margin26)
+        with open(inputs / 'nc-ces2022-validated-senate-cells.csv', newline='') as stream:
+            cells = [dict(r, respondents=int(r['respondents']), weight=float(r['weight']),
+                          weighted_net_d=float(r['weighted_net_d'])) for r in csv.DictReader(stream)]
+        survey = ces_counterfactual(folder, cells, margin22, margin26)
         current = ei(folder, '2022', '2026', {'2022':('20221108', 'US SENATE'), '2026':('20261103', 'US SENATE')})
         backtest = ei(folder, '2020', '2022', {'2020':('20201103', 'US PRESIDENT'), '2022':('20221108', 'US SENATE')})
     def table(rows):
@@ -169,6 +226,7 @@ def build(inputs, output):
         return stream.getvalue().encode()
     (output / 'nc-turnout-by-registered-party.csv').write_bytes(table(turnout))
     (output / 'nc-senate-composition-counterfactual.csv').write_bytes(table(scenarios))
+    (output / 'nc-senate-ces-cell-counterfactual.json').write_bytes(encoded(survey))
     (output / 'nc-precinct-ei-pilot.json').write_bytes(encoded(dict(
         current_2022_to_2026=current, backtest_2020_to_2022=backtest, pew_2020_to_2022_national=PEW,
         status='not_reliable_do_not_publish_as_estimates',
@@ -179,6 +237,8 @@ def build(inputs, output):
         turnout_composition_pp_range=[min(r['turnout_composition_pp'] for r in scenarios), max(r['turnout_composition_pp'] for r in scenarios)],
         within_group_vote_choice_pp_range=[min(r['within_group_vote_choice_pp'] for r in scenarios), max(r['within_group_vote_choice_pp'] for r in scenarios)],
         observed_change_pp=scenarios[0]['observed_change_pp'], scenarios=len(scenarios),
+        ces_party_by_age_turnout_composition_pp=survey['party_by_age_turnout_composition_pp'],
+        ces_party_only_turnout_composition_pp=survey['party_only_turnout_composition_pp'],
         observed_quantities=['credited voters by registered party', 'registered voters by party', 'Senate votes'],
         assumed_quantities=['party loyalty of registered Democrats and Republicans', 'other/blank share'],
         within_group_includes=['switching', 'unaffiliated shift', 'candidate effects', 'which members of each group turned out'],
@@ -241,6 +301,12 @@ if __name__ == '__main__':
     run.add_argument('--inputs', type=Path, required=True); run.add_argument('--output', type=Path, required=True)
     pack = sub.add_parser('package')
     for name in ('repository', 'inputs', 'readme', 'output'):pack.add_argument('--' + name, type=Path, required=True)
+    extract = sub.add_parser('extract-ces')
+    extract.add_argument('--ces', type=Path, required=True); extract.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
-    if args.command == 'build':print(json.dumps(build(args.inputs, args.output), sort_keys=True))
+    if args.command == 'extract-ces':
+        rows = extract_ces_cells(args.ces); stream = io.StringIO(newline='')
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator='\n'); writer.writeheader(); writer.writerows(rows)
+        args.output.write_bytes(stream.getvalue().encode()); print(json.dumps(dict(cells=len(rows), respondents=sum(r['respondents'] for r in rows))))
+    elif args.command == 'build':print(json.dumps(build(args.inputs, args.output), sort_keys=True))
     else:print(json.dumps(package(args.repository, args.inputs, args.readme, args.output)))

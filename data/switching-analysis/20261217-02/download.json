@@ -1,0 +1,35 @@
+{
+  "README.txt": {
+    "bytes": 3937,
+    "sha256": "bac529c0802924e7251e046150c790a52f83d5a5fc8a98dbc3366d7a6ad3f756"
+  },
+  "complete-analysis.zip": {
+    "bytes": 112953611,
+    "sha256": "044d716d4f94ce58db7b1944ee9d37712bcdbc40be22751c504150adaf65d8f2",
+    "url": "https://github.com/hanshanley/voter-participation/releases/download/switching-analysis-20261217-02/complete-analysis.zip"
+  },
+  "input-pins.json": {
+    "bytes": 734,
+    "sha256": "536ce755790340c773aee2d40411eb369cd2aeb91ad71475d027cedd597bda61"
+  },
+  "nc-precinct-ei-pilot.json": {
+    "bytes": 5649,
+    "sha256": "96c734947bf8c7492cb649a963d99c903c1b9b3ad5b62e5ccedf075d3f3f892a"
+  },
+  "nc-senate-ces-cell-counterfactual.json": {
+    "bytes": 1189,
+    "sha256": "31f2e15d482bbf5f43f685c16b9a85443ec71a62c3c94a261f9b61eb5097aa0e"
+  },
+  "nc-senate-composition-counterfactual.csv": {
+    "bytes": 989,
+    "sha256": "daf20ed2b87811c9d7ca49b87f06819178fcffc9d1369c68fef6b40a6606a128"
+  },
+  "nc-turnout-by-registered-party.csv": {
+    "bytes": 671,
+    "sha256": "e7cbbabd7b148332de2cd2d8365d31abbdf9f45000965d89cbdc9e1f07d93fd5"
+  },
+  "summary.json": {
+    "bytes": 822,
+    "sha256": "b995bea55770ba884ef93d0724c4d417dd4c5e754d4832ab71193a3efcdd4c17"
+  }
+}

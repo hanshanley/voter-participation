@@ -1,0 +1,35 @@
+{
+  "assumed_quantities": [
+    "party loyalty of registered Democrats and Republicans",
+    "other/blank share"
+  ],
+  "ces_party_by_age_turnout_composition_pp": 4.877467,
+  "ces_party_only_turnout_composition_pp": 7.22727,
+  "individual_records_used": false,
+  "observed_change_pp": 22.83713,
+  "observed_quantities": [
+    "credited voters by registered party",
+    "registered voters by party",
+    "Senate votes"
+  ],
+  "scenarios": 16,
+  "senate_margin_votes": {
+    "2022": -121737,
+    "2026": 831782
+  },
+  "state": "NC",
+  "turnout_composition_pp_range": [
+    3.667362,
+    5.718843
+  ],
+  "within_group_includes": [
+    "switching",
+    "unaffiliated shift",
+    "candidate effects",
+    "which members of each group turned out"
+  ],
+  "within_group_vote_choice_pp_range": [
+    17.118287,
+    19.169769
+  ]
+}

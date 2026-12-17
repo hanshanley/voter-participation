@@ -2,11 +2,13 @@
 
 ## Switching vs stay-home: North Carolina pilot analysis
 
-[NC pilot analysis](../data/switching-analysis/20261217-01/): observed turnout by
+[NC pilot analysis, current version](../data/switching-analysis/20261217-02/) adds a CES 2022
+validated-voter counterfactual (turnout composition: +4.9 points by party and age,
++7.2 by party) to the [first version](../data/switching-analysis/20261217-01/): observed turnout by
 registered party for 2022, 2024 and 2026, a composition counterfactual for the
 2022-to-2026 Senate swing, and a precinct ecological-inference backtest that
 failed against Pew's verified panel (published as not reliable). The complete
-ZIP is a [release asset](https://github.com/hanshanley/voter-participation/releases/tag/switching-analysis-20261217-01)
+ZIP is a [release asset](https://github.com/hanshanley/voter-participation/releases/tag/switching-analysis-20261217-02)
 with pinned inputs, code, tests and an offline `reproduce.py`.
 
 ## Switching vs stay-home data, first batch

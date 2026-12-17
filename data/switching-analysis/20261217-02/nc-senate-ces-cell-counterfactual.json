@@ -1,0 +1,33 @@
+{
+  "actual_2022_margin_pp": -3.214683,
+  "cell_net_d_margin": {
+    "DEM|Age 18 - 25": 0.882346,
+    "DEM|Age 26 - 40": 0.945265,
+    "DEM|Age 41 - 65": 0.873228,
+    "DEM|Age Over 66": 0.854825,
+    "REP|Age 18 - 25": -0.949161,
+    "REP|Age 26 - 40": -0.888774,
+    "REP|Age 41 - 65": -0.956944,
+    "REP|Age Over 66": -0.98114,
+    "UNA_OTHER|Age 18 - 25": -0.06782,
+    "UNA_OTHER|Age 26 - 40": 0.093437,
+    "UNA_OTHER|Age 41 - 65": -0.081147,
+    "UNA_OTHER|Age Over 66": -0.404404
+  },
+  "ces": {
+    "doi": "10.7910/DVN/PR4L8P",
+    "file_id": 10140882,
+    "filename": "CCES22_Common_OUTPUT_vv_topost.csv",
+    "sha256": "dcdaeba631e0bdf50f3d7dcf4dcde7cc980e4281ff5dab87efcaa7353ca089bc"
+  },
+  "minimum_cell_respondents": 30,
+  "party_by_age_turnout_composition_pp": 4.877467,
+  "party_by_age_within_cell_vote_choice_pp": 17.959663,
+  "party_only_turnout_composition_pp": 7.22727,
+  "registration_is_self_reported": true,
+  "respondents": 1019,
+  "source": "CES 2022 validated NC voters, self-reported party registration, vvweight_post",
+  "uncalibrated_2022_margin_pp": -7.050313,
+  "uniform_calibration_shift_pp": 3.83563,
+  "weights_calibrated_to_actual_senate_vote": true
+}
