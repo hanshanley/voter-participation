@@ -1,0 +1,311 @@
+{
+ "states": [
+  {
+   "state": "KS",
+   "composition_pp": 5.316,
+   "vote_choice_pp": -7.019,
+   "total_pp": -1.703
+  },
+  {
+   "state": "DC",
+   "composition_pp": 0.426,
+   "vote_choice_pp": -1.395,
+   "total_pp": -0.969
+  },
+  {
+   "state": "WY",
+   "composition_pp": 3.127,
+   "vote_choice_pp": -3.916,
+   "total_pp": -0.789
+  },
+  {
+   "state": "MA",
+   "composition_pp": 2.694,
+   "vote_choice_pp": -2.779,
+   "total_pp": -0.085
+  },
+  {
+   "state": "MI",
+   "composition_pp": 3.553,
+   "vote_choice_pp": -3.15,
+   "total_pp": 0.403
+  },
+  {
+   "state": "SD",
+   "composition_pp": 1.313,
+   "vote_choice_pp": -0.713,
+   "total_pp": 0.6
+  },
+  {
+   "state": "MD",
+   "composition_pp": 6.536,
+   "vote_choice_pp": -3.196,
+   "total_pp": 3.34
+  },
+  {
+   "state": "ME",
+   "composition_pp": 3.067,
+   "vote_choice_pp": 1.209,
+   "total_pp": 4.277
+  },
+  {
+   "state": "WI",
+   "composition_pp": 2.43,
+   "vote_choice_pp": 2.136,
+   "total_pp": 4.566
+  },
+  {
+   "state": "MN",
+   "composition_pp": 3.345,
+   "vote_choice_pp": 1.968,
+   "total_pp": 5.313
+  },
+  {
+   "state": "CT",
+   "composition_pp": 5.515,
+   "vote_choice_pp": 0.531,
+   "total_pp": 6.046
+  },
+  {
+   "state": "OR",
+   "composition_pp": 3.077,
+   "vote_choice_pp": 3.05,
+   "total_pp": 6.127
+  },
+  {
+   "state": "PA",
+   "composition_pp": 3.905,
+   "vote_choice_pp": 3.748,
+   "total_pp": 7.653
+  },
+  {
+   "state": "OK",
+   "composition_pp": 5.211,
+   "vote_choice_pp": 2.64,
+   "total_pp": 7.852
+  },
+  {
+   "state": "NM",
+   "composition_pp": 3.683,
+   "vote_choice_pp": 4.952,
+   "total_pp": 8.634
+  },
+  {
+   "state": "NV",
+   "composition_pp": 4.709,
+   "vote_choice_pp": 4.931,
+   "total_pp": 9.64
+  },
+  {
+   "state": "CO",
+   "composition_pp": 3.017,
+   "vote_choice_pp": 6.873,
+   "total_pp": 9.89
+  },
+  {
+   "state": "WA",
+   "composition_pp": 2.552,
+   "vote_choice_pp": 8.335,
+   "total_pp": 10.887
+  },
+  {
+   "state": "KY",
+   "composition_pp": 4.697,
+   "vote_choice_pp": 6.405,
+   "total_pp": 11.103
+  },
+  {
+   "state": "NH",
+   "composition_pp": 2.767,
+   "vote_choice_pp": 8.57,
+   "total_pp": 11.337
+  },
+  {
+   "state": "AR",
+   "composition_pp": 6.776,
+   "vote_choice_pp": 4.655,
+   "total_pp": 11.432
+  },
+  {
+   "state": "MT",
+   "composition_pp": 2.865,
+   "vote_choice_pp": 9.531,
+   "total_pp": 12.396
+  },
+  {
+   "state": "AZ",
+   "composition_pp": 2.746,
+   "vote_choice_pp": 10.052,
+   "total_pp": 12.798
+  },
+  {
+   "state": "CA",
+   "composition_pp": 4.663,
+   "vote_choice_pp": 8.325,
+   "total_pp": 12.988
+  },
+  {
+   "state": "SC",
+   "composition_pp": 6.057,
+   "vote_choice_pp": 7.012,
+   "total_pp": 13.069
+  },
+  {
+   "state": "IL",
+   "composition_pp": 5.497,
+   "vote_choice_pp": 8.143,
+   "total_pp": 13.64
+  },
+  {
+   "state": "NY",
+   "composition_pp": 5.798,
+   "vote_choice_pp": 8.98,
+   "total_pp": 14.778
+  },
+  {
+   "state": "DE",
+   "composition_pp": 4.378,
+   "vote_choice_pp": 11.59,
+   "total_pp": 15.969
+  },
+  {
+   "state": "GA",
+   "composition_pp": 6.463,
+   "vote_choice_pp": 9.991,
+   "total_pp": 16.453
+  },
+  {
+   "state": "NE",
+   "composition_pp": 4.014,
+   "vote_choice_pp": 12.494,
+   "total_pp": 16.508
+  },
+  {
+   "state": "WV",
+   "composition_pp": 6.909,
+   "vote_choice_pp": 9.842,
+   "total_pp": 16.751
+  },
+  {
+   "state": "VA",
+   "composition_pp": 4.166,
+   "vote_choice_pp": 12.648,
+   "total_pp": 16.814
+  },
+  {
+   "state": "ND",
+   "composition_pp": 5.228,
+   "vote_choice_pp": 11.986,
+   "total_pp": 17.214
+  },
+  {
+   "state": "FL",
+   "composition_pp": 3.3,
+   "vote_choice_pp": 14.945,
+   "total_pp": 18.244
+  },
+  {
+   "state": "TX",
+   "composition_pp": 6.863,
+   "vote_choice_pp": 11.509,
+   "total_pp": 18.372
+  },
+  {
+   "state": "NJ",
+   "composition_pp": 6.238,
+   "vote_choice_pp": 12.484,
+   "total_pp": 18.722
+  },
+  {
+   "state": "HI",
+   "composition_pp": 0.39,
+   "vote_choice_pp": 18.466,
+   "total_pp": 18.856
+  },
+  {
+   "state": "MO",
+   "composition_pp": 7.49,
+   "vote_choice_pp": 13.167,
+   "total_pp": 20.658
+  },
+  {
+   "state": "ID",
+   "composition_pp": 3.893,
+   "vote_choice_pp": 19.093,
+   "total_pp": 22.986
+  },
+  {
+   "state": "NC",
+   "composition_pp": 6.694,
+   "vote_choice_pp": 17.134,
+   "total_pp": 23.828
+  },
+  {
+   "state": "MS",
+   "composition_pp": 7.702,
+   "vote_choice_pp": 16.53,
+   "total_pp": 24.232
+  },
+  {
+   "state": "IN",
+   "composition_pp": 7.409,
+   "vote_choice_pp": 17.807,
+   "total_pp": 25.216
+  },
+  {
+   "state": "TN",
+   "composition_pp": 4.903,
+   "vote_choice_pp": 23.941,
+   "total_pp": 28.844
+  },
+  {
+   "state": "IA",
+   "composition_pp": 3.353,
+   "vote_choice_pp": 26.677,
+   "total_pp": 30.03
+  },
+  {
+   "state": "LA",
+   "composition_pp": 10.506,
+   "vote_choice_pp": 20.754,
+   "total_pp": 31.26
+  },
+  {
+   "state": "UT",
+   "composition_pp": 5.109,
+   "vote_choice_pp": 27.657,
+   "total_pp": 32.766
+  },
+  {
+   "state": "OH",
+   "composition_pp": 4.675,
+   "vote_choice_pp": 29.328,
+   "total_pp": 34.003
+  },
+  {
+   "state": "AL",
+   "composition_pp": 8.38,
+   "vote_choice_pp": 27.241,
+   "total_pp": 35.621
+  },
+  {
+   "state": "AK",
+   "composition_pp": 2.03,
+   "vote_choice_pp": 39.117,
+   "total_pp": 41.147
+  },
+  {
+   "state": "VT",
+   "composition_pp": 3.286,
+   "vote_choice_pp": 39.448,
+   "total_pp": 42.734
+  },
+  {
+   "state": "RI",
+   "composition_pp": 2.595,
+   "vote_choice_pp": 40.4,
+   "total_pp": 42.994
+  }
+ ],
+ "counties_colored": 3138
+}

@@ -24,7 +24,7 @@ KANSAS_CITY = ('29095', '29047', '29165', '29037')
 STATE_FIPS = ('01', '02', '04', '05', '06', '08', '09', '10', '11', '12', '13', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25',
               '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38', '39', '40', '41', '42', '44', '45', '46', '47', '48',
               '49', '50', '51', '53', '54', '55', '56')
-CROSS_OFFICE = ('ND', 'WV')
+CROSS_OFFICE = ('ND',)
 
 BG, TEXT, MUTED, GRID, ACCENT, BLUE, MISSING = '#F7F5F0', '#1A1A1A', '#6B6B6B', '#D6D3CC', '#C85A3D', '#3D6F8C', '#B9B4AA'
 NAMES = {'AL':'Alabama', 'AK':'Alaska', 'AZ':'Arizona', 'AR':'Arkansas', 'CA':'California', 'CO':'Colorado', 'CT':'Connecticut', 'DE':'Delaware',
@@ -81,7 +81,7 @@ def state_chart(rows, out):
              fontsize=13, color=MUTED)
     ax.legend(loc='lower right', frameon=False, fontsize=12)
     fig.text(0.02, 0.018, 'Blue bars: 5-95% bootstrap range for the turnout contribution. Same office both years: governor (36 states), US Senate (KY, LA, NC), '
-             'US House (DC and 9 states).\n* Different offices: North Dakota (2022 Senate, 2026 House), West Virginia (2022 House, 2026 Senate). Groups: race x age x college degree.\n'
+             'US House (DC and 10 states).\n* Different offices: North Dakota (2022 Senate, 2026 House; its 2022 House race had no Democrat). Groups: race x age x college degree.\n'
              'Source: NPR/AP and state county results; ACS 5-year; CES 2022 and CPS 2022 anchors. Ecological estimates; individual switching is not observed.',
              fontsize=10.5, color=MUTED)
     save(fig, out, 'state-swing-composition-vs-choice')

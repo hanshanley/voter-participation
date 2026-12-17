@@ -118,7 +118,7 @@ def house_results(path, skip):
     return {y:{g:dict(u, voters=u['total']) for g, u in units[y].items()} for y in YEARS}, tainted
 
 
-CROSS_OFFICE = {'ND':{'2022':'S', '2026':'H'}, 'WV':{'2022':'H', '2026':'S'}}  # no same-office D-vs-R contest in both years
+CROSS_OFFICE = {'ND':{'2022':'S', '2026':'H'}}  # no same-office D-vs-R contest in both years (2022 House had no Democrat)
 
 
 def npr_units(race, state):
@@ -640,7 +640,8 @@ def tables(chosen, data, states, a22, b26, panel26, draws):
         boot = [b['national'] if scope == 'ALL' else b['states'][scope] for b in draws] if scope != 'SAME_OFFICE' else []
         rows = [[r for r, k in zip(data[y], m) if k] for y in YEARS]
         actual = 100 * (sum(r['D'] - r['R'] for r in rows[1]) / sum(r['D'] + r['R'] for r in rows[1]) - sum(r['D'] - r['R'] for r in rows[0]) / sum(r['D'] + r['R'] for r in rows[0]))
-        row = dict(scope={'ALL':'All 50 states and DC', 'SAME_OFFICE':'49 same-office jurisdictions'}.get(scope, scope),
+        same = sum('/' not in chosen[s] for s in states)
+        row = dict(scope={'ALL':'All 50 states and DC', 'SAME_OFFICE':f'{same} same-office jurisdictions'}.get(scope, scope),
                    contest='mixed' if scope in ('ALL', 'SAME_OFFICE') else contest[chosen[scope]], units=int(m.sum()),
                    voters_2022=int(sum(r['voters'] for r in rows[0])), voters_2026=int(sum(r['voters'] for r in rows[1])), actual_two_party_margin_change_pp=r6(actual))
         for k in PARTS:
