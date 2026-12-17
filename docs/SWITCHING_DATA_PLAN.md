@@ -38,6 +38,16 @@ Republican. This release also corrects the NC pilot's party-only figure (+5.3,
 not +7.2). Oregon and Delaware publish 2022 only; Nevada blocked access. The Census download host, held
 after a single rate-limit response, is usable again for research downloads.
 
+**December 17, NC model** ([analysis](../data/switching-analysis/20261217-nc-model-01/)):
+a hierarchical ecological model of precinct Senate results on NC's counts of who
+voted by registered party x race x age (36 groups, county and precinct effects,
+overdispersion). It beats the party-only baseline on county holdout (8.2 vs 8.9
+points in 2022, 6.0 vs 6.9 in 2026). Turnout mix explains +9.3 points (county
+bootstrap 8.6-9.9) of the swing and vote choice +13.4; across four model variants
+turnout explains about 31-41%. Precinct data cannot separate white Democrats from
+white unaffiliated voters, and adding CES 2022 evidence for them barely moves the
+split. Precinct-level splits cover 1,033 matched precincts.
+
 ## Why current estimates are not reliable
 
 Before-and-after vote totals fit many different stories, including one with no

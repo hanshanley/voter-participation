@@ -16,7 +16,10 @@ finds turnout composition explains about 15-25% of the 2022-to-2026 Senate
 swing, with the rest within-group vote choice; precinct ecological inference
 failed its backtest and is not used for estimates. The [five-state analysis](data/switching-analysis/20261217-states-01/)
 extends the turnout-by-party method to CO, KY, LA and MD; other states do not
-publish turnout by registered party for both years.
+publish turnout by registered party for both years. The [NC model](data/switching-analysis/20261217-nc-model-01/)
+fits a validated hierarchical ecological model by party x race x age: turnout mix
+explains +9.3 points (8.6-9.9) of the swing, about 40%, with precinct-level splits.
+Next: the same model for states with precinct turnout by group in both years.
 
 ## December 16: 2026 group denominator and evidence tiers corrected
 

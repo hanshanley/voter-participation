@@ -1,0 +1,31 @@
+{
+  "README.txt": {
+    "bytes": 4924,
+    "sha256": "e7bb8e61ec26ef06668e210cadc131acd4b3622f8a3bb832d296c7eb75eefad0"
+  },
+  "complete-analysis.zip": {
+    "bytes": 89139624,
+    "sha256": "f4f7c85cb933848602e0ea1500d61389dcfb955122ab7b6dd2a89674e7fedca6",
+    "url": "https://github.com/hanshanley/voter-participation/releases/download/switching-analysis-20261217-nc-model-01/complete-analysis.zip"
+  },
+  "input-pins.json": {
+    "bytes": 284,
+    "sha256": "450a3ee8c777cc485271e4817cd6aac2c643006f42f6c5a135af70d5adee25ea"
+  },
+  "nc-cell-vote-shares.csv": {
+    "bytes": 2290,
+    "sha256": "4e99a7c16756079f3074d0a5c58ff9c48d07bb7e0dcb49de78db6424a6f0a46a"
+  },
+  "nc-ces-check.csv": {
+    "bytes": 437,
+    "sha256": "3e0f6e2fa0c142fa400228f2920ab6e655c191aac85cbe56e3a8a0f939c68241"
+  },
+  "nc-precinct-model-decomposition.csv": {
+    "bytes": 72025,
+    "sha256": "9dd5cccb0ac34bd435c43518ca9e371864bc129c8bf39cd1520eb12f8e438b5b"
+  },
+  "summary.json": {
+    "bytes": 9354,
+    "sha256": "197664f4381d6f7508c4829fa0a54d544966ad5262fa9178da2927370acfb86e"
+  }
+}

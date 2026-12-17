@@ -1,0 +1,359 @@
+{
+  "bootstrap_5_95": {
+    "observed_change_pp": [
+      21.117297,
+      24.193744
+    ],
+    "senate_rolloff_pp": [
+      -0.002028,
+      -0.000806
+    ],
+    "turnout_mix_pp": [
+      8.61426,
+      9.858492
+    ],
+    "vote_choice_pp": [
+      12.170541,
+      15.390065
+    ]
+  },
+  "bootstrap_draws": 40,
+  "cells": 36,
+  "ces_2022_check": [
+    {
+      "ces_respondents": 220,
+      "ces_two_party_d_pct": 92.544565,
+      "difference_pp": -17.930484,
+      "model_two_party_d_pct": 74.61408,
+      "party": "DEM",
+      "race": "W"
+    },
+    {
+      "ces_respondents": 123,
+      "ces_two_party_d_pct": 100.0,
+      "difference_pp": -5.752026,
+      "model_two_party_d_pct": 94.247974,
+      "party": "DEM",
+      "race": "B"
+    },
+    {
+      "ces_respondents": 16,
+      "ces_two_party_d_pct": 71.252471,
+      "difference_pp": 14.630822,
+      "model_two_party_d_pct": 85.883293,
+      "party": "DEM",
+      "race": "OTHER"
+    },
+    {
+      "ces_respondents": 256,
+      "ces_two_party_d_pct": 2.584353,
+      "difference_pp": -1.455057,
+      "model_two_party_d_pct": 1.129296,
+      "party": "REP",
+      "race": "W"
+    },
+    {
+      "ces_respondents": 6,
+      "ces_two_party_d_pct": 0.0,
+      "difference_pp": 10.150845,
+      "model_two_party_d_pct": 10.150845,
+      "party": "REP",
+      "race": "B"
+    },
+    {
+      "ces_respondents": 21,
+      "ces_two_party_d_pct": 1.938977,
+      "difference_pp": 0.792551,
+      "model_two_party_d_pct": 2.731528,
+      "party": "REP",
+      "race": "OTHER"
+    },
+    {
+      "ces_respondents": 292,
+      "ces_two_party_d_pct": 47.645658,
+      "difference_pp": 7.79975,
+      "model_two_party_d_pct": 55.445407,
+      "party": "OTHER",
+      "race": "W"
+    },
+    {
+      "ces_respondents": 26,
+      "ces_two_party_d_pct": 72.727214,
+      "difference_pp": 20.11356,
+      "model_two_party_d_pct": 92.840774,
+      "party": "OTHER",
+      "race": "B"
+    },
+    {
+      "ces_respondents": 43,
+      "ces_two_party_d_pct": 70.335408,
+      "difference_pp": 10.056853,
+      "model_two_party_d_pct": 80.392261,
+      "party": "OTHER",
+      "race": "OTHER"
+    }
+  ],
+  "contest": "US Senate, two-party, 2022 vs 2026",
+  "convergence": {
+    "compared_with_steps": 30000,
+    "decomposition_change_pp": {
+      "observed_change_pp": 0.22395,
+      "senate_rolloff_pp": 1.5e-05,
+      "turnout_mix_pp": -0.003653,
+      "vote_choice_pp": 0.227588
+    },
+    "max_group_share_change_pp": 0.217769,
+    "steps": 15000
+  },
+  "design_columns": [
+    "intercept",
+    "p:REP",
+    "p:OTHER",
+    "r:B",
+    "r:OTHER",
+    "a:Age 26 - 40",
+    "a:Age 41 - 65",
+    "a:Age Over 66",
+    "pr:REP|B",
+    "pr:REP|OTHER",
+    "pr:OTHER|B",
+    "pr:OTHER|OTHER",
+    "pa:REP|Age 26 - 40",
+    "pa:REP|Age 41 - 65",
+    "pa:REP|Age Over 66",
+    "pa:OTHER|Age 26 - 40",
+    "pa:OTHER|Age 41 - 65",
+    "pa:OTHER|Age Over 66",
+    "ra:B|Age 26 - 40",
+    "ra:B|Age 41 - 65",
+    "ra:B|Age Over 66",
+    "ra:OTHER|Age 26 - 40",
+    "ra:OTHER|Age 41 - 65",
+    "ra:OTHER|Age Over 66"
+  ],
+  "dispersion": {
+    "2022": 256.9909420665668,
+    "2026": 171.99474115461524
+  },
+  "holdout_by_county": {
+    "2022": {
+      "county_race_effects": {
+        "median_abs_error_pp": 4.873703,
+        "units": 1269,
+        "vote_weighted_mae_pp": 8.458369
+      },
+      "county_race_effects_ces_2022": {
+        "median_abs_error_pp": 4.959023,
+        "units": 1269,
+        "vote_weighted_mae_pp": 8.343162
+      },
+      "party_only_baseline": {
+        "median_abs_error_pp": 6.095243,
+        "units": 1269,
+        "vote_weighted_mae_pp": 8.930262
+      },
+      "party_race_age_model": {
+        "median_abs_error_pp": 5.092018,
+        "units": 1269,
+        "vote_weighted_mae_pp": 8.17431
+      }
+    },
+    "2026": {
+      "county_race_effects": {
+        "median_abs_error_pp": 4.599421,
+        "units": 1414,
+        "vote_weighted_mae_pp": 6.308533
+      },
+      "county_race_effects_ces_2022": {
+        "median_abs_error_pp": 4.599421,
+        "units": 1414,
+        "vote_weighted_mae_pp": 6.308533
+      },
+      "party_only_baseline": {
+        "median_abs_error_pp": 5.466451,
+        "units": 1414,
+        "vote_weighted_mae_pp": 6.909893
+      },
+      "party_race_age_model": {
+        "median_abs_error_pp": 4.704837,
+        "units": 1414,
+        "vote_weighted_mae_pp": 5.955573
+      }
+    }
+  },
+  "individual_records_used": false,
+  "interpretation": {
+    "senate_rolloff": "change in the share of credited voters casting a D or R Senate vote",
+    "turnout_mix": "who voted, by registered party x race x age (observed counts)",
+    "vote_choice": "modeled change in each group's two-party Democratic share; includes switching, within-group differences in who turned out, and candidate effects"
+  },
+  "matched_precincts": 1033,
+  "primary_variant": {
+    "chosen_before_decomposition_by": "mean county-holdout error across years",
+    "lowest_mean_holdout_variant": "party_race_age_model",
+    "name": "party_race_age_model"
+  },
+  "sensitivity": {
+    "county_race_effects": {
+      "decomposition": {
+        "observed_change_pp": 22.838623,
+        "senate_rolloff_pp": -0.001501,
+        "turnout_mix_pp": 9.428107,
+        "vote_choice_pp": 13.412017
+      },
+      "holdout_vote_weighted_mae_pp": {
+        "2022": 8.458369,
+        "2026": 6.308533
+      },
+      "party_race_two_party_d_pct": {
+        "2022": {
+          "DEM|B": 95.261016,
+          "DEM|OTHER": 86.136413,
+          "DEM|W": 73.479738,
+          "OTHER|B": 93.68596,
+          "OTHER|OTHER": 81.499379,
+          "OTHER|W": 55.225368,
+          "REP|B": 10.786524,
+          "REP|OTHER": 2.686011,
+          "REP|W": 1.116214
+        },
+        "2026": {
+          "DEM|B": 97.0465,
+          "DEM|OTHER": 95.398019,
+          "DEM|W": 90.495188,
+          "OTHER|B": 95.23336,
+          "OTHER|OTHER": 89.442966,
+          "OTHER|W": 69.945074,
+          "REP|B": 0.236209,
+          "REP|OTHER": 0.082033,
+          "REP|W": 0.034975
+        }
+      }
+    },
+    "county_race_effects_ces_2022": {
+      "decomposition": {
+        "observed_change_pp": 22.218501,
+        "senate_rolloff_pp": -0.001558,
+        "turnout_mix_pp": 8.454294,
+        "vote_choice_pp": 13.765765
+      },
+      "holdout_vote_weighted_mae_pp": {
+        "2022": 8.343162,
+        "2026": 6.308533
+      },
+      "party_race_two_party_d_pct": {
+        "2022": {
+          "DEM|B": 98.323451,
+          "DEM|OTHER": 87.814979,
+          "DEM|W": 88.438014,
+          "OTHER|B": 76.991781,
+          "OTHER|OTHER": 69.42228,
+          "OTHER|W": 46.536014,
+          "REP|B": 17.839534,
+          "REP|OTHER": 2.022874,
+          "REP|W": 2.349796
+        },
+        "2026": {
+          "DEM|B": 97.0465,
+          "DEM|OTHER": 95.398019,
+          "DEM|W": 90.495188,
+          "OTHER|B": 95.23336,
+          "OTHER|OTHER": 89.442966,
+          "OTHER|W": 69.945074,
+          "REP|B": 0.236209,
+          "REP|OTHER": 0.082033,
+          "REP|W": 0.034975
+        }
+      }
+    },
+    "party_only_baseline": {
+      "decomposition": {
+        "observed_change_pp": 22.866905,
+        "senate_rolloff_pp": -0.001498,
+        "turnout_mix_pp": 7.03124,
+        "vote_choice_pp": 15.837163
+      },
+      "holdout_vote_weighted_mae_pp": {
+        "2022": 8.930262,
+        "2026": 6.909893
+      },
+      "party_race_two_party_d_pct": {
+        "2022": {
+          "DEM|B": 89.465964,
+          "DEM|OTHER": 90.521143,
+          "DEM|W": 89.933965,
+          "OTHER|B": 59.928644,
+          "OTHER|OTHER": 59.960274,
+          "OTHER|W": 55.481274,
+          "REP|B": 0.010442,
+          "REP|OTHER": 0.008811,
+          "REP|W": 0.008175
+        },
+        "2026": {
+          "DEM|B": 96.864658,
+          "DEM|OTHER": 97.175982,
+          "DEM|W": 97.206362,
+          "OTHER|B": 74.919194,
+          "OTHER|OTHER": 74.917045,
+          "OTHER|W": 72.167063,
+          "REP|B": 0.55664,
+          "REP|OTHER": 0.482336,
+          "REP|W": 0.445539
+        }
+      }
+    },
+    "party_race_age_model": {
+      "decomposition": {
+        "observed_change_pp": 22.686003,
+        "senate_rolloff_pp": -0.001499,
+        "turnout_mix_pp": 9.271337,
+        "vote_choice_pp": 13.416165
+      },
+      "holdout_vote_weighted_mae_pp": {
+        "2022": 8.17431,
+        "2026": 5.955573
+      },
+      "party_race_two_party_d_pct": {
+        "2022": {
+          "DEM|B": 94.247974,
+          "DEM|OTHER": 85.883293,
+          "DEM|W": 74.61408,
+          "OTHER|B": 92.840774,
+          "OTHER|OTHER": 80.392261,
+          "OTHER|W": 55.445407,
+          "REP|B": 10.150845,
+          "REP|OTHER": 2.731528,
+          "REP|W": 1.129296
+        },
+        "2026": {
+          "DEM|B": 96.064285,
+          "DEM|OTHER": 95.16515,
+          "DEM|W": 91.596003,
+          "OTHER|B": 94.175281,
+          "OTHER|OTHER": 88.067785,
+          "OTHER|W": 70.104439,
+          "REP|B": 0.802294,
+          "REP|OTHER": 0.292799,
+          "REP|W": 0.148216
+        }
+      }
+    }
+  },
+  "state": "NC",
+  "statewide_decomposition": {
+    "observed_change_pp": 22.686003,
+    "senate_rolloff_pp": -0.001499,
+    "turnout_mix_pp": 9.271337,
+    "vote_choice_pp": 13.416165
+  },
+  "units": {
+    "2022": {
+      "precincts": 1225,
+      "total": 1269
+    },
+    "2026": {
+      "precincts": 1380,
+      "total": 1414
+    }
+  }
+}

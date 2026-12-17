@@ -1,0 +1,10 @@
+{
+ "ces2022-nc-party-race-cells.csv": {
+  "bytes": 330,
+  "sha256": "644cad09e5c25474c25d865311f24443adb75fb04329e05f6cac36918523662a"
+ },
+ "first-batch-complete-analysis.zip": {
+  "bytes": 89054058,
+  "sha256": "873112abdc0f7fc3f50e81bbe78e59e3492ff5b32475934c80b12367a9ace2b5"
+ }
+}

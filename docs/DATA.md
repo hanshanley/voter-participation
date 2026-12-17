@@ -1,5 +1,14 @@
 # Complete analysis downloads
 
+## Switching vs stay-home: North Carolina hierarchical model
+
+[NC model](../data/switching-analysis/20261217-nc-model-01/): precinct Senate results
+modeled on who voted by registered party x race x age in 2022 and 2026, validated
+on held-out counties. Turnout mix explains +9.3 points (8.6-9.9) of the +22.7-point
+swing; within-group vote choice +13.4. Includes 36 group vote shares, 1,033 precinct
+splits, four sensitivity variants and a CES 2022 check. Complete ZIP (pinned inputs,
+CES weighted cells, code, tests, offline `reproduce.py`) is a GitHub release asset.
+
 ## Switching vs stay-home: turnout by registered party in five states
 
 [Five-state analysis](../data/switching-analysis/20261217-states-01/): official
