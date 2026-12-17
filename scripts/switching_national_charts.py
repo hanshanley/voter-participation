@@ -159,8 +159,44 @@ def county_map(raw, out):
     return shown
 
 
+
+def party_chart(out):
+    """Composition contribution (points of margin) with and without the party layer, for states with voters by party."""
+    path = out / 'party-adjusted-decomposition.csv'
+    if not path.exists():return []
+    party = [r for r in read_csv(path) if len(r['scope']) == 2]; base = {r['scope']:r for r in read_csv(out / 'swing-decomposition-by-state.csv')}
+    rows = []
+    for r in party:
+        b = base[r['scope']]
+        rows.append(dict(state=r['scope'], swing=float(r['modeled_change_pp']),
+                         without=float(b['population_change_pp']) + float(b['differential_turnout_pp']),
+                         with_party=float(r['population_registration_pp']) + float(r['differential_turnout_pp']),
+                         lo=float(r['composition_5pct']), hi=float(r['composition_95pct'])))
+    rows.sort(key=lambda r:r['with_party'] - r['without'])
+    fig = plt.figure(figsize=(12, 6.2)); ax = fig.add_axes([0.2, 0.2, 0.74, 0.55]); y = np.arange(len(rows))
+    for i, r in enumerate(rows):
+        ax.plot([r['without'], r['with_party']], [i, i], color=GRID, linewidth=2, zorder=1)
+        ax.hlines(i, r['lo'], r['hi'], color=BLUE, linewidth=5, alpha=0.3, zorder=2)
+        ax.annotate(f"swing +{r['swing']:.0f}", (max(r['without'], r['with_party'], r['hi']) + 0.4, i), va='center', fontsize=11, color=MUTED)
+    ax.scatter([r['without'] for r in rows], y, s=70, color=MUTED, zorder=3, label='Race x age x degree only')
+    ax.scatter([r['with_party'] for r in rows], y, s=70, color=BLUE, zorder=3, label='Adding registered party')
+    ax.axvline(0, color=TEXT, linewidth=1); ax.set_yticks(y, [NAMES[r['state']] for r in rows], fontsize=13); ax.tick_params(axis='y', length=0)
+    ax.tick_params(axis='x', labelsize=12); ax.grid(axis='x', color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    for side in ('top', 'right', 'left'):ax.spines[side].set_visible(False)
+    ax.set_xlabel('Contribution of who voted to the change in Democratic two-party margin (points)', fontsize=13, color=MUTED)
+    handles, labels = ax.get_legend_handles_labels()
+    fig.legend(handles, labels, loc='upper left', bbox_to_anchor=(0.015, 0.85), ncol=2, frameon=False, fontsize=12)
+    ax.set_xlim(min(0, min(r['without'] for r in rows)) - 1, max(max(r['hi'], r['with_party']) for r in rows) + 4)
+    fig.text(0.02, 0.93, 'Counting registered party changes how much turnout mattered, in both directions', fontsize=19, weight='bold')
+    fig.text(0.02, 0.88, 'States that publish county counts of who voted by registered party in 2022 and 2026', fontsize=13, color=MUTED)
+    fig.text(0.02, 0.03, 'Blue bars: 5-95% bootstrap range with party. Who voted includes population and registration change. Source: official county turnout by party '
+             '(NC, LA, MD, CO);\nNPR/AP county results; ACS; CES 2022 validated voters by official registration. Ecological estimates.', fontsize=10.5, color=MUTED)
+    save(fig, out, 'party-adjusted-turnout-contribution')
+    return rows
+
 if __name__ == '__main__':
     raw, out = Path(sys.argv[1]), Path(sys.argv[2]); style()
     plotted = state_chart(read_csv(out / 'swing-decomposition-by-state.csv'), out)
     shown = county_map(raw, out)
-    (out / 'chart-data-state-swing.json').write_text(json.dumps(dict(states=plotted, counties_colored=shown), indent=1) + '\n')
+    party_rows = party_chart(out)
+    (out / 'chart-data-state-swing.json').write_text(json.dumps(dict(states=plotted, counties_colored=shown, party=party_rows), indent=1) + '\n')

@@ -1,0 +1,71 @@
+{
+  "README.txt": {
+    "bytes": 9562,
+    "sha256": "77f0bc884cb7df2e0d3564493b4e70ef1c7c221c8a1056b4a58805492ca19346"
+  },
+  "chart-data-state-swing.json": {
+    "bytes": 5990,
+    "sha256": "50e0e81d7a9182c89f0d3ee3833bf6e29869cf2956c2fa58c885acbd2ba1b244"
+  },
+  "complete-analysis.zip": {
+    "bytes": 104426625,
+    "sha256": "ba867429fa68180540596c41b2de2b881c96bd3265be84eb2a1c0c7d4d7e61ef",
+    "url": "https://github.com/hanshanley/voter-participation/releases/download/switching-analysis-20261217-national-03/complete-analysis.zip"
+  },
+  "county-swing-decomposition.csv": {
+    "bytes": 366439,
+    "sha256": "d689b19f96203c8b2c17a10dcd40f5cc09621a8be9802928501b021ab3191a4d"
+  },
+  "county-turnout-contribution-map.png": {
+    "bytes": 576446,
+    "sha256": "e651bb2d510d358552f88278afc973ad78b706c04cff2e9fe080359eab36d553"
+  },
+  "county-turnout-contribution-map.svg": {
+    "bytes": 1963677,
+    "sha256": "ba2f1339d83909deaad6163a4a249ecce42b641346aadcc8cf063315c8999880"
+  },
+  "group-turnout-and-vote.csv": {
+    "bytes": 81395,
+    "sha256": "0e39fc98078856ec8e447ec4c38a837cd8306cf4ea68bc1c5276dbfa76c7a468"
+  },
+  "input-pins.json": {
+    "bytes": 24167,
+    "sha256": "29d89a37a46013a2f083b964cb09578234dd253d3315c1a5adaca2da1651274e"
+  },
+  "party-adjusted-decomposition.csv": {
+    "bytes": 1516,
+    "sha256": "c6eba2489c304d9e91e57de2d7ea6ec868f8b8010ba90bdb16199a66bbeeb414"
+  },
+  "party-adjusted-turnout-contribution.png": {
+    "bytes": 146025,
+    "sha256": "a85304aea0de4dbf04482190df48a4f2c1c72974863e9b6b6772d7cc881a1272"
+  },
+  "party-adjusted-turnout-contribution.svg": {
+    "bytes": 14826,
+    "sha256": "f864adcb64eb933fa500169bd2c549ce3b5a97270eb8a1bc4c6736e54ffca0a6"
+  },
+  "party-composition.csv": {
+    "bytes": 1075,
+    "sha256": "83574c85de2cff5701f57f9e28b14849058d6b1c25eb55a4dce6c5a322e2106c"
+  },
+  "state-swing-composition-vs-choice.png": {
+    "bytes": 393744,
+    "sha256": "6bda73f6119baf6d48003c78dffcbe8cd19829cf139c33ef99c257742a13595b"
+  },
+  "state-swing-composition-vs-choice.svg": {
+    "bytes": 59833,
+    "sha256": "a9e1a66ffdbaa0b770899a906f646de8ba8dd3be8d73a4a3a772ea0ce4ba9c57"
+  },
+  "summary.json": {
+    "bytes": 15784,
+    "sha256": "db2054ea1dba7c8de18350c768e5be118253f4cc7c80898f2f38ba5b44f504c8"
+  },
+  "swing-decomposition-by-state.csv": {
+    "bytes": 10796,
+    "sha256": "8c095c0cc404552bfca811e58cb49677bc1948b3e6545e6f202e06b90f1822ba"
+  },
+  "validation.json": {
+    "bytes": 10838,
+    "sha256": "021aed4d742f97294e305ce8000ae8fce7f1dfa9ad88a6dcbbf48e92b1a85cec"
+  }
+}

@@ -58,6 +58,16 @@ swing. Modeled changes in the White and Black shares of voters match official NC
 points. Party registration is not in the groups; the NC precinct model shows that omission understates the
 turnout share (41% vs 29% in NC).
 
+**December 17, registered party** ([analysis](../data/switching-analysis/20261217-national-03/)): without party,
+turnout differences between Democrats and Republicans inside a demographic group count as vote choice (in NC the
+precinct model gives 26% for who voted without party and 41% with it). A party layer now uses official county counts
+of who voted by party in NC, LA, MD and CO; given only county totals it reproduces NC's precinct result (9.28 vs 9.27
+points). Party raises the turnout share in NC (28% to 40%) and CO (31% to 57%) and lowers it in LA (34% to 24%);
+nationally 32.5% becomes 33.4%. A search of all party-registration states found no other state publishing county voters
+by party for both years (AZ, FL, IA, MA, NV and NY refused automated access). Estimating voters by party from
+registration alone failed validation in NC, LA and MD and is not used; voter files with vote history (decision D1)
+remain the only route to party turnout in other states.
+
 ## Why current estimates are not reliable
 
 Before-and-after vote totals fit many different stories, including one with no

@@ -380,10 +380,13 @@ def anchored_year(rows, states, cps=(), ces=(), steps=4000):
 
 # ---------------------------------------------------------------- pipeline
 
+PARTY_REGISTRATION_STATES = ('AK', 'AZ', 'CA', 'CO', 'CT', 'DE', 'DC', 'FL', 'IA', 'ID', 'KS', 'KY', 'LA', 'ME', 'MD', 'MA', 'NE', 'NV', 'NH', 'NJ',
+                             'NM', 'NY', 'NC', 'OK', 'OR', 'PA', 'RI', 'SD', 'UT', 'WV', 'WY')
 CES_FILES = {'2022':'ces2022-validated-contest-cells.csv', '2024':'ces2024-validated-president-cells.csv'}
 CPS_FILE = 'cps-state-demographic-participation.csv'
 DRAWS, FOLDS, FIRST_SEED = 40, 5, 1000
 PARTS = ('observed_change_pp', 'population_change_pp', 'differential_turnout_pp', 'vote_choice_pp')
+SHARE_MIN_SWING = 5.0  # composition shares are not reported for smaller swings (unstable ratios)
 
 
 def r6(x):
@@ -408,6 +411,13 @@ def extract_ces(inputs, ces2022, ces2024):
     cells24 = ces_cells(ces2024, {s:'P' for s in FIPS}, year='2024', item_for=lambda s, row:{'1':'D', '2':'R'}.get(row['CC24_410']))
     for year, cells in (('2022', cells22), ('2024', cells24)):
         write_csv(Path(inputs) / CES_FILES[year], [dict(c, weighted_d=r6(c['weighted_d']), weighted_two_party=r6(c['weighted_two_party'])) for c in cells])
+    from scripts import switching_national_party as party
+    def item(state, row):
+        field, party_field = CES_CONTEST[chosen[state].split('/')[0]]; answer = row.get(field, '')
+        if not answer.isdigit():return None
+        name = row.get(party_field.format(answer), '')
+        return 'D' if name.startswith('Democrat') else 'R' if name.startswith('Republican') else None
+    party.extract_ces_party(ces2022, inputs, chosen, dict(fips=FIPS, item=item), {FIPS[s] for s in PARTY_REGISTRATION_STATES})
     return len(cells22), len(cells24)
 
 
@@ -600,7 +610,13 @@ def _bootstrap_draw(seed):
     a22 = anchored_year(rows['2022'], states, cps=cps, ces=ces)
     e22 = fit_year(rows['2022'], states); e26 = fit_year(rows['2026'], states)
     b26 = stable_bias_year(rows['2026'], states, a22, e22, e26)
-    return seed, summarize(a22, b26, states)
+    result = summarize(a22, b26, states)
+    if _BOOT.get('party'):
+        from scripts import switching_national_party as party
+        ctx = _BOOT['party']; cells = [dict(c, weighted_d=rng.binomial(c['respondents'], c['weighted_d'] / c['weighted_two_party']) / max(c['respondents'], 1) * c['weighted_two_party'])
+                                      if c['weighted_two_party'] else c for c in ctx['cells']]
+        result['party'] = party.combined({'2022':a22, '2026':b26, 'states':states}, rows, ctx['counts'], ctx['priors'], cells, GROUPS, RACES)
+    return seed, result
 
 
 def summarize(a22, b26, states):
@@ -618,9 +634,9 @@ def summarize(a22, b26, states):
     return out
 
 
-def bootstrap(data, states, cps, ces, draws, workers):
+def bootstrap(data, states, cps, ces, draws, workers, party_context=None):
     import multiprocessing as mp
-    _BOOT.update(data=data, states=states, cps=cps, ces=ces)
+    _BOOT.update(data=data, states=states, cps=cps, ces=ces, party=party_context)
     seeds = list(range(FIRST_SEED, FIRST_SEED + draws))
     if workers <= 1:return [_bootstrap_draw(s)[1] for s in seeds]
     with mp.get_context('fork').Pool(workers) as pool:results = dict(pool.map(_bootstrap_draw, seeds))
@@ -648,9 +664,9 @@ def tables(chosen, data, states, a22, b26, panel26, draws):
             name = 'modeled_change_pp' if k == 'observed_change_pp' else k
             row[name] = r6(point[k]); lo, hi = interval([b[k] for b in boot]) if boot else (None, None)
             row[name.replace('_pp', '_5pct')], row[name.replace('_pp', '_95pct')] = lo, hi
-        big = abs(point['observed_change_pp']) >= 3
+        big = abs(point['observed_change_pp']) >= SHARE_MIN_SWING
         row['composition_share_of_modeled_change_pct'] = r6(100 * (point['population_change_pp'] + point['differential_turnout_pp']) / point['observed_change_pp']) if big else None
-        shares = [100 * (b['population_change_pp'] + b['differential_turnout_pp']) / b['observed_change_pp'] for b in boot if abs(b['observed_change_pp']) >= 3]
+        shares = [100 * (b['population_change_pp'] + b['differential_turnout_pp']) / b['observed_change_pp'] for b in boot if abs(b['observed_change_pp']) >= SHARE_MIN_SWING]
         row['composition_share_5pct'], row['composition_share_95pct'] = interval(shares) if big and shares else (None, None)
         row['panel_prior_differential_turnout_pp'] = r6(panel['differential_turnout_pp']); row['panel_prior_vote_choice_pp'] = r6(panel['vote_choice_pp'])
         scope_rows.append(row)
@@ -682,6 +698,36 @@ def tables(chosen, data, states, a22, b26, panel26, draws):
     return scope_rows, group_rows, county_rows
 
 
+
+def party_tables(point, draws, scope_rows, chosen):
+    interval = lambda v:[r6(np.percentile(v, 5)), r6(np.percentile(v, 95))] if v else [None, None]
+    base = {r['scope']:r for r in scope_rows}; rows = []
+    keys = ('observed_change_pp', 'population_registration_pp', 'differential_turnout_pp', 'vote_choice_pp')
+    for scope in ['ALL'] + sorted(point['states']):
+        value = point['national'] if scope == 'ALL' else point['states'][scope]
+        boot = [d['party']['national'] if scope == 'ALL' else d['party']['states'].get(scope) for d in draws if d.get('party')]
+        boot = [b for b in boot if b]
+        row = dict(scope='All 50 states and DC, party-adjusted' if scope == 'ALL' else scope,
+                   units_with_party=sum(c['units'] for c in point['coverage'].values()) if scope == 'ALL' else point['coverage'][scope]['units'],
+                   voters_by_party='official county counts')
+        for k in keys:
+            name = 'modeled_change_pp' if k == 'observed_change_pp' else k
+            row[name] = r6(value[k]); row[name.replace('_pp', '_5pct')], row[name.replace('_pp', '_95pct')] = interval([b[k] for b in boot])
+        share = lambda d:100 * (d['population_registration_pp'] + d['differential_turnout_pp']) / d['observed_change_pp']
+        comp = lambda d:d['population_registration_pp'] + d['differential_turnout_pp']
+        row['composition_pp'] = r6(comp(value)); row['composition_5pct'], row['composition_95pct'] = interval([comp(b) for b in boot])
+        big = abs(value['observed_change_pp']) >= SHARE_MIN_SWING
+        row['composition_share_pct'] = r6(share(value)) if big else None
+        row['composition_share_5pct'], row['composition_share_95pct'] = interval([share(b) for b in boot if abs(b['observed_change_pp']) >= SHARE_MIN_SWING]) if big else (None, None)
+        reference = base['All 50 states and DC' if scope == 'ALL' else scope]
+        row['without_party_composition_share_pct'] = reference['composition_share_of_modeled_change_pct']
+        rows.append(row)
+    composition = [dict(state=state, year=year, party=p, voter_share_pct=r6(v['voter_share_pct']), turnout_pct=r6(v['turnout_pct']),
+                        dem_two_party_pct=r6(v['dem_two_party_pct']))
+                   for state, years in sorted(point['parties'].items()) for year, parties in years.items() for p, v in parties.items()]
+    return rows, composition
+
+
 def build(inputs, output, workers=8, draws=DRAWS, validate=True):
     inputs = Path(inputs)
     for name, expected in json.loads((inputs / 'input-pins.json').read_text()).items():
@@ -695,25 +741,47 @@ def build(inputs, output, workers=8, draws=DRAWS, validate=True):
     panel26 = fit_year(data['2026'], states, center=dict(turnout=a22['turnout'], choice=a22['choice']))
     e22 = fit_year(data['2022'], states); e26 = fit_year(data['2026'], states)
     b26 = stable_bias_year(data['2026'], states, a22, e22, e26)
-    draws_out = bootstrap(data, states, cps, ces, draws, workers)
+    from scripts import switching_national_party as party
+    party_ctx, party_point = None, None
+    if (inputs / party.PRIOR_FILE).exists():
+        party_ctx = dict(counts=party.party_counts(inputs), priors=party.read_priors(inputs / party.PRIOR_FILE, GROUPS), cells=party.read_cells(inputs / party.CELL_FILE))
+        turnout_cells = party.read_turnout_cells(inputs / party.TURNOUT_FILE)
+        party_point = party.combined({'2022':a22, '2026':b26, 'states':states}, data, party_ctx['counts'], party_ctx['priors'], party_ctx['cells'], GROUPS, RACES)
+    draws_out = bootstrap(data, states, cps, ces, draws, workers, party_context=party_ctx)
     scope_rows, group_rows, county_rows = tables(chosen, data, states, a22, b26, panel26, draws_out)
     output = Path(output); output.mkdir(parents=True)
     write_csv(output / 'swing-decomposition-by-state.csv', scope_rows)
     write_csv(output / 'group-turnout-and-vote.csv', group_rows)
     write_csv(output / 'county-swing-decomposition.csv', county_rows)
+    party_rows = []
+    if party_point:
+        party_rows, composition_rows = party_tables(party_point, draws_out, scope_rows, chosen)
+        write_csv(output / 'party-adjusted-decomposition.csv', party_rows); write_csv(output / 'party-composition.csv', composition_rows)
     validation = {}
     if validate:
         validation = dict(official_composition=official_validation(inputs, data, {'2022':a22, '2026':b26}),
                           county_holdout=county_holdout(data, states, cps, ces),
                           ces_2022=survey_scores(dict(without_ces=anchored_year(data['2022'], states, cps=cps), with_ces=a22), states, cells22),
                           pseudo_2026_test_on_2024=pseudo_2024(inputs, data, states, a22, e22, cells22, cells24))
+        if party_point:
+            validation['party_registration_only_test'] = dict(
+                note='Voters by party estimated from county registration alone vs official voters by party; registration-only estimates are not used',
+                states=party.registration_test({'2022':a22, '2026':b26, 'states':states}, data, party_ctx['counts'], party_ctx['priors'], party_ctx['cells'],
+                                               turnout_cells, GROUPS, RACES))
+        reference = inputs / 'reference' / 'nc-model-01-summary.json'
+        if party_point and 'NC' in party_point['states'] and reference.exists():
+            nc = json.loads(reference.read_text())['statewide_decomposition']; layer = party_point['states']['NC']
+            validation['party_layer_vs_nc_precinct_model'] = dict(
+                note='NC Senate: party layer with county party totals only vs precinct model with the official party x race x age joint',
+                party_layer=dict(composition_pp=r6(layer['population_registration_pp'] + layer['differential_turnout_pp']), modeled_change_pp=r6(layer['observed_change_pp'])),
+                precinct_model=dict(composition_pp=r6(nc['turnout_mix_pp']), modeled_change_pp=r6(nc['observed_change_pp'])))
         (output / 'validation.json').write_text(json.dumps(validation, indent=1, sort_keys=True) + '\n')
     national = scope_rows[0]
     summary = dict(
         question='How much of the 2022-to-2026 midterm swing came from who voted versus how groups voted?',
         coverage=dict(jurisdictions=len(states), units=len(data['2022']), contests={s:chosen[s] for s in states},
                       cross_office=[s for s in states if '/' in chosen[s]]),
-        national=national, same_office=scope_rows[1], groups=[g for g in group_rows if g['scope'] == 'All 50 states and DC'],
+        national=national, same_office=scope_rows[1], party_adjusted=party_rows[0] if party_rows else None, groups=[g for g in group_rows if g['scope'] == 'All 50 states and DC'],
         bootstrap=dict(draws=len(draws_out), resampling='counties within states; CES and CPS cells redrawn binomially'),
         method=dict(groups='race (5) x age (4) x college degree (2) = 40', turnout='county voters / ACS citizen adults; CPS 2022 anchors',
                     calibration='both years: group effects fixed, unit effects and a per-state shift refitted so modeled results match official results',
@@ -729,8 +797,10 @@ def build(inputs, output, workers=8, draws=DRAWS, validate=True):
 
 
 REPRODUCE = '''"""Offline replay: verify checksums, block network and subprocesses, rerun the full model, compare every output."""
-import csv, hashlib, io, json, math, os, socket, subprocess, sys, tempfile
+import csv, hashlib, io, json, math, os, socket, ssl, subprocess, sys, tempfile
 from pathlib import Path
+for module in ('pdfplumber', 'openpyxl', 'xlrd'):
+    __import__(module)  # load readers (and anything they import) before network access is blocked
 root = Path(__file__).resolve().parent
 for name, pin in json.loads((root / 'checksums.json').read_text()).items():
     body = (root / name).read_bytes()
@@ -765,8 +835,9 @@ with tempfile.TemporaryDirectory() as temporary:
 if attempts:raise RuntimeError('Unexpected external operations')
 print(json.dumps(dict(status='pass', outputs=len(expected), byte_identical=exact, tolerance='rel 1e-3 or abs 0.1', external_operations=0)))
 '''
-CODE = ('scripts/switching_national_model.py', 'scripts/switching_national_acs.py', 'scripts/switching_national_charts.py',
-        'scripts/vendor_pyshp/shapefile.py', 'scripts/vendor_pyshp/LICENSE.TXT', 'tests/test_switching_national_model.py')
+CODE = ('scripts/switching_national_model.py', 'scripts/switching_national_acs.py', 'scripts/switching_national_party.py', 'scripts/switching_national_charts.py',
+        'scripts/vendor_pyshp/shapefile.py', 'scripts/vendor_pyshp/LICENSE.TXT', 'tests/test_switching_national_model.py',
+        'tests/test_switching_national_party.py')
 
 
 def package(repository, inputs, readme, results, figures, output):
