@@ -17,6 +17,16 @@ CES 2026 and Pew 2026 (not yet published).
 D4. Retry the NC SBE boundary files behind the December 11 stop: allow or skip
 (default: skip).
 
+**December 17, first analysis** ([NC pilot](../data/switching-analysis/20261217-01/)):
+observed NC turnout by registered party moved sharply toward Democrats
+(Democrats 51.3% to 62.2%, Republicans 58.6% to 53.2%). Holding each party's 2022
+vote margin fixed, that turnout composition explains +3.7 to +5.7 points of the
++22.8-point Senate margin swing; +17.1 to +19.2 points is vote-choice change
+within registration groups (switching, unaffiliated shift, candidate effects).
+Precinct ecological inference failed its 2020-to-2022 backtest against Pew and
+is published only as a documented failure. The Census download host, held
+after a single rate-limit response, is usable again for research downloads.
+
 ## Why current estimates are not reliable
 
 Before-and-after vote totals fit many different stories, including one with no

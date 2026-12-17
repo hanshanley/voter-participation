@@ -1,0 +1,243 @@
+{
+  "backtest_2020_to_2022": {
+    "after": "2022",
+    "before": "2020",
+    "clean_counties": 48,
+    "half_even_counties": {
+      "crossover_pct": 0.595883,
+      "dem_loyalty_pct": 98.853568,
+      "dem_to_turnout_pct": 63.304908,
+      "entry_margin_pp": 0.0,
+      "precincts": 504,
+      "rep_loyalty_pct": 96.748919,
+      "rep_to_turnout_pct": 70.952102,
+      "stay_home_margin_pp": 1.587141,
+      "switching_margin_pp": 0.571084,
+      "transition": {
+        "A": {
+          "A": 1.0,
+          "D": 0.0,
+          "O": 0.0,
+          "R": 0.0
+        },
+        "D": {
+          "A": 0.366951,
+          "D": 0.625792,
+          "O": 0.007257,
+          "R": 0.0
+        },
+        "O": {
+          "A": 0.13768,
+          "D": 0.552667,
+          "O": 0.309652,
+          "R": 0.0
+        },
+        "R": {
+          "A": 0.290479,
+          "D": 0.006704,
+          "O": 0.016363,
+          "R": 0.686454
+        }
+      }
+    },
+    "half_odd_counties": {
+      "crossover_pct": 4.54665,
+      "dem_loyalty_pct": 100.0,
+      "dem_to_turnout_pct": 54.065998,
+      "entry_margin_pp": 0.0,
+      "precincts": 524,
+      "rep_loyalty_pct": 90.175361,
+      "rep_to_turnout_pct": 77.154215,
+      "stay_home_margin_pp": -2.94497,
+      "switching_margin_pp": 4.329778,
+      "transition": {
+        "A": {
+          "A": 1.0,
+          "D": 0.0,
+          "O": 0.0,
+          "R": 0.0
+        },
+        "D": {
+          "A": 0.45934,
+          "D": 0.54066,
+          "O": 0.0,
+          "R": 0.0
+        },
+        "O": {
+          "A": 0.718607,
+          "D": 0.168419,
+          "O": 0.112975,
+          "R": 0.0
+        },
+        "R": {
+          "A": 0.228458,
+          "D": 0.049742,
+          "O": 0.02606,
+          "R": 0.695741
+        }
+      }
+    },
+    "pooled": {
+      "crossover_pct": 2.14885,
+      "dem_loyalty_pct": 99.882302,
+      "dem_to_turnout_pct": 59.144127,
+      "entry_margin_pp": 0.0,
+      "precincts": 1028,
+      "rep_loyalty_pct": 93.916398,
+      "rep_to_turnout_pct": 73.561002,
+      "stay_home_margin_pp": -0.381005,
+      "switching_margin_pp": 2.052089,
+      "transition": {
+        "A": {
+          "A": 1.0,
+          "D": 0.0,
+          "O": 0.0,
+          "R": 0.0
+        },
+        "D": {
+          "A": 0.408559,
+          "D": 0.590745,
+          "O": 0.000696,
+          "R": 0.0
+        },
+        "O": {
+          "A": 0.294871,
+          "D": 0.420019,
+          "O": 0.28511,
+          "R": 0.0
+        },
+        "R": {
+          "A": 0.26439,
+          "D": 0.023848,
+          "O": 0.020904,
+          "R": 0.690858
+        }
+      }
+    }
+  },
+  "current_2022_to_2026": {
+    "after": "2026",
+    "before": "2022",
+    "clean_counties": 52,
+    "half_even_counties": {
+      "crossover_pct": 0.0,
+      "dem_loyalty_pct": 100.0,
+      "dem_to_turnout_pct": 100.0,
+      "entry_margin_pp": 7.540316,
+      "precincts": 598,
+      "rep_loyalty_pct": 98.450956,
+      "rep_to_turnout_pct": 89.373133,
+      "stay_home_margin_pp": 2.881702,
+      "switching_margin_pp": 0.0,
+      "transition": {
+        "A": {
+          "A": 0.841697,
+          "D": 0.143774,
+          "O": 0.012836,
+          "R": 0.001693
+        },
+        "D": {
+          "A": 0.0,
+          "D": 1.0,
+          "O": 0.0,
+          "R": 0.0
+        },
+        "O": {
+          "A": 0.577163,
+          "D": 0.116474,
+          "O": 0.306363,
+          "R": 0.0
+        },
+        "R": {
+          "A": 0.106269,
+          "D": 0.0,
+          "O": 0.013844,
+          "R": 0.879887
+        }
+      }
+    },
+    "half_odd_counties": {
+      "crossover_pct": 1.657328,
+      "dem_loyalty_pct": 100.0,
+      "dem_to_turnout_pct": 100.0,
+      "entry_margin_pp": 4.134954,
+      "precincts": 435,
+      "rep_loyalty_pct": 95.611259,
+      "rep_to_turnout_pct": 87.880325,
+      "stay_home_margin_pp": 3.554859,
+      "switching_margin_pp": 1.382336,
+      "transition": {
+        "A": {
+          "A": 0.858407,
+          "D": 0.105292,
+          "O": 0.009101,
+          "R": 0.0272
+        },
+        "D": {
+          "A": 0.0,
+          "D": 1.0,
+          "O": 0.0,
+          "R": 0.0
+        },
+        "O": {
+          "A": 0.34651,
+          "D": 0.199412,
+          "O": 0.454077,
+          "R": 0.0
+        },
+        "R": {
+          "A": 0.121197,
+          "D": 0.023564,
+          "O": 0.015004,
+          "R": 0.840235
+        }
+      }
+    },
+    "pooled": {
+      "crossover_pct": 0.185336,
+      "dem_loyalty_pct": 100.0,
+      "dem_to_turnout_pct": 100.0,
+      "entry_margin_pp": 6.396967,
+      "precincts": 1033,
+      "rep_loyalty_pct": 97.87323,
+      "rep_to_turnout_pct": 88.511599,
+      "stay_home_margin_pp": 3.220055,
+      "switching_margin_pp": 0.155771,
+      "transition": {
+        "A": {
+          "A": 0.847288,
+          "D": 0.131134,
+          "O": 0.011095,
+          "R": 0.010483
+        },
+        "D": {
+          "A": 0.0,
+          "D": 1.0,
+          "O": 0.0,
+          "R": 0.0
+        },
+        "O": {
+          "A": 0.488498,
+          "D": 0.168761,
+          "O": 0.342741,
+          "R": 0.0
+        },
+        "R": {
+          "A": 0.114884,
+          "D": 0.002779,
+          "O": 0.016046,
+          "R": 0.866292
+        }
+      }
+    }
+  },
+  "pew_2020_to_2022_national": {
+    "Biden_turnout_pct": 67,
+    "Trump_turnout_pct": 71,
+    "crossover_pct": 6,
+    "loyalty_pct_high": 95,
+    "loyalty_pct_low": 92
+  },
+  "reason": "Corner solutions, unstable across county halves, and backtest exaggerates differential turnout and understates switching relative to the verified Pew panel.",
+  "status": "not_reliable_do_not_publish_as_estimates"
+}

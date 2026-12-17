@@ -12,11 +12,13 @@ def stats_zip(path, body):
     return path
 
 
-def test_nul_is_only_blanked_as_the_whole_empty_final_field(tmp_path):
-    header = 'county_desc\tprecinct_abbrv\ttotal_voters\textra\r\n'
-    rows, repaired = pilot.stats(stats_zip(tmp_path / 'ok.zip', header + 'WAKE\t01\t1\t\x00\r\nWAKE\t02\t2\t\r\n'))
-    assert repaired == 1 and rows[0] == {'county_desc':'WAKE', 'precinct_abbrv':'01', 'total_voters':'1', 'extra':''}
-    for bad in ('WAKE\t0\x001\t1\t\r\n', 'WAKE\t01\t1\tx\x00\r\n'):
+def test_nul_is_only_blanked_when_it_fills_a_known_non_key_field(tmp_path):
+    header = 'county_desc\tprecinct_abbrv\tvtd_abbrv\ttotal_voters\tvoted_party_cd\r\n'
+    body = header + 'WAKE\t01\t\x00\t1\t\x00\r\nWAKE\t02\t02\t2\t\r\n'
+    rows, repaired = pilot.stats(stats_zip(tmp_path / 'ok.zip', body))
+    assert repaired == {'voted_party_cd':1, 'vtd_abbrv':1}
+    assert rows[0] == {'county_desc':'WAKE', 'precinct_abbrv':'01', 'vtd_abbrv':'', 'total_voters':'1', 'voted_party_cd':''}
+    for bad in ('WAKE\t0\x001\t01\t1\t\r\n', 'WAKE\t\x00\t01\t1\t\r\n', 'WAKE\t01\t01\t1\tx\x00\r\n'):
         with pytest.raises(ValueError, match='NUL'):
             pilot.stats(stats_zip(tmp_path / 'bad.zip', header + bad))
 

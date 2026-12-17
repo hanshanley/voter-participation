@@ -64,21 +64,26 @@ def results(path):
     return rows
 
 
+NUL_BLANKABLE = ('vtd_abbrv', 'voted_party_cd')
+
+
 def stats(path):
-    """Read an NC aggregate stats file, blanking a NUL only when it is the whole final empty field."""
+    """Read an NC aggregate stats file, blanking a NUL only when it fills a known non-key blank field."""
     lines = member(path).decode('latin-1').split('\n')
     header = lines[0].rstrip('\r').split('\t')
-    rows, repaired = [], 0
+    rows, repaired = [], Counter()
     for line in lines[1:]:
         line = line.rstrip('\r')
         if not line:continue
         fields = line.split('\t')
-        if '\x00' in line:
-            if fields[-1] != '\x00' or '\x00' in ''.join(fields[:-1]):raise ValueError('NUL inside a data field')
-            fields[-1] = ''; repaired += 1
         if len(fields) != len(header):raise ValueError('Unexpected NC stats field count')
+        if '\x00' in line:
+            for index, value in enumerate(fields):
+                if '\x00' not in value:continue
+                if value != '\x00' or header[index] not in NUL_BLANKABLE:raise ValueError('NUL inside a data field')
+                fields[index] = ''; repaired[header[index]] += 1
         rows.append(dict(zip(header, fields)))
-    return rows, repaired
+    return rows, dict(sorted(repaired.items()))
 
 
 def shapefile_keys(path, name):
@@ -125,7 +130,7 @@ def build(inputs, output):
                 house_total[year][key[0]] += int(row['Total Votes'])
                 if row['Real Precinct'] != 'Y':house_outside[year][key[0]] += int(row['Total Votes'])
         history, repaired = stats(inputs / f'nc-history_stats_{date}.zip')
-        defects[f'history_stats_{date}_rows_with_NUL_in_empty_final_field'] = repaired
+        defects[f'history_stats_{date}_NUL_blanked_by_field'] = repaired
         totals = Counter()
         for row in history:
             key = (row['county_desc'].upper(), row['precinct_abbrv'].strip().upper())
@@ -134,7 +139,7 @@ def build(inputs, output):
         credited += [dict(election=year, county=c, precinct=p, voting_method=m, registered_party=party, credited_voters=v)
                      for (c, p, m, party), v in sorted(totals.items())]
         voters, repaired = stats(inputs / f'nc-voter_stats_{date}.zip')
-        defects[f'voter_stats_{date}_rows_with_NUL_in_empty_final_field'] = repaired
+        defects[f'voter_stats_{date}_NUL_blanked_by_field'] = repaired
         totals = Counter()
         for row in voters:
             totals[(row['county_desc'].upper(), row['precinct_abbrv'].strip().upper(), row['party_cd'])] += int(row['total_voters'])

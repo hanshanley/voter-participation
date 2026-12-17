@@ -1,0 +1,18 @@
+{
+  "first-batch-complete-analysis.zip": {
+    "bytes": 89054058,
+    "sha256": "873112abdc0f7fc3f50e81bbe78e59e3492ff5b32475934c80b12367a9ace2b5"
+  },
+  "nc-history_stats_20201103.zip": {
+    "bytes": 12189465,
+    "sha256": "6012132cbec3d641003c6ef93b76eca98a4db540d7f46dc8ff2caaabe0ac8b40"
+  },
+  "nc-results_pct_20201103.zip": {
+    "bytes": 5392406,
+    "sha256": "b388536c61930d03ed3b0fb8d1dae39a65665969f90eeb6578512de0d96c47c0"
+  },
+  "nc-voter_stats_20201103.zip": {
+    "bytes": 6265859,
+    "sha256": "c0d111d7650dcee373e813b6d423e3fac1d39c806a1ed25e643541e425cc0079"
+  }
+}
