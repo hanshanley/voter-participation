@@ -1,0 +1,67 @@
+{
+  "benchmarks": [
+    {
+      "measure": "turnout_2022_among_2020_presidential_voters_pct",
+      "page": 4,
+      "value": 68
+    },
+    {
+      "measure": "turnout_2022_among_2020_Trump_voters_pct",
+      "page": 4,
+      "value": 71
+    },
+    {
+      "measure": "turnout_2022_among_2020_Biden_voters_pct",
+      "page": 4,
+      "value": 67
+    },
+    {
+      "measure": "crossed_party_or_third_party_2020_president_to_2022_House_pct",
+      "page": 5,
+      "value": 6
+    },
+    {
+      "measure": "same_party_House_2018_to_2022_among_2018_Republican_voters_pct",
+      "page": 5,
+      "value": 95
+    },
+    {
+      "measure": "same_party_House_2018_to_2022_among_2018_Democratic_voters_pct",
+      "page": 5,
+      "value": 92
+    },
+    {
+      "measure": "net_switching_effect_on_party_balance_pp_low",
+      "page": 5,
+      "value": 1
+    },
+    {
+      "measure": "net_switching_effect_on_party_balance_pp_high",
+      "page": 5,
+      "value": 2
+    },
+    {
+      "measure": "panel_adult_citizens_with_2018_2020_2022_turnout_and_choice",
+      "page": 4,
+      "value": 7041
+    }
+  ],
+  "chart_values_in_images_not_extracted": true,
+  "not_2026": true,
+  "population": "adult citizens in the American Trends Panel; turnout verified in commercial voter files",
+  "report_pdf": "pew-2022-validated-REPORT.pdf",
+  "scope": "national_only",
+  "source": "Pew Research Center, Republican Gains in 2022 Midterms Driven Mostly by Turnout Advantage (2023-07-12)",
+  "verified_quotes": {
+    "4": [
+      "Overall, 68% of those who voted in the 2020 presidential election turned out to vote in the 2022 midterms.",
+      "voters turned out at a higher rate in 2022 (71%) than did President Joe Biden",
+      "Based on 7,041 adult citizens"
+    ],
+    "5": [
+      "just 6% crossed party lines between elections or voted for third-party candidates in either election.",
+      "95% of those who voted for a Republican candidate in 2018, and 92% of those who voted for a Democrat, voted for a House candidate of the same party four years later.",
+      "flipping 1 or 2 percentage points to the GOP."
+    ]
+  }
+}

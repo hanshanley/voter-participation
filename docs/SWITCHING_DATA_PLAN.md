@@ -2,6 +2,21 @@
 
 [Remaining work](../REMAINING.md) | [Methods](../METHODOLOGY.md) | [Data](DATA.md)
 
+## Progress
+
+**December 17, first batch** ([data](../data/switching-data/20261217-01/)): North
+Carolina 2022/2024/2026 precinct results, aggregate credited-voter and
+registration statistics, and 2022/2024 boundaries; Pew's 2022 validated-voter
+benchmarks. Results link to history statistics for every precinct. About
+26-31% of NC House votes sit in countywide absentee, early-voting or
+provisional units, but 52 counties put over 99% in home precincts in all three
+years. Still blocked: NC 2026 boundaries and precinct-to-block files (behind a
+recorded source stop; decision D4 below), precinct retention counts (D1), and
+CES 2026 and Pew 2026 (not yet published).
+
+D4. Retry the NC SBE boundary files behind the December 11 stop: allow or skip
+(default: skip).
+
 ## Why current estimates are not reliable
 
 Before-and-after vote totals fit many different stories, including one with no

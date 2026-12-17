@@ -1,0 +1,82 @@
+{
+  "SBE_PRECINCTS_20220831.zip": {
+    "bytes": 24684504,
+    "sha256": "100e3171a14e0d8f6b5a827e8102101ff80abc554e24d7dd3be321fd204f982e"
+  },
+  "SBE_PRECINCTS_20240723.zip": {
+    "bytes": 22091618,
+    "sha256": "bd9d37ac1f59ca77c55ce94cb3fe10c7c42cf7fc00f4dece7c841afe2cfb03b9"
+  },
+  "nc-enrs-2022_11_08-listing.xml": {
+    "bytes": 29915,
+    "sha256": "96b001c4b054706b5393d0631905fe5c11dd22b397624d3d7d3fb2a6016cfa1f"
+  },
+  "nc-enrs-2024_11_05-listing.xml": {
+    "bytes": 37618,
+    "sha256": "6237d9946d85de9f2a14f46c9df349accedc27807546d3a10368adbb1570fa52"
+  },
+  "nc-enrs-2026_11_03-listing.xml": {
+    "bytes": 14434,
+    "sha256": "010cf5e22eda409c8775a5e2ab68db6459d39af8b45fde6f0be953cb78b49ec5"
+  },
+  "nc-history_stats_20221108.zip": {
+    "bytes": 3331233,
+    "sha256": "a24f7be44301bd214a51a47868eb5925fbb331a061a9b3d05d5dd88ed8a5fd3e"
+  },
+  "nc-history_stats_20241105.zip": {
+    "bytes": 4715895,
+    "sha256": "56305c7b7c84a2a58702e87e4a5dcd176ce50281f62b894b24af0b162a008085"
+  },
+  "nc-history_stats_20261103.zip": {
+    "bytes": 3807668,
+    "sha256": "c890fce02095c2215637cc84d75c89c4cfd08f1b7551c718e4ead52ce29346fd"
+  },
+  "nc-results_pct_20221108.zip": {
+    "bytes": 2848921,
+    "sha256": "2024bf67243ef173f54e625c3bace4c8b6f80947fa7d67df26796c2c85d3e9f1"
+  },
+  "nc-results_pct_20241105.zip": {
+    "bytes": 3741131,
+    "sha256": "2fab44e9b12e03c0d88ef832c2e6dc8c569e2b020d64df06a8b551b62bbdb426"
+  },
+  "nc-results_pct_20261103.zip": {
+    "bytes": 1695817,
+    "sha256": "7a81f2d016dbf323b6fb56d589d9f4124bde0c21c0ba529110c0ac73b7f93131"
+  },
+  "nc-voter_stats_20221108.zip": {
+    "bytes": 5905755,
+    "sha256": "61e98e61cb9cd3f529c82fbfdd7ac17f7267a68475f25024331a90d25e969346"
+  },
+  "nc-voter_stats_20241105.zip": {
+    "bytes": 6522548,
+    "sha256": "48685b14b1a58e07417fb8756778a8faf3e4d536228b4a9651d156be4a39fe6c"
+  },
+  "nc-voter_stats_20261103.zip": {
+    "bytes": 6354056,
+    "sha256": "2de662d51cfb46084b4e02b47f527d164934439c3a20eb905baceb1aac70dbb0"
+  },
+  "nc_catalog.xml": {
+    "bytes": 50048,
+    "sha256": "f40337b0b1dabc4bab12fa1e5ed80b9625feec711c42ef9a5e258e7f14c7aea9"
+  },
+  "pew-2016-2022-validated-detailed-tables.xlsx": {
+    "bytes": 43455,
+    "sha256": "4df247ae21d1a5d1107b325187cb8e7f984a510c9c9b2e060b3a87462422de2e"
+  },
+  "pew-2022-validated-REPORT.pdf": {
+    "bytes": 1593995,
+    "sha256": "7f868383821ead082ae6077df159dc1e7c530b428dfa960b9bff8bf52c5cc05e"
+  },
+  "pew-2022-validated-TOPLINE.pdf": {
+    "bytes": 59197,
+    "sha256": "88c66a634e65ac3ce4363e4da34e271a464704047a43a56c9d53deb518620a95"
+  },
+  "pew-2022-validated-methodology.html": {
+    "bytes": 469812,
+    "sha256": "f4269f5ff5813c3693ecb454d26ed5e8b0771eba4e91ea44dc969571a2e734ea"
+  },
+  "pew-2022-validated-report.html": {
+    "bytes": 480356,
+    "sha256": "d9f5698f4159345aeeeeb32df35aa31b4ac217707afb843920f1140f307c0581"
+  }
+}

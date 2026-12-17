@@ -1,0 +1,102 @@
+{
+  "clean_counties": [
+    "ALAMANCE",
+    "ALEXANDER",
+    "ANSON",
+    "ASHE",
+    "BRUNSWICK",
+    "BURKE",
+    "CARTERET",
+    "CASWELL",
+    "CATAWBA",
+    "CHATHAM",
+    "CHEROKEE",
+    "CHOWAN",
+    "CLAY",
+    "CLEVELAND",
+    "COLUMBUS",
+    "CRAVEN",
+    "CUMBERLAND",
+    "DUPLIN",
+    "FORSYTH",
+    "FRANKLIN",
+    "GASTON",
+    "GATES",
+    "GRAHAM",
+    "GRANVILLE",
+    "GREENE",
+    "HARNETT",
+    "HERTFORD",
+    "IREDELL",
+    "JACKSON",
+    "LENOIR",
+    "LINCOLN",
+    "MADISON",
+    "MCDOWELL",
+    "MITCHELL",
+    "MONTGOMERY",
+    "ONSLOW",
+    "PAMLICO",
+    "PASQUOTANK",
+    "PENDER",
+    "PERSON",
+    "RANDOLPH",
+    "ROBESON",
+    "ROWAN",
+    "RUTHERFORD",
+    "SAMPSON",
+    "SWAIN",
+    "TRANSYLVANIA",
+    "UNION",
+    "VANCE",
+    "WARREN",
+    "WILSON",
+    "YANCEY"
+  ],
+  "clean_county_threshold": 0.01,
+  "credited_voters": {
+    "2022": 3786905,
+    "2024": 5705861,
+    "2026": 4238931
+  },
+  "elections": [
+    "2022",
+    "2024",
+    "2026"
+  ],
+  "individual_records_acquired": false,
+  "not_acquired": {
+    "2026 precinct boundaries and precinct-to-block files": "listed by NC SBE but behind a recorded source stop; needs owner approval",
+    "CES 2026 and Pew 2026 validated studies": "not yet published",
+    "precinct turnout-history retention counts": "requires decision D1"
+  },
+  "precincts_2026_with_2024_boundary_code": 2509,
+  "real_precincts": {
+    "2022": 2655,
+    "2024": 2658,
+    "2026": 2626
+  },
+  "real_precincts_in_history_stats": {
+    "2022": 2655,
+    "2024": 2658,
+    "2026": 2626
+  },
+  "real_precincts_in_same_year_boundary_file": {
+    "2022": 2652,
+    "2024": 2652
+  },
+  "source_defects": {
+    "history_stats_20221108_rows_with_NUL_in_empty_final_field": 2,
+    "history_stats_20241105_rows_with_NUL_in_empty_final_field": 15,
+    "history_stats_20261103_rows_with_NUL_in_empty_final_field": 22,
+    "voter_stats_20221108_rows_with_NUL_in_empty_final_field": 0,
+    "voter_stats_20241105_rows_with_NUL_in_empty_final_field": 0,
+    "voter_stats_20261103_rows_with_NUL_in_empty_final_field": 0
+  },
+  "state": "NC",
+  "us_house_share_outside_real_precincts": {
+    "2022": 0.26345840846234786,
+    "2024": 0.3100255236264523,
+    "2026": 0.27895786717776205
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "README.txt": {
+    "bytes": 3892,
+    "sha256": "1834f9d95f88df9f8eec02b580463104e02898b7eacaa9d017f7fec09f053830"
+  },
+  "complete-analysis.zip": {
+    "bytes": 89054058,
+    "sha256": "873112abdc0f7fc3f50e81bbe78e59e3492ff5b32475934c80b12367a9ace2b5",
+    "url": "https://github.com/hanshanley/voter-participation/releases/download/switching-data-20261217-01/complete-analysis.zip"
+  },
+  "fetch-receipts.jsonl": {
+    "bytes": 5337,
+    "sha256": "75ddbc0bccf0279bb06aae13da69e94d8ad3b38929d240338d99e1f04fa25baa"
+  },
+  "input-pins.json": {
+    "bytes": 2884,
+    "sha256": "53a8c4636c8c5fad26cfc01ddd27fdaedcb99de87f225a3ce0af196e4272fb56"
+  },
+  "nc-county-outside-precinct-shares.csv.gz": {
+    "bytes": 3982,
+    "sha256": "67cfc2116ae2aeaf22e6b474462944ee575145d83ef45b67afde50efde39820f"
+  },
+  "nc-federal-precinct-results.csv.gz": {
+    "bytes": 762428,
+    "sha256": "fa22f81058cb30925b6f64254a624c4831a6444fc5ad2b22c20ffa88ca48356a"
+  },
+  "nc-precinct-credited-voters.csv.gz": {
+    "bytes": 637017,
+    "sha256": "94f917a3879fd2d35ba949205f9933b1cd6788ff31b003b477e0c30182c20eaf"
+  },
+  "nc-precinct-linkage.csv.gz": {
+    "bytes": 13797,
+    "sha256": "9efd6943198a971f27d0372f76c1777811626db86eee0d26757ae3c6e90dc5d2"
+  },
+  "nc-precinct-registration.csv.gz": {
+    "bytes": 181656,
+    "sha256": "f146c2267edcae806222f8e3dda17babb989299a38d6c564cd968828a4d26e05"
+  },
+  "pew-2022-validated-benchmarks.json": {
+    "bytes": 2119,
+    "sha256": "1e2e6a0f0efc507b80dd557c3de83770f737250665da68095f95fb9844b11480"
+  },
+  "summary.json": {
+    "bytes": 2242,
+    "sha256": "dca270cbaaef248be010442a4b25b74aa39610877a4bd4a6a330371ddd8cdc9d"
+  }
+}

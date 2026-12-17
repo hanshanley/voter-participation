@@ -9,6 +9,9 @@ decomposition. The [data plan](docs/SWITCHING_DATA_PLAN.md) sets out the
 evidence needed: certified precinct ballots, matched boundaries, precinct
 turnout-history counts, validated benchmarks and complete contest accounting.
 It also lists the decisions needed before any voter-file route is used.
+The [first data batch](data/switching-data/20261217-01/) adds the North
+Carolina pilot and Pew's 2022 benchmarks; NC 2026 boundaries, retention counts
+and 2026 validated studies remain blocked.
 
 ## December 16: 2026 group denominator and evidence tiers corrected
 

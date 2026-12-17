@@ -1,5 +1,16 @@
 # Complete analysis downloads
 
+## Switching vs stay-home data, first batch
+
+[North Carolina pilot and Pew benchmarks](../data/switching-data/20261217-01/):
+public aggregate NC precinct results, credited-voter and registration statistics
+for 2022, 2024 and 2026, 2022/2024 boundaries, and Pew's 2022 validated-voter
+figures. The 89,054,058-byte complete ZIP (SHA256
+`873112abdc0f7fc3f50e81bbe78e59e3492ff5b32475934c80b12367a9ace2b5`) is a
+[release asset](https://github.com/hanshanley/voter-participation/releases/tag/switching-data-20261217-01)
+with all 20 originals, code, tests and an offline `reproduce.py`. These are data,
+not switching estimates.
+
 ## 2026 corrected group participation (current)
 
 [Complete corrected release](../data/participation2026-corrected/20261216-01/)
