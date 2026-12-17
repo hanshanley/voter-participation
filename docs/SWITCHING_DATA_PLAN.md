@@ -27,7 +27,15 @@ Precinct ecological inference failed its 2020-to-2022 backtest against Pew and
 is published only as a documented failure. [Version 02](../data/switching-analysis/20261217-02/)
 replaces assumed loyalty with CES 2022 validated-voter margins by party and age:
 turnout composition explains +4.9 points (+7.2 by party alone), about 16-32% of the
-swing across all methods. The Census download host, held
+swing across all methods.
+
+**December 17, five states** ([analysis](../data/switching-analysis/20261217-states-01/)):
+Colorado, Kentucky, Louisiana, Maryland and NC publish turnout by registered party
+for both years. Registered Democrats gained turnout ground in all five; turnout
+composition explains about 23-47% of the swing in CO, MD and NC and about none in
+KY and LA, where Democratic registration shrank and many registered Democrats vote
+Republican. This release also corrects the NC pilot's party-only figure (+5.3,
+not +7.2). Oregon and Delaware publish 2022 only; Nevada blocked access. The Census download host, held
 after a single rate-limit response, is usable again for research downloads.
 
 ## Why current estimates are not reliable

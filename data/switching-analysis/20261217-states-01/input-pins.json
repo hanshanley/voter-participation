@@ -1,0 +1,58 @@
+{
+  "ces2022-validated-state-party-cells.csv": {
+    "bytes": 542,
+    "sha256": "64676b7cfb3f6e17b8d23a895628e5fbd31a6b406ae15be24154c2a72ba142da"
+  },
+  "co-2022-election-activity-20221113.xlsx": {
+    "bytes": 46320,
+    "sha256": "1be505290eac278f54a8f96d1816371a8d50f8a156b480325b0700acd531d15b"
+  },
+  "co-2026-general-election-activity-final.xlsx": {
+    "bytes": 65576,
+    "sha256": "f9112283af9cfbcfff4bb6e3bc6fe02726e98676f76e28aee2a81cd8b0dc95ef"
+  },
+  "ky-2022-turnout-age-sex-party.pdf": {
+    "bytes": 2387794,
+    "sha256": "beee5380ad983a0a7dcb0bdeba042231eebe2f2fb1e98f2265ec1d10fcc78d89"
+  },
+  "ky-2026-turnout-age-gender-party.pdf": {
+    "bytes": 2395176,
+    "sha256": "3321281670e7d4af015482c287d964d94b59fec08c806c68262d461a470b03ca"
+  },
+  "la-2022_1108_sta.xls": {
+    "bytes": 1179584,
+    "sha256": "9ee47e876a5395825b97e1b0714b5603e744d3771fb769c80870b8acfc333e1e"
+  },
+  "la-2026_1103_sta.xlsx": {
+    "bytes": 398157,
+    "sha256": "e3a4a4aaf7d41b54827729a953f70f5ad34678b854db37733312a05414a7bb34"
+  },
+  "md-2022-official-by-party-and-county.pdf": {
+    "bytes": 132929,
+    "sha256": "b8119fe9af43a6c01324c68a1de5705a8e00da5cf6612c540b28668fc1795830"
+  },
+  "md-2026-official-by-party-and-county.pdf": {
+    "bytes": 106400,
+    "sha256": "298db20af8e6e072cc0dfbd58f8c3833428d6c85f89ff7876a26bda3dec23983"
+  },
+  "md-GG22_CongressionalBreakDown.csv": {
+    "bytes": 162668,
+    "sha256": "651f18f003cffa4ec9789bee4df46db86c62ed7f30c439a5e1d9b510d2d7819b"
+  },
+  "medsl-1976-2024-senate-state.tab": {
+    "bytes": 530501,
+    "sha256": "6f745db1b4a0026ad837e74428f9ed6f3f77fa51eb6f858b58ebdbc186fdb3bd"
+  },
+  "nc-senate-2022-2026-margins.json": {
+    "bytes": 171,
+    "sha256": "5c392abd5de2f3e3678de25896262b2ecd1c39b6ce22ce7af52caf7fd7128e54"
+  },
+  "nc-turnout-by-registered-party.csv": {
+    "bytes": 671,
+    "sha256": "e7cbbabd7b148332de2cd2d8365d31abbdf9f45000965d89cbdc9e1f07d93fd5"
+  },
+  "runtime-congressional-results.json.gz": {
+    "bytes": 700597,
+    "sha256": "e8cfa0e520b57d31c641789dd9290c98f4f3995e94ec05ad3adeb9b666f4883a"
+  }
+}

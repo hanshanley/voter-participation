@@ -1,0 +1,31 @@
+state,election,registered_party,registered,voted,turnout_pct,measure
+CO,2022,DEM,1070761,774401,72.322488,2022 ballots returned through Nov 13; 2026 accepted ballots / active registrants
+CO,2022,REP,946771,714814,75.5002,2022 ballots returned through Nov 13; 2026 accepted ballots / active registrants
+CO,2022,OTHER,1822282,1068347,58.626876,2022 ballots returned through Nov 13; 2026 accepted ballots / active registrants
+CO,2026,DEM,1019634,784243,76.914167,2022 ballots returned through Nov 13; 2026 accepted ballots / active registrants
+CO,2026,REP,895836,651218,72.693886,2022 ballots returned through Nov 13; 2026 accepted ballots / active registrants
+CO,2026,OTHER,2191448,1303187,59.466937,2022 ballots returned through Nov 13; 2026 accepted ballots / active registrants
+KY,2022,DEM,1607218,665255,41.391709,voters credited with voting / registrants on post-election rolls (unofficial)
+KY,2022,REP,1629364,743562,45.635107,voters credited with voting / registrants on post-election rolls (unofficial)
+KY,2022,OTHER,353645,93733,26.504828,voters credited with voting / registrants on post-election rolls (unofficial)
+KY,2026,DEM,1375839,630511,45.827382,voters credited with voting / registrants on post-election rolls (unofficial)
+KY,2026,REP,1627854,707957,43.490202,voters credited with voting / registrants on post-election rolls (unofficial)
+KY,2026,OTHER,389787,108263,27.774913,voters credited with voting / registrants on post-election rolls (unofficial)
+LA,2022,DEM,1192802,548682,45.99942,voters credited with voting / active and inactive registrants (post-election statistics)
+LA,2022,REP,1006704,590831,58.689645,voters credited with voting / active and inactive registrants (post-election statistics)
+LA,2022,OTHER,819309,270962,33.072016,voters credited with voting / active and inactive registrants (post-election statistics)
+LA,2026,DEM,1064133,569586,53.525828,voters credited with voting / active and inactive registrants (post-election statistics)
+LA,2026,REP,1068137,603438,56.494438,voters credited with voting / active and inactive registrants (post-election statistics)
+LA,2026,OTHER,853728,327500,38.361164,voters credited with voting / active and inactive registrants (post-election statistics)
+MD,2022,DEM,2235977,1136123,50.811032,recorded ballots including rejected / eligible voters incl. inactive and pending
+MD,2022,REP,992188,571463,57.596242,recorded ballots including rejected / eligible voters incl. inactive and pending
+MD,2022,OTHER,895991,324049,36.166546,recorded ballots including rejected / eligible voters incl. inactive and pending
+MD,2026,DEM,2214659,1318462,59.533409,recorded ballots including rejected / eligible voters incl. inactive and pending
+MD,2026,REP,1007064,559415,55.549101,recorded ballots including rejected / eligible voters incl. inactive and pending
+MD,2026,OTHER,1071599,417441,38.954964,recorded ballots including rejected / eligible voters incl. inactive and pending
+NC,2022,DEM,2504085,1283989,51.275775,voters credited with voting / registered voters (aggregate statistics)
+NC,2022,REP,2226339,1303697,58.557884,voters credited with voting / registered voters (aggregate statistics)
+NC,2022,OTHER,2691972,1199219,44.547974,voters credited with voting / registered voters (aggregate statistics)
+NC,2026,DEM,2347537,1460266,62.204174,voters credited with voting / registered voters (aggregate statistics)
+NC,2026,REP,2331513,1239598,53.167107,voters credited with voting / registered voters (aggregate statistics)
+NC,2026,OTHER,3223311,1539067,47.748014,voters credited with voting / registered voters (aggregate statistics)

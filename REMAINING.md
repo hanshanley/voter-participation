@@ -14,7 +14,9 @@ Carolina pilot and Pew's 2022 benchmarks; NC 2026 boundaries, retention counts
 and 2026 validated studies remain blocked. The [NC pilot analysis](data/switching-analysis/20261217-02/)
 finds turnout composition explains about 15-25% of the 2022-to-2026 Senate
 swing, with the rest within-group vote choice; precinct ecological inference
-failed its backtest and is not used for estimates.
+failed its backtest and is not used for estimates. The [five-state analysis](data/switching-analysis/20261217-states-01/)
+extends the turnout-by-party method to CO, KY, LA and MD; other states do not
+publish turnout by registered party for both years.
 
 ## December 16: 2026 group denominator and evidence tiers corrected
 

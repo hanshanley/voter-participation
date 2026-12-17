@@ -1,0 +1,53 @@
+{
+  "ces_turnout_composition_pp": {
+    "CO": 3.659042,
+    "KY": -0.527544,
+    "LA": -0.293996,
+    "MD": 4.809317,
+    "NC": 5.252245
+  },
+  "dem_minus_rep_turnout_gap_pp": {
+    "CO": {
+      "2022": -3.177712,
+      "2026": 4.220281
+    },
+    "KY": {
+      "2022": -4.243398,
+      "2026": 2.33718
+    },
+    "LA": {
+      "2022": -12.690225,
+      "2026": -2.96861
+    },
+    "MD": {
+      "2022": -6.785209,
+      "2026": 3.984308
+    },
+    "NC": {
+      "2022": -7.282108,
+      "2026": 9.037067
+    }
+  },
+  "individual_records_used": false,
+  "observed_change_pp": {
+    "CO": 10.811565,
+    "KY": 11.303847,
+    "LA": 26.330513,
+    "MD": 10.310305,
+    "NC": 22.83713
+  },
+  "registered_party_is_not_vote_choice": true,
+  "states": [
+    "CO",
+    "KY",
+    "LA",
+    "MD",
+    "NC"
+  ],
+  "unofficial_or_preliminary": [
+    "KY turnout reports",
+    "CO 2022 returned ballots",
+    "2026 contest counts from source-verified feeds"
+  ],
+  "within_group_includes_switching_and_candidate_effects": true
+}

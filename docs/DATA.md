@@ -1,5 +1,15 @@
 # Complete analysis downloads
 
+## Switching vs stay-home: turnout by registered party in five states
+
+[Five-state analysis](../data/switching-analysis/20261217-states-01/): official
+2022 and 2026 counts of who voted by registered party in Colorado, Kentucky,
+Louisiana, Maryland and North Carolina, the only states publishing both years.
+Registered Democrats gained turnout ground on Republicans in all five. Turnout
+composition explains about 23-47% of the Democratic swing in CO, MD and NC and
+about none in KY and LA. Complete ZIP (pinned inputs, CES weighted cells, code,
+tests, offline `reproduce.py`) is in the folder.
+
 ## Switching vs stay-home: North Carolina pilot analysis
 
 [NC pilot analysis, current version](../data/switching-analysis/20261217-02/) adds a CES 2022

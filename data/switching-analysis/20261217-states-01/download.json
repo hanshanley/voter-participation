@@ -1,0 +1,26 @@
+{
+  "README.txt": {
+    "bytes": 3565,
+    "sha256": "eafe53ce418cf34adbc6981b685bede8280035224c36ba5381d1e364be705e01"
+  },
+  "complete-analysis.zip": {
+    "bytes": 4947874,
+    "sha256": "5a69af703a73e2e5fea958d6ebd5a88e7f5891ca0fc9e195ba614c9d6b315665"
+  },
+  "input-pins.json": {
+    "bytes": 2086,
+    "sha256": "d8ad5066d45a22197b7703098c98f363f8f45fc8891afcd2d69f3c530ca83904"
+  },
+  "party-turnout-by-state.csv": {
+    "bytes": 3597,
+    "sha256": "b27290a5991e38ae1acd604d1eeeccaec3dc5c09e39559529513f5b79d3277a1"
+  },
+  "summary.json": {
+    "bytes": 1017,
+    "sha256": "7ba03246fccba41fe21c2a21f569caac829bcfbc740153e927d68ba8dff2cca2"
+  },
+  "swing-decomposition-by-state.csv": {
+    "bytes": 1669,
+    "sha256": "f3a6475a49e2a80fd9735042ccd4cf929f85634baf53d81fbc590a9f6d3b4388"
+  }
+}
