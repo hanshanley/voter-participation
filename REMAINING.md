@@ -20,8 +20,8 @@ publish turnout by registered party for both years. The [NC model](data/switchin
 fits a validated hierarchical ecological model by party x race x age: turnout mix
 explains +9.3 points (8.6-9.9) of the swing, about 40%, with precinct-level splits.
 Next: the same model for states with precinct turnout by group in both years.
-The [national model](data/switching-analysis/20261217-national-03/) covers all 50 states and DC at county
-level, with registered party added in NC, LA, MD and CO: who voted explains about 33% (32-37%) of the
+The [national model](data/switching-analysis/20261217-national-04/) covers all 50 states and DC at county
+level, with registered party added in NC, LA, MD and CO and exit-poll checks in 45 states: who voted explains about 33% (32-37%) of the
 +15.0-point swing. West Virginia's 2026 county House results were recovered from the state's versioned results
 export; North Dakota remains a cross-office comparison because its 2022 House race had no Democrat. Remaining:
 replace the 2026 survey proxy with CES 2026 and CPS 2026 when released; party turnout in other states needs the

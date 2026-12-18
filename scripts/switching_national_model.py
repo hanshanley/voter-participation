@@ -486,6 +486,15 @@ def official_validation(inputs, data, fits):
                                  statewide_official_change_pp=r6(res['2026']['statewide_official_pct'] - res['2022']['statewide_official_pct']),
                                  statewide_model_change_pp=r6(res['2026']['statewide_model_pct'] - res['2022']['statewide_model_pct']))
             out[f'{state}|{label}'] = res
+    ages = {}
+    for y, d in (('2022', '20221108'), ('2026', '20261103')):
+        counts = defaultdict(int)
+        with zipfile.ZipFile(Path(inputs) / 'official' / f'nc-history_stats_{d}.zip') as archive, archive.open(archive.namelist()[0]) as stream:
+            for row in csv.DictReader(io.TextIOWrapper(stream, 'utf-8', errors='replace'), delimiter='\t'):counts[row['age']] += int(row['total_voters'])
+        total = sum(counts.values()); f = fits[y]; E = f['N'] * f['T']; m = f['state_idx'] == sorted({r['state'] for r in data['2022']}).index('NC')
+        ages[y] = dict(official_pct={k:r6(100 * v / total) for k, v in sorted(counts.items())},
+                       model_pct={a:r6(100 * E[m][:, INDEX['age'] == a].sum() / E[m].sum()) for a in AGES})
+    out['NC|age'] = dict(note='Official NC age bands (18-25, 26-40, 41-65, 66+) differ from the model bands (18-24, 25-44, 45-64, 65+)', **ages)
     out['notes'] = ('Shares of voters. NC excludes voters with undesignated race; NC Hispanic is ethnicity HL. LA records race only, so LA WHITE is '
                     'compared with modeled WHITE + HISPANIC. Official counts are credited voters, not the contest totals used as model voters.')
     return out
@@ -539,6 +548,58 @@ def survey_scores(fits, states, cells, minimum=50):
         out[name] = {dim:dict(cells=len(sel), mae_pp=r6(100 * np.mean([abs(d) for _, d, _ in sel])), bias_pp=r6(100 * np.mean([d for _, d, _ in sel])),
                               share_within_2se=r6(np.mean([abs(d) <= 2 * se for _, d, se in sel])), sampling_only_mae_pp=r6(100 * np.sqrt(2 / np.pi) * np.mean([se for _, _, se in sel])))
                      for dim in ('race', 'age', 'education', 'all') for sel in [[r for r in rows if dim == 'all' or r[0] == dim]]}
+    return out
+
+
+def rows_2024(inputs, data, states):
+    population = cvap(Path(inputs) / ACS['2026'])
+    for g, fips in MERGED.items():population[g] = sum(population['0500000US' + f] for f in fips if '0500000US' + f in population)
+    pres = {}
+    with zipfile.ZipFile(Path(inputs) / 'npr-2024.zip') as archive:
+        for name in archive.namelist():
+            if not (name.startswith('counties/') and name.endswith('-0.json')):continue
+            for row in json.loads(archive.read(name))['results']:
+                st = row['state']; fips = str(row['fips'])[:5]
+                if st not in states or st in STATEWIDE_UNIT:continue
+                merged = [g for g, fs in MERGED.items() if fips in fs]
+                geo = merged[0] if merged else '0500000US' + fips
+                d, r, t = party_votes(row['candidates']); u = pres.setdefault(geo, dict(state=st, D=0, R=0, voters=0))
+                u['D'] += d; u['R'] += r; u['voters'] += t
+        for row in json.loads(archive.read('president.json'))['results']:
+            if row['state'] in STATEWIDE_UNIT and row['state'] in states and 'seat' not in row:
+                d, r, t = party_votes(row['candidates']); pres['0400000US' + FIPS[row['state']]] = dict(state=row['state'], D=d, R=r, voters=t)
+    keep = [i for i, r in enumerate(data['2022']) if r['geo'] in pres and pres[r['geo']]['D'] + pres[r['geo']]['R'] > 0]
+    rows24 = [dict(geo=data['2022'][i]['geo'], **pres[data['2022'][i]['geo']], N=population[data['2022'][i]['geo']].reshape(-1),
+                   trials=max(population[data['2022'][i]['geo']].sum(), 1.1 * pres[data['2022'][i]['geo']]['voters'])) for i in keep]
+    return keep, rows24
+
+
+def subset_fit(f, keep):
+    return dict(f, N=f['N'][keep], T=f['T'][keep], S=f['S'][keep], state_idx=f['state_idx'][keep],
+                turnout=dict(f['turnout'], unit=f['turnout']['unit'][keep]), choice=dict(f['choice'], unit=f['choice']['unit'][keep]))
+
+
+def exit_test_2024(inputs, data, states, a22, e22, polls, bias22, steps=4000):
+    """Does adding 2024 exit polls (bias-corrected with 2022) to the stable-bias estimate improve it? Scored on CES/CPS 2024."""
+    from scripts import switching_national_exit as exitpolls
+    keep, rows24 = rows_2024(inputs, data, states); a22k, e22k = subset_fit(a22, keep), subset_fit(e22, keep)
+    e24 = fit_year(rows24, states, steps=steps); b24 = stable_bias_year(rows24, states, a22k, e22k, e24, steps=steps)
+    by_state = {s:[r for r in rows24 if r['state'] == s] for s in states}
+    N = {s:np.array([r['N'] for r in by_state[s]]) for s in states if by_state[s]}
+    turnout, choice = exitpolls.evidence(polls, '2024', {s:'president' for s in states}, by_state, N, states, INDEX, bias22)
+    x24 = exitpolls.exit_update(rows24, states, b24, turnout, choice, steps=steps)
+    polled = sorted({states[t[0]] for t in choice}); cells24 = read_cells(Path(inputs) / CES_FILES['2024'])
+    cps = {(t[0], tuple(t[1])):(t[2] / t[3], t[3]) for t in cps_terms(Path(inputs) / CPS_FILE, rows24, states, year='2024')}
+    out = dict(polled_states=polled)
+    for label, sel in (('polled_states', set(polled)), ('other_states', set(states) - set(polled))):
+        scores = survey_scores(dict(stable_bias=b24, exit_updated=x24), states, [c for c in cells24 if c['state'] in sel])
+        result = {}
+        for name, fit in (('stable_bias', b24), ('exit_updated', x24)):
+            errors = [group_value(fit, (fit['state_idx'] == s)[:, None] & np.array(mask)[None, :], 'turnout') - truth
+                      for (s, mask), (truth, n) in cps.items() if n >= 50 and states[s] in sel]
+            result[name] = dict(choice_mae_pp=scores[name]['all']['mae_pp'], education_choice_mae_pp=scores[name]['education']['mae_pp'],
+                                turnout_mae_pp=r6(100 * np.mean(np.abs(errors))))
+        out[label] = result
     return out
 
 
@@ -749,7 +810,7 @@ def build(inputs, output, workers=8, draws=DRAWS, validate=True):
         party_point = party.combined({'2022':a22, '2026':b26, 'states':states}, data, party_ctx['counts'], party_ctx['priors'], party_ctx['cells'], GROUPS, RACES)
     draws_out = bootstrap(data, states, cps, ces, draws, workers, party_context=party_ctx)
     scope_rows, group_rows, county_rows = tables(chosen, data, states, a22, b26, panel26, draws_out)
-    output = Path(output); output.mkdir(parents=True)
+    output = Path(output); output.mkdir(parents=True, exist_ok=True)
     write_csv(output / 'swing-decomposition-by-state.csv', scope_rows)
     write_csv(output / 'group-turnout-and-vote.csv', group_rows)
     write_csv(output / 'county-swing-decomposition.csv', county_rows)
@@ -759,6 +820,7 @@ def build(inputs, output, workers=8, draws=DRAWS, validate=True):
         write_csv(output / 'party-adjusted-decomposition.csv', party_rows); write_csv(output / 'party-composition.csv', composition_rows)
     validation = {}
     if validate:
+        output.mkdir(parents=True, exist_ok=True)
         validation = dict(official_composition=official_validation(inputs, data, {'2022':a22, '2026':b26}),
                           county_holdout=county_holdout(data, states, cps, ces),
                           ces_2022=survey_scores(dict(without_ces=anchored_year(data['2022'], states, cps=cps), with_ces=a22), states, cells22),
@@ -768,6 +830,16 @@ def build(inputs, output, workers=8, draws=DRAWS, validate=True):
                 note='Voters by party estimated from county registration alone vs official voters by party; registration-only estimates are not used',
                 states=party.registration_test({'2022':a22, '2026':b26, 'states':states}, data, party_ctx['counts'], party_ctx['priors'], party_ctx['cells'],
                                                turnout_cells, GROUPS, RACES))
+        exit_zip = inputs / 'exit-sources' / 'nbc-exit-polls.zip'
+        if exit_zip.exists():
+            from scripts import switching_national_exit as exitpolls
+            polls = exitpolls.read_polls(exit_zip); names = {'G':'governor', 'S':'senate', 'H':'house'}
+            offices = {s:names[chosen[s].split('/')[0]] for s in states}
+            bias22 = exitpolls.estimate_bias(polls, '2022', offices, a22, states, INDEX)
+            validation['exit_polls'] = exitpolls.validation(polls, {'2022':a22, '2026':b26}, states, offices, INDEX, bias22)
+            validation['exit_polls']['composition_change_states_polled_both_years'] = exitpolls.composition_change(polls, {'2022':a22, '2026':b26}, states, INDEX)
+            validation['exit_polls']['test_on_2024'] = exit_test_2024(inputs, data, states, a22, e22, polls, bias22)
+            write_csv(output / 'exit-poll-comparison.csv', exitpolls.comparison_rows(polls, {'2022':a22, '2026':b26}, states, offices, INDEX))
         reference = inputs / 'reference' / 'nc-model-01-summary.json'
         if party_point and 'NC' in party_point['states'] and reference.exists():
             nc = json.loads(reference.read_text())['statewide_decomposition']; layer = party_point['states']['NC']
@@ -835,14 +907,14 @@ with tempfile.TemporaryDirectory() as temporary:
 if attempts:raise RuntimeError('Unexpected external operations')
 print(json.dumps(dict(status='pass', outputs=len(expected), byte_identical=exact, tolerance='rel 1e-3 or abs 0.1', external_operations=0)))
 '''
-CODE = ('scripts/switching_national_model.py', 'scripts/switching_national_acs.py', 'scripts/switching_national_party.py', 'scripts/switching_national_charts.py',
+CODE = ('scripts/switching_national_exit.py', 'scripts/switching_national_model.py', 'scripts/switching_national_acs.py', 'scripts/switching_national_party.py', 'scripts/switching_national_charts.py',
         'scripts/vendor_pyshp/shapefile.py', 'scripts/vendor_pyshp/LICENSE.TXT', 'tests/test_switching_national_model.py',
-        'tests/test_switching_national_party.py')
+        'tests/test_switching_national_party.py', 'tests/test_switching_national_exit.py')
 
 
 def package(repository, inputs, readme, results, figures, output):
     """Write the complete analysis ZIP and the small public files for the release folder."""
-    output = Path(output); output.mkdir(parents=True)
+    output = Path(output); output.mkdir(parents=True, exist_ok=True)
     members = {'reproduce.py':REPRODUCE.encode(), 'README.txt':Path(readme).read_bytes()}
     members.update({'inputs/' + str(p.relative_to(inputs)):p.read_bytes() for p in sorted(Path(inputs).rglob('*')) if p.is_file()})
     members.update({'code/' + name:(Path(repository) / name).read_bytes() for name in CODE})

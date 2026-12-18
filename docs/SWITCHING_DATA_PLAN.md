@@ -68,6 +68,13 @@ by party for both years (AZ, FL, IA, MA, NV and NY refused automated access). Es
 registration alone failed validation in NC, LA and MD and is not used; voter files with vote history (decision D1)
 remain the only route to party turnout in other states.
 
+**December 18, exit-poll checks** ([analysis](../data/switching-analysis/20261217-national-04/)): state exit polls
+(NBC News / National Election Pool, 45 states in 2026, 11 in 2022) agree with the model on how groups' votes moved
+(+6.6 vs +7.0 points; correlation 0.63) but show almost no change in who voted, where the model shows a more diverse,
+younger electorate. North Carolina's official records side with the model (White share of voters 77.3% to 71.2%;
+model 75.0% to 68.8%; exit poll 74% to 73%). Used as evidence, 2024 exit polls made the 2024 test estimates worse,
+so they are used only as a check.
+
 ## Why current estimates are not reliable
 
 Before-and-after vote totals fit many different stories, including one with no

@@ -2,8 +2,9 @@
 
 ## Switching vs stay-home: all 50 states and DC
 
-[National county model, current version](../data/switching-analysis/20261217-national-03/) (adds registered
-party in NC, LA, MD and CO; earlier versions [02](../data/switching-analysis/20261217-national-02/) and
+[National county model, current version](../data/switching-analysis/20261217-national-04/) (registered party in
+NC, LA, MD and CO; 2026 exit-poll checks in 45 states; earlier versions
+[03](../data/switching-analysis/20261217-national-03/), [02](../data/switching-analysis/20261217-national-02/) and
 [01](../data/switching-analysis/20261217-national-01/)): turnout and two-party vote
 choice for 40 groups (race x age x college degree) in 3,098 county units, fitted to 2022 and 2026 county
 results and anchored to CPS 2022 and CES 2022. Who voted explains about 33% (31-36%) of the +15.0-point

@@ -1,0 +1,936 @@
+year,state,exit_office,model_office,group,exit_share_of_voters_pct,model_share_of_voters_pct,exit_dem_two_party_pct,model_dem_two_party_pct,same_office
+2022,AZ,governor,governor,WHITE,70.0,72.387,49.34,48.306,True
+2022,AZ,governor,governor,BLACK,4.0,3.291,,74.839,True
+2022,AZ,governor,governor,HISPANIC,18.0,16.263,,54.24,True
+2022,AZ,governor,governor,ASIAN+OTHER,9.0,8.059,,50.619,True
+2022,AZ,governor,governor,45-64,34.0,35.16,43.878,51.395,True
+2022,AZ,governor,governor,65+,34.0,33.499,46.939,39.793,True
+2022,AZ,governor,governor,18-24+25-44,32.0,31.341,60.606,60.398,True
+2022,AZ,governor,governor,WHITE x COLLEGE,32.0,32.463,58.586,59.958,True
+2022,AZ,governor,governor,WHITE x NONCOLLEGE,38.0,39.924,41.837,38.831,True
+2022,AZ,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,8.642,55.556,53.833,True
+2022,AZ,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,22.0,18.971,52.041,56.46,True
+2022,AZ,senate,governor,WHITE,70.0,72.387,50.6,48.306,False
+2022,AZ,senate,governor,BLACK,5.0,3.291,,74.839,False
+2022,AZ,senate,governor,HISPANIC,17.0,16.263,,54.24,False
+2022,AZ,senate,governor,ASIAN+OTHER,9.0,8.059,,50.619,False
+2022,AZ,senate,governor,45-64,34.0,35.16,45.361,51.395,False
+2022,AZ,senate,governor,65+,34.0,33.499,46.939,39.793,False
+2022,AZ,senate,governor,18-24+25-44,32.0,31.341,67.708,60.398,False
+2022,AZ,senate,governor,WHITE x COLLEGE,32.0,32.463,59.184,59.958,False
+2022,AZ,senate,governor,WHITE x NONCOLLEGE,38.0,39.924,43.75,38.831,False
+2022,AZ,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,8.642,58.333,53.833,False
+2022,AZ,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,21.0,18.971,58.763,56.46,False
+2022,FL,governor,governor,WHITE,64.0,66.278,34.045,33.785,True
+2022,FL,governor,governor,BLACK,11.0,12.392,86.455,69.056,True
+2022,FL,governor,governor,HISPANIC,21.0,17.093,40.557,41.518,True
+2022,FL,governor,governor,ASIAN+OTHER,4.0,4.238,33.333,51.687,True
+2022,FL,governor,governor,45-64,38.0,35.999,37.0,40.626,True
+2022,FL,governor,governor,65+,32.0,34.689,36.0,34.341,True
+2022,FL,governor,governor,18-24+25-44,29.0,29.311,51.02,46.734,True
+2022,FL,governor,governor,WHITE x COLLEGE,28.0,26.359,40.404,43.778,True
+2022,FL,governor,governor,WHITE x NONCOLLEGE,36.0,39.918,29.293,27.187,True
+2022,FL,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,14.0,11.223,51.515,46.504,True
+2022,FL,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,22.0,22.5,55.556,56.112,True
+2022,FL,senate,governor,WHITE,64.0,66.278,35.641,33.785,False
+2022,FL,senate,governor,BLACK,11.0,12.392,90.636,69.056,False
+2022,FL,senate,governor,HISPANIC,21.0,17.093,42.533,41.518,False
+2022,FL,senate,governor,ASIAN+OTHER,4.0,4.238,36.0,51.687,False
+2022,FL,senate,governor,45-64,39.0,35.999,38.384,40.626,False
+2022,FL,senate,governor,65+,33.0,34.689,37.374,34.341,False
+2022,FL,senate,governor,18-24+25-44,29.0,29.311,54.082,46.734,False
+2022,FL,senate,governor,WHITE x COLLEGE,28.0,26.359,42.424,43.778,False
+2022,FL,senate,governor,WHITE x NONCOLLEGE,36.0,39.918,31.0,27.187,False
+2022,FL,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,14.0,11.223,55.102,46.504,False
+2022,FL,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,22.0,22.5,56.566,56.112,False
+2022,GA,governor,governor,WHITE,61.0,62.156,25.219,24.944,True
+2022,GA,governor,governor,BLACK,28.0,29.179,90.708,87.386,True
+2022,GA,governor,governor,HISPANIC,7.0,3.932,55.879,60.156,True
+2022,GA,governor,governor,ASIAN+OTHER,4.0,4.733,51.546,58.529,True
+2022,GA,governor,governor,45-64,40.0,36.221,43.434,41.617,True
+2022,GA,governor,governor,65+,25.0,26.193,37.374,35.022,True
+2022,GA,governor,governor,18-24+25-44,35.0,37.586,56.566,58.242,True
+2022,GA,governor,governor,WHITE x COLLEGE,27.0,26.722,36.364,38.584,True
+2022,GA,governor,governor,WHITE x NONCOLLEGE,34.0,35.434,17.0,14.659,True
+2022,GA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,13.0,13.863,76.531,81.85,True
+2022,GA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,25.0,23.981,82.828,80.425,True
+2022,GA,senate,governor,WHITE,61.0,62.156,29.057,24.944,False
+2022,GA,senate,governor,BLACK,28.0,29.179,92.042,87.386,False
+2022,GA,senate,governor,HISPANIC,7.0,3.932,59.414,60.156,False
+2022,GA,senate,governor,ASIAN+OTHER,4.0,4.733,57.895,58.529,False
+2022,GA,senate,governor,45-64,40.0,36.221,45.918,41.617,False
+2022,GA,senate,governor,65+,25.0,26.193,41.414,35.022,False
+2022,GA,senate,governor,18-24+25-44,35.0,37.586,59.794,58.242,False
+2022,GA,senate,governor,WHITE x COLLEGE,27.0,26.722,40.816,38.584,False
+2022,GA,senate,governor,WHITE x NONCOLLEGE,34.0,35.434,19.388,14.659,False
+2022,GA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,13.0,13.863,79.592,81.85,False
+2022,GA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,25.0,23.981,84.536,80.425,False
+2022,MI,governor,governor,WHITE,80.0,80.919,49.62,48.58,True
+2022,MI,governor,governor,BLACK,12.0,12.429,,91.845,True
+2022,MI,governor,governor,HISPANIC,5.0,2.703,,74.882,True
+2022,MI,governor,governor,ASIAN+OTHER,4.0,3.948,,64.893,True
+2022,MI,governor,governor,45-64,39.0,36.149,51.02,51.366,True
+2022,MI,governor,governor,65+,30.0,28.698,52.525,49.036,True
+2022,MI,governor,governor,18-24+25-44,31.0,35.154,64.286,64.496,True
+2022,MI,governor,governor,WHITE x COLLEGE,32.0,30.707,60.606,59.566,True
+2022,MI,governor,governor,WHITE x NONCOLLEGE,48.0,50.212,42.424,41.862,True
+2022,MI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,6.0,5.883,74.0,78.844,True
+2022,MI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,14.0,13.198,82.828,86.103,True
+2022,NC,senate,senate,WHITE,74.0,74.977,37.019,39.483,True
+2022,NC,senate,senate,BLACK,16.0,18.365,94.579,83.898,True
+2022,NC,senate,senate,HISPANIC,6.0,3.255,,45.955,True
+2022,NC,senate,senate,ASIAN+OTHER,4.0,3.403,55.208,54.271,True
+2022,NC,senate,senate,45-64,39.0,37.431,47.0,43.708,True
+2022,NC,senate,senate,65+,29.0,29.022,43.434,40.599,True
+2022,NC,senate,senate,18-24+25-44,32.0,33.547,54.639,60.246,True
+2022,NC,senate,senate,WHITE x COLLEGE,33.0,31.89,53.535,56.138,True
+2022,NC,senate,senate,WHITE x NONCOLLEGE,41.0,43.087,25.253,27.156,True
+2022,NC,senate,senate,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,9.0,8.093,80.808,76.737,True
+2022,NC,senate,senate,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,17.0,16.93,79.381,74.072,True
+2022,NH,governor,governor,WHITE,92.0,94.492,42.103,41.539,True
+2022,NH,governor,governor,BLACK,2.0,0.813,,80.253,True
+2022,NH,governor,governor,HISPANIC,3.0,1.658,,48.188,True
+2022,NH,governor,governor,ASIAN+OTHER,4.0,3.037,,48.137,True
+2022,NH,governor,governor,45-64,38.0,40.242,36.735,34.989,True
+2022,NH,governor,governor,65+,34.0,30.858,39.796,42.751,True
+2022,NH,governor,governor,18-24+25-44,28.0,28.9,54.545,51.529,True
+2022,NH,governor,governor,WHITE x COLLEGE,42.0,42.8,50.0,51.835,True
+2022,NH,governor,governor,WHITE x NONCOLLEGE,50.0,51.692,35.714,33.014,True
+2022,NH,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,5.0,2.684,,50.599,True
+2022,NH,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,4.0,2.823,,55.069,True
+2022,NH,senate,governor,WHITE,91.0,94.492,52.869,41.539,False
+2022,NH,senate,governor,BLACK,2.0,0.813,,80.253,False
+2022,NH,senate,governor,HISPANIC,3.0,1.658,,48.188,False
+2022,NH,senate,governor,ASIAN+OTHER,4.0,3.037,,48.137,False
+2022,NH,senate,governor,45-64,38.0,40.242,45.455,34.989,False
+2022,NH,senate,governor,65+,34.0,30.858,51.515,42.751,False
+2022,NH,senate,governor,18-24+25-44,28.0,28.9,68.367,51.529,False
+2022,NH,senate,governor,WHITE x COLLEGE,42.0,42.8,61.224,51.835,False
+2022,NH,senate,governor,WHITE x NONCOLLEGE,50.0,51.692,46.939,33.014,False
+2022,NH,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,5.0,2.684,,50.599,False
+2022,NH,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,4.0,2.823,,55.069,False
+2022,NV,governor,governor,WHITE,66.0,66.555,40.282,40.991,True
+2022,NV,governor,governor,BLACK,11.0,9.399,85.486,80.44,True
+2022,NV,governor,governor,HISPANIC,15.0,12.922,66.111,61.711,True
+2022,NV,governor,governor,ASIAN+OTHER,8.0,11.125,48.958,57.601,True
+2022,NV,governor,governor,45-64,36.0,34.771,40.816,47.388,True
+2022,NV,governor,governor,65+,32.0,30.54,43.878,41.245,True
+2022,NV,governor,governor,18-24+25-44,32.0,34.689,63.265,58.088,True
+2022,NV,governor,governor,WHITE x COLLEGE,25.0,25.232,48.98,48.023,True
+2022,NV,governor,governor,WHITE x NONCOLLEGE,40.0,41.323,34.694,36.697,True
+2022,NV,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,11.0,10.001,66.667,56.535,True
+2022,NV,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,24.0,23.444,68.75,69.477,True
+2022,NV,senate,governor,WHITE,66.0,66.555,41.364,40.991,False
+2022,NV,senate,governor,BLACK,11.0,9.399,85.808,80.44,False
+2022,NV,senate,governor,HISPANIC,14.0,12.922,68.064,61.711,False
+2022,NV,senate,governor,ASIAN+OTHER,8.0,11.125,49.474,57.601,False
+2022,NV,senate,governor,45-64,36.0,34.771,42.268,47.388,False
+2022,NV,senate,governor,65+,32.0,30.54,43.878,41.245,False
+2022,NV,senate,governor,18-24+25-44,32.0,34.689,65.263,58.088,False
+2022,NV,senate,governor,WHITE x COLLEGE,26.0,25.232,49.495,48.023,False
+2022,NV,senate,governor,WHITE x NONCOLLEGE,40.0,41.323,35.714,36.697,False
+2022,NV,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,10.0,10.001,65.625,56.535,False
+2022,NV,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,23.0,23.444,71.579,69.477,False
+2022,OH,governor,governor,WHITE,84.0,87.09,32.179,33.747,True
+2022,OH,governor,governor,BLACK,12.0,8.169,67.0,66.881,True
+2022,OH,governor,governor,HISPANIC,2.0,1.89,,51.223,True
+2022,OH,governor,governor,ASIAN+OTHER,2.0,2.851,,53.827,True
+2022,OH,governor,governor,45-64,39.0,37.438,33.333,31.786,True
+2022,OH,governor,governor,65+,31.0,30.504,32.0,31.48,True
+2022,OH,governor,governor,18-24+25-44,30.0,32.058,47.959,49.454,True
+2022,OH,governor,governor,WHITE x COLLEGE,37.0,36.07,38.384,41.709,True
+2022,OH,governor,governor,WHITE x NONCOLLEGE,46.0,51.02,27.273,28.119,True
+2022,OH,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,6.0,4.892,56.0,54.111,True
+2022,OH,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,11.0,8.018,63.0,66.34,True
+2022,OH,senate,governor,WHITE,83.0,87.09,40.574,33.747,False
+2022,OH,senate,governor,BLACK,12.0,8.169,86.791,66.881,False
+2022,OH,senate,governor,HISPANIC,2.0,1.89,,51.223,False
+2022,OH,senate,governor,ASIAN+OTHER,2.0,2.851,,53.827,False
+2022,OH,senate,governor,45-64,39.0,37.438,44.0,31.786,False
+2022,OH,senate,governor,65+,31.0,30.504,44.444,31.48,False
+2022,OH,senate,governor,18-24+25-44,30.0,32.058,53.0,49.454,False
+2022,OH,senate,governor,WHITE x COLLEGE,37.0,36.07,49.0,41.709,False
+2022,OH,senate,governor,WHITE x NONCOLLEGE,46.0,51.02,34.343,28.119,False
+2022,OH,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,6.0,4.892,73.737,54.111,False
+2022,OH,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,11.0,8.018,79.592,66.34,False
+2022,PA,governor,governor,WHITE,82.0,83.422,50.939,53.51,True
+2022,PA,governor,governor,BLACK,8.0,9.594,,88.872,True
+2022,PA,governor,governor,HISPANIC,8.0,3.351,,57.244,True
+2022,PA,governor,governor,ASIAN+OTHER,3.0,3.633,,66.126,True
+2022,PA,governor,governor,45-64,35.0,36.967,52.0,53.567,True
+2022,PA,governor,governor,65+,34.0,29.314,52.041,50.384,True
+2022,PA,governor,governor,18-24+25-44,31.0,33.719,66.327,67.955,True
+2022,PA,governor,governor,WHITE x COLLEGE,35.0,34.426,62.626,67.052,True
+2022,PA,governor,governor,WHITE x NONCOLLEGE,47.0,48.996,43.434,43.994,True
+2022,PA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,6.0,5.668,76.768,74.245,True
+2022,PA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,12.0,10.91,82.828,79.181,True
+2022,PA,senate,governor,WHITE,81.0,83.422,45.583,53.51,False
+2022,PA,senate,governor,BLACK,8.0,9.594,,88.872,False
+2022,PA,senate,governor,HISPANIC,7.0,3.351,,57.244,False
+2022,PA,senate,governor,ASIAN+OTHER,3.0,3.633,,66.126,False
+2022,PA,senate,governor,45-64,35.0,36.967,46.465,53.567,False
+2022,PA,senate,governor,65+,34.0,29.314,46.465,50.384,False
+2022,PA,senate,governor,18-24+25-44,31.0,33.719,64.286,67.955,False
+2022,PA,senate,governor,WHITE x COLLEGE,35.0,34.426,56.566,67.052,False
+2022,PA,senate,governor,WHITE x NONCOLLEGE,47.0,48.996,38.776,43.994,False
+2022,PA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,6.0,5.668,74.747,74.245,False
+2022,PA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,12.0,10.91,79.798,79.181,False
+2022,TX,governor,governor,WHITE,62.0,59.347,33.243,30.919,True
+2022,TX,governor,governor,BLACK,12.0,11.192,84.455,75.055,True
+2022,TX,governor,governor,HISPANIC,21.0,23.568,58.892,61.386,True
+2022,TX,governor,governor,ASIAN+OTHER,5.0,5.893,42.424,54.944,True
+2022,TX,governor,governor,45-64,34.0,38.568,40.0,41.98,True
+2022,TX,governor,governor,65+,27.0,25.641,37.374,30.908,True
+2022,TX,governor,governor,18-24+25-44,39.0,35.79,55.102,56.828,True
+2022,TX,governor,governor,WHITE x COLLEGE,31.0,28.427,39.394,42.532,True
+2022,TX,governor,governor,WHITE x NONCOLLEGE,31.0,30.92,27.273,20.242,True
+2022,TX,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,14.0,14.188,65.657,63.576,True
+2022,TX,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,25.0,26.466,64.286,64.558,True
+2022,WI,governor,governor,WHITE,88.0,90.324,47.502,49.669,True
+2022,WI,governor,governor,BLACK,7.0,3.681,,83.037,True
+2022,WI,governor,governor,HISPANIC,3.0,2.548,,63.592,True
+2022,WI,governor,governor,ASIAN+OTHER,3.0,3.447,,62.918,True
+2022,WI,governor,governor,45-64,37.0,35.362,45.455,46.099,True
+2022,WI,governor,governor,65+,34.0,27.19,49.495,42.143,True
+2022,WI,governor,governor,18-24+25-44,29.0,37.449,61.616,63.95,True
+2022,WI,governor,governor,WHITE x COLLEGE,35.0,34.933,60.0,60.491,True
+2022,WI,governor,governor,WHITE x NONCOLLEGE,53.0,55.391,39.0,42.844,True
+2022,WI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,3.0,3.161,75.258,65.561,True
+2022,WI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,9.0,6.514,81.818,73.267,True
+2022,WI,senate,governor,WHITE,87.0,90.324,45.394,49.669,False
+2022,WI,senate,governor,BLACK,7.0,3.681,,83.037,False
+2022,WI,senate,governor,HISPANIC,3.0,2.548,,63.592,False
+2022,WI,senate,governor,ASIAN+OTHER,3.0,3.447,,62.918,False
+2022,WI,senate,governor,45-64,37.0,35.362,43.0,46.099,False
+2022,WI,senate,governor,65+,34.0,27.19,46.465,42.143,False
+2022,WI,senate,governor,18-24+25-44,29.0,37.449,61.616,63.95,False
+2022,WI,senate,governor,WHITE x COLLEGE,35.0,34.933,58.586,60.491,False
+2022,WI,senate,governor,WHITE x NONCOLLEGE,53.0,55.391,37.0,42.844,False
+2022,WI,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,3.0,3.161,73.0,65.561,False
+2022,WI,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,9.0,6.514,80.808,73.267,False
+2026,AK,governor,governor,WHITE,74.0,72.294,78.053,49.26,True
+2026,AK,governor,governor,BLACK,2.0,2.86,,87.406,True
+2026,AK,governor,governor,HISPANIC,4.0,4.465,,62.659,True
+2026,AK,governor,governor,ASIAN+OTHER,19.0,20.382,80.303,50.662,True
+2026,AK,governor,governor,45-64,36.0,38.388,76.271,46.892,True
+2026,AK,governor,governor,65+,33.0,23.487,77.966,52.326,True
+2026,AK,governor,governor,18-24+25-44,31.0,38.125,83.117,54.936,True
+2026,AK,governor,governor,WHITE x COLLEGE,37.0,33.661,86.842,56.693,True
+2026,AK,governor,governor,WHITE x NONCOLLEGE,38.0,38.632,67.273,42.783,True
+2026,AK,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,9.0,7.991,81.967,54.099,True
+2026,AK,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,15.0,19.715,77.941,57.315,True
+2026,AK,senate,governor,WHITE,74.0,72.294,50.346,49.26,False
+2026,AK,senate,governor,BLACK,2.0,2.86,,87.406,False
+2026,AK,senate,governor,HISPANIC,4.0,4.465,,62.659,False
+2026,AK,senate,governor,ASIAN+OTHER,19.0,20.382,57.292,50.662,False
+2026,AK,senate,governor,45-64,36.0,38.388,45.833,46.892,False
+2026,AK,senate,governor,65+,33.0,23.487,45.361,52.326,False
+2026,AK,senate,governor,18-24+25-44,31.0,38.125,67.368,54.936,False
+2026,AK,senate,governor,WHITE x COLLEGE,37.0,33.661,64.583,56.693,False
+2026,AK,senate,governor,WHITE x NONCOLLEGE,38.0,38.632,37.5,42.783,False
+2026,AK,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,9.0,7.991,53.125,54.099,False
+2026,AK,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,16.0,19.715,58.333,57.315,False
+2026,AL,governor,governor,WHITE,72.0,63.114,34.245,26.425,True
+2026,AL,governor,governor,BLACK,22.0,31.167,,91.06,True
+2026,AL,governor,governor,HISPANIC,2.0,2.134,,58.641,True
+2026,AL,governor,governor,ASIAN+OTHER,3.0,3.585,,49.35,True
+2026,AL,governor,governor,45-64,37.0,37.133,46.0,45.062,True
+2026,AL,governor,governor,65+,40.0,28.885,40.0,40.992,True
+2026,AL,governor,governor,18-24+25-44,23.0,33.982,64.646,57.401,True
+2026,AL,governor,governor,WHITE x COLLEGE,29.0,28.271,49.0,38.634,True
+2026,AL,governor,governor,WHITE x NONCOLLEGE,44.0,34.843,25.0,16.52,True
+2026,AL,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,10.0,10.993,80.808,84.811,True
+2026,AL,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,18.0,25.893,84.848,85.267,True
+2026,AL,senate,governor,WHITE,72.0,63.114,32.042,26.425,False
+2026,AL,senate,governor,BLACK,23.0,31.167,,91.06,False
+2026,AL,senate,governor,HISPANIC,1.0,2.134,,58.641,False
+2026,AL,senate,governor,ASIAN+OTHER,3.0,3.585,,49.35,False
+2026,AL,senate,governor,45-64,37.0,37.133,44.0,45.062,False
+2026,AL,senate,governor,65+,40.0,28.885,38.0,40.992,False
+2026,AL,senate,governor,18-24+25-44,23.0,33.982,60.606,57.401,False
+2026,AL,senate,governor,WHITE x COLLEGE,29.0,28.271,45.0,38.634,False
+2026,AL,senate,governor,WHITE x NONCOLLEGE,44.0,34.843,23.232,16.52,False
+2026,AL,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,10.0,10.993,79.798,84.811,False
+2026,AL,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,18.0,25.893,80.0,85.267,False
+2026,AR,governor,governor,WHITE,80.0,77.201,32.083,31.623,True
+2026,AR,governor,governor,BLACK,9.0,13.289,,86.669,True
+2026,AR,governor,governor,HISPANIC,3.0,2.93,,68.154,True
+2026,AR,governor,governor,ASIAN+OTHER,7.0,6.579,,54.755,True
+2026,AR,governor,governor,45-64,35.0,37.734,38.71,39.716,True
+2026,AR,governor,governor,65+,38.0,27.953,26.087,31.086,True
+2026,AR,governor,governor,18-24+25-44,28.0,34.313,66.304,52.035,True
+2026,AR,governor,governor,WHITE x COLLEGE,28.0,34.476,44.565,41.973,True
+2026,AR,governor,governor,WHITE x NONCOLLEGE,52.0,42.726,25.806,23.271,True
+2026,AR,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,8.413,,73.835,True
+2026,AR,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,12.0,14.385,,75.807,True
+2026,AR,senate,governor,WHITE,80.0,77.201,34.658,31.623,False
+2026,AR,senate,governor,BLACK,9.0,13.289,,86.669,False
+2026,AR,senate,governor,HISPANIC,3.0,2.93,,68.154,False
+2026,AR,senate,governor,ASIAN+OTHER,7.0,6.579,,54.755,False
+2026,AR,senate,governor,45-64,35.0,37.734,43.299,39.716,False
+2026,AR,senate,governor,65+,38.0,27.953,26.804,31.086,False
+2026,AR,senate,governor,18-24+25-44,28.0,34.313,67.01,52.035,False
+2026,AR,senate,governor,WHITE x COLLEGE,28.0,34.476,46.875,41.973,False
+2026,AR,senate,governor,WHITE x NONCOLLEGE,52.0,42.726,28.125,23.271,False
+2026,AR,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,8.413,,73.835,False
+2026,AR,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,12.0,14.385,,75.807,False
+2026,AZ,governor,governor,WHITE,71.0,68.052,53.578,52.091,True
+2026,AZ,governor,governor,BLACK,4.0,4.037,,83.461,True
+2026,AZ,governor,governor,HISPANIC,17.0,18.25,62.377,67.436,True
+2026,AZ,governor,governor,ASIAN+OTHER,9.0,9.662,60.204,58.012,True
+2026,AZ,governor,governor,45-64,33.0,34.006,59.184,57.736,True
+2026,AZ,governor,governor,65+,41.0,33.385,52.525,43.217,True
+2026,AZ,governor,governor,18-24+25-44,27.0,32.609,60.825,69.514,True
+2026,AZ,governor,governor,WHITE x COLLEGE,34.0,35.438,65.657,62.503,True
+2026,AZ,governor,governor,WHITE x NONCOLLEGE,38.0,32.613,43.434,40.776,True
+2026,AZ,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,10.0,11.731,71.429,65.969,True
+2026,AZ,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,18.0,20.217,61.458,66.983,True
+2026,CA,governor,governor,WHITE,54.0,45.234,60.037,54.77,True
+2026,CA,governor,governor,BLACK,5.0,6.143,,88.711,True
+2026,CA,governor,governor,HISPANIC,23.0,31.324,68.913,76.4,True
+2026,CA,governor,governor,ASIAN+OTHER,19.0,17.299,71.0,66.543,True
+2026,CA,governor,governor,45-64,33.0,33.834,66.0,61.264,True
+2026,CA,governor,governor,65+,36.0,23.892,59.0,54.917,True
+2026,CA,governor,governor,18-24+25-44,31.0,42.274,73.0,75.267,True
+2026,CA,governor,governor,WHITE x COLLEGE,30.0,25.205,69.0,67.085,True
+2026,CA,governor,governor,WHITE x NONCOLLEGE,24.0,20.029,49.0,39.272,True
+2026,CA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,21.0,19.925,74.0,73.867,True
+2026,CA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,25.0,34.841,71.0,75.125,True
+2026,CO,governor,governor,WHITE,82.0,77.104,64.221,61.485,True
+2026,CO,governor,governor,BLACK,1.0,3.277,,90.413,True
+2026,CO,governor,governor,HISPANIC,10.0,13.46,,75.329,True
+2026,CO,governor,governor,ASIAN+OTHER,7.0,6.159,,68.001,True
+2026,CO,governor,governor,45-64,32.0,34.114,61.29,61.471,True
+2026,CO,governor,governor,65+,32.0,23.001,62.105,48.505,True
+2026,CO,governor,governor,18-24+25-44,36.0,42.886,69.474,75.948,True
+2026,CO,governor,governor,WHITE x COLLEGE,51.0,44.663,68.75,71.322,True
+2026,CO,governor,governor,WHITE x NONCOLLEGE,32.0,32.442,56.383,47.941,True
+2026,CO,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,8.922,63.542,74.884,True
+2026,CO,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,10.0,13.973,69.048,75.92,True
+2026,CO,senate,governor,WHITE,82.0,77.104,62.721,61.485,False
+2026,CO,senate,governor,BLACK,1.0,3.277,,90.413,False
+2026,CO,senate,governor,HISPANIC,10.0,13.46,,75.329,False
+2026,CO,senate,governor,ASIAN+OTHER,7.0,6.159,,68.001,False
+2026,CO,senate,governor,45-64,32.0,34.114,59.794,61.471,False
+2026,CO,senate,governor,65+,32.0,23.001,61.053,48.505,False
+2026,CO,senate,governor,18-24+25-44,36.0,42.886,68.085,75.948,False
+2026,CO,senate,governor,WHITE x COLLEGE,51.0,44.663,67.708,71.322,False
+2026,CO,senate,governor,WHITE x NONCOLLEGE,32.0,32.442,55.208,47.941,False
+2026,CO,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,8.922,62.5,74.884,False
+2026,CO,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,10.0,13.973,68.539,75.92,False
+2026,CT,governor,governor,WHITE,83.0,74.21,55.627,53.243,True
+2026,CT,governor,governor,BLACK,6.0,9.462,,90.113,True
+2026,CT,governor,governor,HISPANIC,5.0,11.125,,71.625,True
+2026,CT,governor,governor,ASIAN+OTHER,7.0,5.203,,68.395,True
+2026,CT,governor,governor,45-64,36.0,39.687,60.0,54.111,True
+2026,CT,governor,governor,65+,37.0,29.228,59.0,46.451,True
+2026,CT,governor,governor,18-24+25-44,27.0,31.085,58.0,78.859,True
+2026,CT,governor,governor,WHITE x COLLEGE,43.0,41.921,67.0,64.96,True
+2026,CT,governor,governor,WHITE x NONCOLLEGE,40.0,32.289,44.0,38.03,True
+2026,CT,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,10.161,73.0,79.139,True
+2026,CT,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,10.0,15.629,79.0,76.858,True
+2026,DE,senate,house,WHITE,72.0,70.585,58.039,55.835,False
+2026,DE,senate,house,BLACK,17.0,18.699,,92.073,False
+2026,DE,senate,house,HISPANIC,3.0,5.24,,75.914,False
+2026,DE,senate,house,ASIAN+OTHER,7.0,5.476,,68.586,False
+2026,DE,senate,house,45-64,31.0,34.881,60.0,60.904,False
+2026,DE,senate,house,65+,45.0,35.259,59.0,58.122,False
+2026,DE,senate,house,18-24+25-44,24.0,29.86,77.0,75.768,False
+2026,DE,senate,house,WHITE x COLLEGE,33.0,32.337,71.717,65.217,False
+2026,DE,senate,house,WHITE x NONCOLLEGE,40.0,38.248,48.0,47.903,False
+2026,DE,senate,house,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,11.0,11.334,,82.669,False
+2026,DE,senate,house,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,16.0,18.081,,86.172,False
+2026,FL,governor,governor,WHITE,67.0,59.921,40.947,38.868,True
+2026,FL,governor,governor,BLACK,10.0,13.646,86.4,81.032,True
+2026,FL,governor,governor,HISPANIC,17.0,20.802,55.506,55.465,True
+2026,FL,governor,governor,ASIAN+OTHER,6.0,5.631,62.887,61.672,True
+2026,FL,governor,governor,45-64,34.0,35.117,44.444,49.773,True
+2026,FL,governor,governor,65+,41.0,33.55,43.0,38.888,True
+2026,FL,governor,governor,18-24+25-44,24.0,31.332,67.347,60.104,True
+2026,FL,governor,governor,WHITE x COLLEGE,31.0,27.547,49.495,46.968,True
+2026,FL,governor,governor,WHITE x NONCOLLEGE,36.0,32.375,33.333,31.976,True
+2026,FL,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,15.0,14.996,65.657,58.747,True
+2026,FL,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,18.0,25.083,66.667,68.806,True
+2026,GA,governor,governor,WHITE,60.0,56.966,34.074,30.752,True
+2026,GA,governor,governor,BLACK,28.0,31.126,92.208,90.886,True
+2026,GA,governor,governor,HISPANIC,5.0,5.504,63.657,76.195,True
+2026,GA,governor,governor,ASIAN+OTHER,8.0,6.404,63.636,68.143,True
+2026,GA,governor,governor,45-64,37.0,34.894,51.515,49.252,True
+2026,GA,governor,governor,65+,29.0,25.07,42.424,40.133,True
+2026,GA,governor,governor,18-24+25-44,34.0,40.036,67.677,67.733,True
+2026,GA,governor,governor,WHITE x COLLEGE,29.0,27.393,45.455,42.925,True
+2026,GA,governor,governor,WHITE x NONCOLLEGE,31.0,29.573,24.242,19.477,True
+2026,GA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,18.0,17.467,82.0,86.03,True
+2026,GA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,22.0,25.566,84.536,85.344,True
+2026,GA,senate,governor,WHITE,60.0,56.966,39.903,30.752,False
+2026,GA,senate,governor,BLACK,28.0,31.126,93.81,90.886,False
+2026,GA,senate,governor,HISPANIC,5.0,5.504,67.443,76.195,False
+2026,GA,senate,governor,ASIAN+OTHER,8.0,6.404,70.707,68.143,False
+2026,GA,senate,governor,45-64,37.0,34.894,55.556,49.252,False
+2026,GA,senate,governor,65+,29.0,25.07,46.0,40.133,False
+2026,GA,senate,governor,18-24+25-44,34.0,40.036,73.737,67.733,False
+2026,GA,senate,governor,WHITE x COLLEGE,29.0,27.393,52.525,42.925,False
+2026,GA,senate,governor,WHITE x NONCOLLEGE,31.0,29.573,29.293,19.477,False
+2026,GA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,18.0,17.467,87.0,86.03,False
+2026,GA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,22.0,25.566,85.714,85.344,False
+2026,HI,governor,governor,WHITE,35.0,27.406,,72.887,True
+2026,HI,governor,governor,BLACK,0.0,2.161,,91.874,True
+2026,HI,governor,governor,HISPANIC,6.0,6.608,,76.979,True
+2026,HI,governor,governor,ASIAN+OTHER,58.0,63.825,71.0,71.435,True
+2026,HI,governor,governor,45-64,27.0,33.242,63.0,76.964,True
+2026,HI,governor,governor,65+,43.0,32.531,79.0,63.119,True
+2026,HI,governor,governor,18-24+25-44,29.0,34.227,,77.493,True
+2026,HI,governor,governor,WHITE x COLLEGE,21.0,17.75,85.0,76.413,True
+2026,HI,governor,governor,WHITE x NONCOLLEGE,14.0,9.656,,66.404,True
+2026,HI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,30.0,34.523,83.0,68.675,True
+2026,HI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,35.0,38.072,58.0,76.06,True
+2026,IA,governor,governor,WHITE,90.0,91.121,54.164,53.443,True
+2026,IA,governor,governor,BLACK,2.0,2.533,,92.57,True
+2026,IA,governor,governor,HISPANIC,2.0,2.858,,73.079,True
+2026,IA,governor,governor,ASIAN+OTHER,5.0,3.488,62.0,68.41,True
+2026,IA,governor,governor,45-64,34.0,35.279,50.505,53.989,True
+2026,IA,governor,governor,65+,36.0,28.645,53.0,48.206,True
+2026,IA,governor,governor,18-24+25-44,30.0,36.076,64.0,62.817,True
+2026,IA,governor,governor,WHITE x COLLEGE,35.0,37.574,62.0,66.116,True
+2026,IA,governor,governor,WHITE x NONCOLLEGE,56.0,53.547,50.0,44.55,True
+2026,IA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,3.0,3.351,67.677,75.258,True
+2026,IA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,6.0,5.528,64.0,77.743,True
+2026,IA,senate,governor,WHITE,90.0,91.121,50.7,53.443,False
+2026,IA,senate,governor,BLACK,2.0,2.533,,92.57,False
+2026,IA,senate,governor,HISPANIC,3.0,2.858,,73.079,False
+2026,IA,senate,governor,ASIAN+OTHER,5.0,3.488,63.83,68.41,False
+2026,IA,senate,governor,45-64,34.0,35.279,45.918,53.989,False
+2026,IA,senate,governor,65+,36.0,28.645,51.02,48.206,False
+2026,IA,senate,governor,18-24+25-44,30.0,36.076,61.053,62.817,False
+2026,IA,senate,governor,WHITE x COLLEGE,35.0,37.574,59.184,66.116,False
+2026,IA,senate,governor,WHITE x NONCOLLEGE,56.0,53.547,45.833,44.55,False
+2026,IA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,3.0,3.351,66.327,75.258,False
+2026,IA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,6.0,5.528,64.894,77.743,False
+2026,ID,governor,governor,WHITE,86.0,88.825,34.089,33.544,True
+2026,ID,governor,governor,BLACK,-1.0,0.527,,88.408,True
+2026,ID,governor,governor,HISPANIC,8.0,5.935,,61.804,True
+2026,ID,governor,governor,ASIAN+OTHER,6.0,4.713,,47.646,True
+2026,ID,governor,governor,45-64,31.0,33.921,38.202,26.959,True
+2026,ID,governor,governor,65+,40.0,30.575,24.731,32.103,True
+2026,ID,governor,governor,18-24+25-44,29.0,35.504,51.765,48.487,True
+2026,ID,governor,governor,WHITE x COLLEGE,33.0,37.795,48.864,43.235,True
+2026,ID,governor,governor,WHITE x NONCOLLEGE,53.0,51.03,25.275,26.366,True
+2026,ID,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,4.0,3.911,,54.549,True
+2026,ID,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,10.0,7.264,,58.454,True
+2026,IL,governor,governor,WHITE,75.0,71.515,55.684,53.941,True
+2026,IL,governor,governor,BLACK,11.0,13.58,,91.927,True
+2026,IL,governor,governor,HISPANIC,7.0,8.391,,78.639,True
+2026,IL,governor,governor,ASIAN+OTHER,8.0,6.513,73.469,80.506,True
+2026,IL,governor,governor,45-64,35.0,34.514,62.887,59.806,True
+2026,IL,governor,governor,65+,36.0,25.822,53.608,55.489,True
+2026,IL,governor,governor,18-24+25-44,29.0,39.663,72.917,70.422,True
+2026,IL,governor,governor,WHITE x COLLEGE,40.0,38.918,68.041,68.929,True
+2026,IL,governor,governor,WHITE x NONCOLLEGE,36.0,32.597,41.837,36.046,True
+2026,IL,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,11.0,13.013,81.443,86.949,True
+2026,IL,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,14.0,15.472,84.375,84.098,True
+2026,IL,senate,governor,WHITE,75.0,71.515,55.425,53.941,False
+2026,IL,senate,governor,BLACK,11.0,13.58,,91.927,False
+2026,IL,senate,governor,HISPANIC,7.0,8.391,,78.639,False
+2026,IL,senate,governor,ASIAN+OTHER,8.0,6.513,75.51,80.506,False
+2026,IL,senate,governor,45-64,35.0,34.514,63.265,59.806,False
+2026,IL,senate,governor,65+,36.0,25.822,52.525,55.489,False
+2026,IL,senate,governor,18-24+25-44,29.0,39.663,73.469,70.422,False
+2026,IL,senate,governor,WHITE x COLLEGE,40.0,38.918,67.347,68.929,False
+2026,IL,senate,governor,WHITE x NONCOLLEGE,36.0,32.597,42.424,36.046,False
+2026,IL,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,11.0,13.013,81.633,86.949,False
+2026,IL,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,14.0,15.472,83.838,84.098,False
+2026,KS,governor,governor,WHITE,85.0,82.322,47.035,44.732,True
+2026,KS,governor,governor,BLACK,2.0,4.938,,92.658,True
+2026,KS,governor,governor,HISPANIC,5.0,7.081,,74.932,True
+2026,KS,governor,governor,ASIAN+OTHER,7.0,5.659,65.0,66.89,True
+2026,KS,governor,governor,45-64,34.0,34.939,46.0,49.23,True
+2026,KS,governor,governor,65+,40.0,29.8,47.0,39.096,True
+2026,KS,governor,governor,18-24+25-44,26.0,35.261,61.0,61.37,True
+2026,KS,governor,governor,WHITE x COLLEGE,40.0,40.07,56.0,55.605,True
+2026,KS,governor,governor,WHITE x NONCOLLEGE,46.0,42.251,40.0,34.419,True
+2026,KS,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,5.0,6.39,,75.915,True
+2026,KS,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,10.0,11.288,60.0,78.098,True
+2026,KS,senate,governor,WHITE,86.0,82.322,50.34,44.732,False
+2026,KS,senate,governor,BLACK,2.0,4.938,,92.658,False
+2026,KS,senate,governor,HISPANIC,5.0,7.081,,74.932,False
+2026,KS,senate,governor,ASIAN+OTHER,7.0,5.659,63.441,66.89,False
+2026,KS,senate,governor,45-64,34.0,34.939,45.918,49.23,False
+2026,KS,senate,governor,65+,40.0,29.8,48.454,39.096,False
+2026,KS,senate,governor,18-24+25-44,26.0,35.261,68.085,61.37,False
+2026,KS,senate,governor,WHITE x COLLEGE,40.0,40.07,57.143,55.605,False
+2026,KS,senate,governor,WHITE x NONCOLLEGE,46.0,42.251,44.33,34.419,False
+2026,KS,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,5.0,6.39,,75.915,False
+2026,KS,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,9.0,11.288,58.947,78.098,False
+2026,KY,senate,senate,WHITE,90.0,87.494,41.006,38.269,True
+2026,KY,senate,senate,BLACK,5.0,6.868,,93.191,True
+2026,KY,senate,senate,HISPANIC,1.0,2.083,,74.715,True
+2026,KY,senate,senate,ASIAN+OTHER,4.0,3.555,,63.668,True
+2026,KY,senate,senate,45-64,37.0,39.253,44.444,37.09,True
+2026,KY,senate,senate,65+,35.0,27.914,35.714,34.675,True
+2026,KY,senate,senate,18-24+25-44,29.0,32.833,53.608,59.286,True
+2026,KY,senate,senate,WHITE x COLLEGE,37.0,36.231,54.0,52.15,True
+2026,KY,senate,senate,WHITE x NONCOLLEGE,53.0,51.264,31.959,28.459,True
+2026,KY,senate,senate,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,4.0,4.795,,81.574,True
+2026,KY,senate,senate,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,6.0,7.711,,81.814,True
+2026,LA,senate,senate,WHITE,68.0,56.357,33.5,25.199,True
+2026,LA,senate,senate,BLACK,23.0,36.262,,85.818,True
+2026,LA,senate,senate,HISPANIC,4.0,3.254,,58.234,True
+2026,LA,senate,senate,ASIAN+OTHER,5.0,4.127,,48.168,True
+2026,LA,senate,senate,45-64,37.0,36.711,49.0,44.518,True
+2026,LA,senate,senate,65+,38.0,27.801,42.0,41.195,True
+2026,LA,senate,senate,18-24+25-44,26.0,35.487,60.0,60.325,True
+2026,LA,senate,senate,WHITE x COLLEGE,27.0,23.552,46.0,40.91,True
+2026,LA,senate,senate,WHITE x NONCOLLEGE,41.0,32.806,26.0,13.921,True
+2026,LA,senate,senate,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,11.0,11.672,85.0,82.546,True
+2026,LA,senate,senate,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,21.0,31.971,81.0,79.345,True
+2026,MA,governor,governor,WHITE,84.0,81.192,63.603,60.673,True
+2026,MA,governor,governor,BLACK,2.0,5.559,,92.94,True
+2026,MA,governor,governor,HISPANIC,7.0,6.481,,74.051,True
+2026,MA,governor,governor,ASIAN+OTHER,7.0,6.768,,78.085,True
+2026,MA,governor,governor,45-64,37.0,34.371,54.082,57.497,True
+2026,MA,governor,governor,65+,38.0,29.839,64.286,55.371,True
+2026,MA,governor,governor,18-24+25-44,25.0,35.79,79.348,78.87,True
+2026,MA,governor,governor,WHITE x COLLEGE,52.0,46.75,72.165,69.171,True
+2026,MA,governor,governor,WHITE x NONCOLLEGE,34.0,34.441,51.546,49.137,True
+2026,MA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,6.0,8.639,70.103,81.052,True
+2026,MA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,8.0,10.169,,81.114,True
+2026,MA,senate,governor,WHITE,84.0,81.192,64.792,60.673,False
+2026,MA,senate,governor,BLACK,2.0,5.559,,92.94,False
+2026,MA,senate,governor,HISPANIC,7.0,6.481,,74.051,False
+2026,MA,senate,governor,ASIAN+OTHER,7.0,6.768,,78.085,False
+2026,MA,senate,governor,45-64,37.0,34.371,59.574,57.497,False
+2026,MA,senate,governor,65+,38.0,29.839,64.286,55.371,False
+2026,MA,senate,governor,18-24+25-44,25.0,35.79,78.495,78.87,False
+2026,MA,senate,governor,WHITE x COLLEGE,52.0,46.75,72.917,69.171,False
+2026,MA,senate,governor,WHITE x NONCOLLEGE,34.0,34.441,53.125,49.137,False
+2026,MA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,6.0,8.639,80.208,81.052,False
+2026,MA,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,8.0,10.169,,81.114,False
+2026,MD,governor,governor,WHITE,59.0,56.024,55.486,50.441,True
+2026,MD,governor,governor,BLACK,26.0,30.507,,97.422,True
+2026,MD,governor,governor,HISPANIC,5.0,5.484,,85.538,True
+2026,MD,governor,governor,ASIAN+OTHER,9.0,7.985,79.348,71.806,True
+2026,MD,governor,governor,45-64,38.0,37.698,66.327,69.645,True
+2026,MD,governor,governor,65+,31.0,27.807,58.163,53.731,True
+2026,MD,governor,governor,18-24+25-44,31.0,34.495,81.111,78.876,True
+2026,MD,governor,governor,WHITE x COLLEGE,36.0,33.08,63.918,62.929,True
+2026,MD,governor,governor,WHITE x NONCOLLEGE,23.0,22.944,42.105,32.435,True
+2026,MD,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,20.0,21.668,87.234,90.866,True
+2026,MD,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,20.0,22.308,86.17,91.699,True
+2026,ME,governor,governor,WHITE,92.0,93.878,60.133,57.955,True
+2026,ME,governor,governor,BLACK,0.0,0.838,,93.13,True
+2026,ME,governor,governor,HISPANIC,2.0,1.324,,76.15,True
+2026,ME,governor,governor,ASIAN+OTHER,6.0,3.96,52.128,62.131,True
+2026,ME,governor,governor,45-64,33.0,34.709,51.087,55.623,True
+2026,ME,governor,governor,65+,39.0,32.949,60.0,48.874,True
+2026,ME,governor,governor,18-24+25-44,28.0,32.342,68.085,71.877,True
+2026,ME,governor,governor,WHITE x COLLEGE,40.0,40.696,74.725,76.89,True
+2026,ME,governor,governor,WHITE x NONCOLLEGE,53.0,53.182,48.913,43.466,True
+2026,ME,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,3.0,2.877,66.292,76.028,True
+2026,ME,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,4.0,3.245,36.458,63.533,True
+2026,ME,senate,governor,WHITE,92.0,93.878,53.329,57.955,False
+2026,ME,senate,governor,BLACK,0.0,0.838,,93.13,False
+2026,ME,senate,governor,HISPANIC,2.0,1.324,,76.15,False
+2026,ME,senate,governor,ASIAN+OTHER,6.0,3.96,50.505,62.131,False
+2026,ME,senate,governor,45-64,33.0,34.709,47.0,55.623,False
+2026,ME,senate,governor,65+,39.0,32.949,50.0,48.874,False
+2026,ME,senate,governor,18-24+25-44,28.0,32.342,64.0,71.877,False
+2026,ME,senate,governor,WHITE x COLLEGE,40.0,40.696,67.0,76.89,False
+2026,ME,senate,governor,WHITE x NONCOLLEGE,53.0,53.182,43.0,43.466,False
+2026,ME,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,3.0,2.877,58.0,76.028,False
+2026,ME,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,4.0,3.245,37.0,63.533,False
+2026,MI,governor,governor,WHITE,80.0,77.346,50.153,46.412,True
+2026,MI,governor,governor,BLACK,10.0,13.938,90.451,94.12,True
+2026,MI,governor,governor,HISPANIC,3.0,3.552,,82.706,True
+2026,MI,governor,governor,ASIAN+OTHER,7.0,5.165,66.327,68.957,True
+2026,MI,governor,governor,45-64,33.0,34.415,48.485,50.499,True
+2026,MI,governor,governor,65+,33.0,28.441,53.535,47.043,True
+2026,MI,governor,governor,18-24+25-44,34.0,37.144,64.286,66.648,True
+2026,MI,governor,governor,WHITE x COLLEGE,34.0,31.538,60.606,58.349,True
+2026,MI,governor,governor,WHITE x NONCOLLEGE,47.0,45.808,42.857,38.193,True
+2026,MI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,7.0,7.155,74.49,83.596,True
+2026,MI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,12.0,15.499,78.571,87.978,True
+2026,MI,senate,governor,WHITE,80.0,77.346,48.112,46.412,False
+2026,MI,senate,governor,BLACK,10.0,13.938,88.562,94.12,False
+2026,MI,senate,governor,HISPANIC,3.0,3.552,,82.706,False
+2026,MI,senate,governor,ASIAN+OTHER,7.0,5.165,66.327,68.957,False
+2026,MI,senate,governor,45-64,33.0,34.415,45.918,50.499,False
+2026,MI,senate,governor,65+,33.0,28.441,50.0,47.043,False
+2026,MI,senate,governor,18-24+25-44,34.0,37.144,64.286,66.648,False
+2026,MI,senate,governor,WHITE x COLLEGE,34.0,31.538,59.184,58.349,False
+2026,MI,senate,governor,WHITE x NONCOLLEGE,47.0,45.808,40.816,38.193,False
+2026,MI,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,7.0,7.155,72.165,83.596,False
+2026,MI,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,12.0,15.499,77.551,87.978,False
+2026,MN,governor,governor,WHITE,86.0,85.051,54.481,52.51,True
+2026,MN,governor,governor,BLACK,4.0,5.163,,94.176,True
+2026,MN,governor,governor,HISPANIC,3.0,3.037,,76.341,True
+2026,MN,governor,governor,ASIAN+OTHER,7.0,6.749,67.708,70.265,True
+2026,MN,governor,governor,45-64,34.0,33.667,51.515,46.388,True
+2026,MN,governor,governor,65+,33.0,24.4,54.0,50.513,True
+2026,MN,governor,governor,18-24+25-44,33.0,41.933,63.918,68.302,True
+2026,MN,governor,governor,WHITE x COLLEGE,40.0,41.047,65.657,62.678,True
+2026,MN,governor,governor,WHITE x NONCOLLEGE,48.0,44.004,45.455,43.026,True
+2026,MN,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,5.0,6.186,78.125,77.797,True
+2026,MN,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,7.0,8.763,65.591,81.141,True
+2026,MN,senate,governor,WHITE,86.0,85.051,53.487,52.51,False
+2026,MN,senate,governor,BLACK,4.0,5.163,,94.176,False
+2026,MN,senate,governor,HISPANIC,3.0,3.037,,76.341,False
+2026,MN,senate,governor,ASIAN+OTHER,7.0,6.749,64.583,70.265,False
+2026,MN,senate,governor,45-64,34.0,33.667,49.485,46.388,False
+2026,MN,senate,governor,65+,33.0,24.4,52.041,50.513,False
+2026,MN,senate,governor,18-24+25-44,34.0,41.933,62.887,68.302,False
+2026,MN,senate,governor,WHITE x COLLEGE,40.0,41.047,64.286,62.678,False
+2026,MN,senate,governor,WHITE x NONCOLLEGE,47.0,44.004,44.33,43.026,False
+2026,MN,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,6.0,6.186,72.449,77.797,False
+2026,MN,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,7.0,8.763,66.304,81.141,False
+2026,MS,senate,house,WHITE,66.0,55.096,27.479,18.943,False
+2026,MS,senate,house,BLACK,30.0,40.506,,87.307,False
+2026,MS,senate,house,HISPANIC,1.0,1.585,,53.188,False
+2026,MS,senate,house,ASIAN+OTHER,3.0,2.813,,40.192,False
+2026,MS,senate,house,45-64,38.0,34.952,51.02,51.413,False
+2026,MS,senate,house,65+,34.0,30.235,38.384,32.756,False
+2026,MS,senate,house,18-24+25-44,27.0,34.813,64.583,57.167,False
+2026,MS,senate,house,WHITE x COLLEGE,25.0,21.02,42.857,26.385,False
+2026,MS,senate,house,WHITE x NONCOLLEGE,40.0,34.076,18.367,14.353,False
+2026,MS,senate,house,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,11.0,11.448,94.0,80.386,False
+2026,MS,senate,house,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,24.0,33.456,91.837,84.098,False
+2026,MT,senate,house,WHITE,89.0,89.556,19.711,42.538,False
+2026,MT,senate,house,BLACK,0.0,0.322,,90.76,False
+2026,MT,senate,house,HISPANIC,3.0,2.711,,73.107,False
+2026,MT,senate,house,ASIAN+OTHER,8.0,7.411,,58.564,False
+2026,MT,senate,house,45-64,32.0,32.732,12.903,49.043,False
+2026,MT,senate,house,65+,40.0,32.782,16.923,28.673,False
+2026,MT,senate,house,18-24+25-44,28.0,34.486,35.294,55.841,False
+2026,MT,senate,house,WHITE x COLLEGE,38.0,40.208,27.083,53.511,False
+2026,MT,senate,house,WHITE x NONCOLLEGE,51.0,49.348,16.176,33.597,False
+2026,MT,senate,house,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,4.0,3.567,,63.99,False
+2026,MT,senate,house,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,6.0,6.877,,62.99,False
+2026,NC,senate,senate,WHITE,73.0,68.822,50.895,50.715,True
+2026,NC,senate,senate,BLACK,17.0,21.569,94.04,89.275,True
+2026,NC,senate,senate,HISPANIC,4.0,4.889,73.438,62.964,True
+2026,NC,senate,senate,ASIAN+OTHER,7.0,4.72,66.667,64.206,True
+2026,NC,senate,senate,45-64,35.0,35.568,53.061,55.408,True
+2026,NC,senate,senate,65+,35.0,27.158,53.535,50.344,True
+2026,NC,senate,senate,18-24+25-44,30.0,37.273,75.258,72.136,True
+2026,NC,senate,senate,WHITE x COLLEGE,35.0,33.551,63.636,65.669,True
+2026,NC,senate,senate,WHITE x NONCOLLEGE,39.0,35.271,40.206,36.49,True
+2026,NC,senate,senate,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,11.0,11.274,83.838,82.909,True
+2026,NC,senate,senate,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,16.0,19.904,84.375,80.474,True
+2026,NE,governor,governor,WHITE,88.0,88.832,43.118,42.054,True
+2026,NE,governor,governor,BLACK,2.0,3.362,,93.427,True
+2026,NE,governor,governor,HISPANIC,4.0,4.12,68.849,72.494,True
+2026,NE,governor,governor,ASIAN+OTHER,5.0,3.685,56.818,65.208,True
+2026,NE,governor,governor,45-64,34.0,35.718,41.935,40.587,True
+2026,NE,governor,governor,65+,37.0,27.756,39.583,31.8,True
+2026,NE,governor,governor,18-24+25-44,30.0,36.526,57.778,61.778,True
+2026,NE,governor,governor,WHITE x COLLEGE,39.0,42.176,52.128,49.577,True
+2026,NE,governor,governor,WHITE x NONCOLLEGE,51.0,46.655,36.559,35.252,True
+2026,NE,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,4.0,4.432,65.934,71.552,True
+2026,NE,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,7.0,6.736,66.292,79.577,True
+2026,NH,governor,governor,WHITE,91.0,92.382,47.641,46.605,True
+2026,NH,governor,governor,BLACK,0.0,0.989,,87.622,True
+2026,NH,governor,governor,HISPANIC,2.0,2.365,,62.991,True
+2026,NH,governor,governor,ASIAN+OTHER,6.0,4.264,53.608,56.8,True
+2026,NH,governor,governor,45-64,38.0,38.027,40.816,39.785,True
+2026,NH,governor,governor,65+,33.0,31.36,47.475,46.707,True
+2026,NH,governor,governor,18-24+25-44,29.0,30.613,58.163,58.982,True
+2026,NH,governor,governor,WHITE x COLLEGE,46.0,46.209,56.566,56.104,True
+2026,NH,governor,governor,WHITE x NONCOLLEGE,47.0,46.173,39.796,37.098,True
+2026,NH,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,3.0,3.885,60.417,61.439,True
+2026,NH,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,4.0,3.733,45.833,64.061,True
+2026,NH,senate,governor,WHITE,92.0,92.382,57.409,46.605,False
+2026,NH,senate,governor,BLACK,0.0,0.989,,87.622,False
+2026,NH,senate,governor,HISPANIC,2.0,2.365,,62.991,False
+2026,NH,senate,governor,ASIAN+OTHER,6.0,4.264,58.333,56.8,False
+2026,NH,senate,governor,45-64,38.0,38.027,48.98,39.785,False
+2026,NH,senate,governor,65+,33.0,31.36,59.596,46.707,False
+2026,NH,senate,governor,18-24+25-44,29.0,30.613,65.306,58.982,False
+2026,NH,senate,governor,WHITE x COLLEGE,46.0,46.209,66.667,56.104,False
+2026,NH,senate,governor,WHITE x NONCOLLEGE,47.0,46.173,48.98,37.098,False
+2026,NH,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,3.0,3.885,64.583,61.439,False
+2026,NH,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,4.0,3.733,47.917,64.061,False
+2026,NJ,senate,house,WHITE,70.0,68.501,56.782,52.508,False
+2026,NJ,senate,house,BLACK,9.0,10.064,,88.004,False
+2026,NJ,senate,house,HISPANIC,13.0,11.339,,75.241,False
+2026,NJ,senate,house,ASIAN+OTHER,8.0,10.096,76.042,73.657,False
+2026,NJ,senate,house,45-64,36.0,40.206,61.224,56.925,False
+2026,NJ,senate,house,65+,35.0,29.442,58.586,54.767,False
+2026,NJ,senate,house,18-24+25-44,29.0,30.352,72.917,71.765,False
+2026,NJ,senate,house,WHITE x COLLEGE,41.0,40.238,62.626,62.186,False
+2026,NJ,senate,house,WHITE x NONCOLLEGE,28.0,28.263,47.423,38.73,False
+2026,NJ,senate,house,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,15.0,15.847,81.25,77.987,False
+2026,NJ,senate,house,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,15.0,15.652,80.208,79.646,False
+2026,NM,governor,governor,WHITE,51.0,52.582,53.373,51.037,True
+2026,NM,governor,governor,BLACK,2.0,2.146,,88.551,True
+2026,NM,governor,governor,HISPANIC,34.0,33.898,56.706,65.021,True
+2026,NM,governor,governor,ASIAN+OTHER,13.0,11.374,,59.092,True
+2026,NM,governor,governor,45-64,32.0,36.185,51.0,48.673,True
+2026,NM,governor,governor,65+,39.0,31.77,56.0,55.66,True
+2026,NM,governor,governor,18-24+25-44,29.0,32.045,65.0,69.287,True
+2026,NM,governor,governor,WHITE x COLLEGE,29.0,28.595,61.0,64.873,True
+2026,NM,governor,governor,WHITE x NONCOLLEGE,21.0,23.987,44.0,34.542,True
+2026,NM,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,18.0,15.499,70.0,68.56,True
+2026,NM,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,32.0,31.919,55.0,62.772,True
+2026,NM,senate,governor,WHITE,51.0,52.582,58.863,51.037,False
+2026,NM,senate,governor,BLACK,2.0,2.146,,88.551,False
+2026,NM,senate,governor,HISPANIC,34.0,33.898,64.824,65.021,False
+2026,NM,senate,governor,ASIAN+OTHER,13.0,11.374,,59.092,False
+2026,NM,senate,governor,45-64,32.0,36.185,59.0,48.673,False
+2026,NM,senate,governor,65+,39.0,31.77,60.0,55.66,False
+2026,NM,senate,governor,18-24+25-44,29.0,32.045,71.0,69.287,False
+2026,NM,senate,governor,WHITE x COLLEGE,29.0,28.595,68.0,64.873,False
+2026,NM,senate,governor,WHITE x NONCOLLEGE,22.0,23.987,47.0,34.542,False
+2026,NM,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,18.0,15.499,74.0,68.56,False
+2026,NM,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,32.0,31.919,63.0,62.772,False
+2026,NV,governor,governor,WHITE,62.0,59.543,47.105,40.877,True
+2026,NV,governor,governor,BLACK,7.0,10.646,86.811,85.932,True
+2026,NV,governor,governor,HISPANIC,15.0,15.838,64.808,71.814,True
+2026,NV,governor,governor,ASIAN+OTHER,15.0,13.973,55.102,65.715,True
+2026,NV,governor,governor,45-64,34.0,33.477,49.474,52.118,True
+2026,NV,governor,governor,65+,35.0,29.285,42.857,41.963,True
+2026,NV,governor,governor,18-24+25-44,30.0,37.237,73.118,65.276,True
+2026,NV,governor,governor,WHITE x COLLEGE,26.0,25.872,53.684,48.372,True
+2026,NV,governor,governor,WHITE x NONCOLLEGE,37.0,33.671,43.158,35.117,True
+2026,NV,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,12.0,13.378,64.948,67.516,True
+2026,NV,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,25.0,27.079,64.211,76.34,True
+2026,NY,governor,governor,WHITE,73.0,65.594,53.164,49.104,True
+2026,NY,governor,governor,BLACK,8.0,13.666,,92.647,True
+2026,NY,governor,governor,HISPANIC,9.0,12.628,74.949,68.658,True
+2026,NY,governor,governor,ASIAN+OTHER,9.0,8.112,72.0,83.385,True
+2026,NY,governor,governor,45-64,34.0,37.219,58.586,57.822,True
+2026,NY,governor,governor,65+,34.0,28.101,53.0,53.021,True
+2026,NY,governor,governor,18-24+25-44,32.0,34.679,69.0,68.871,True
+2026,NY,governor,governor,WHITE x COLLEGE,42.0,35.903,65.0,60.878,True
+2026,NY,governor,governor,WHITE x NONCOLLEGE,32.0,29.691,38.0,34.866,True
+2026,NY,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,13.0,14.413,82.0,81.975,True
+2026,NY,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,14.0,19.993,76.0,81.43,True
+2026,OH,governor,governor,WHITE,85.0,82.187,49.38,49.631,True
+2026,OH,governor,governor,BLACK,8.0,10.716,91.974,81.124,True
+2026,OH,governor,governor,HISPANIC,2.0,2.85,,71.224,True
+2026,OH,governor,governor,ASIAN+OTHER,6.0,4.248,67.021,66.995,True
+2026,OH,governor,governor,45-64,35.0,35.001,51.042,47.646,True
+2026,OH,governor,governor,65+,36.0,28.232,43.878,46.187,True
+2026,OH,governor,governor,18-24+25-44,30.0,36.766,69.792,67.023,True
+2026,OH,governor,governor,WHITE x COLLEGE,36.0,36.806,61.224,56.92,True
+2026,OH,governor,governor,WHITE x NONCOLLEGE,49.0,45.381,41.237,43.719,True
+2026,OH,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,6.0,6.814,82.474,70.176,True
+2026,OH,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,9.0,10.999,77.083,79.885,True
+2026,OK,governor,governor,WHITE,77.0,76.246,43.665,42.175,True
+2026,OK,governor,governor,BLACK,3.0,5.907,,90.57,True
+2026,OK,governor,governor,HISPANIC,4.0,4.848,,59.763,True
+2026,OK,governor,governor,ASIAN+OTHER,16.0,12.999,50.515,49.728,True
+2026,OK,governor,governor,45-64,36.0,36.842,44.898,42.984,True
+2026,OK,governor,governor,65+,37.0,29.04,30.928,38.269,True
+2026,OK,governor,governor,18-24+25-44,27.0,34.118,71.429,58.383,True
+2026,OK,governor,governor,WHITE x COLLEGE,32.0,36.971,61.0,53.94,True
+2026,OK,governor,governor,WHITE x NONCOLLEGE,45.0,39.275,31.959,31.101,True
+2026,OK,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,7.0,9.993,74.49,62.963,True
+2026,OK,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,16.0,13.762,48.454,61.184,True
+2026,OK,senate,governor,WHITE,77.0,76.246,36.702,42.175,False
+2026,OK,senate,governor,BLACK,3.0,5.907,,90.57,False
+2026,OK,senate,governor,HISPANIC,4.0,4.848,,59.763,False
+2026,OK,senate,governor,ASIAN+OTHER,16.0,12.999,44.33,49.728,False
+2026,OK,senate,governor,45-64,36.0,36.842,39.583,42.984,False
+2026,OK,senate,governor,65+,37.0,29.04,24.49,38.269,False
+2026,OK,senate,governor,18-24+25-44,27.0,34.118,64.894,58.383,False
+2026,OK,senate,governor,WHITE x COLLEGE,32.0,36.971,50.0,53.94,False
+2026,OK,senate,governor,WHITE x NONCOLLEGE,45.0,39.275,27.835,31.101,False
+2026,OK,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,7.0,9.993,70.103,62.963,False
+2026,OK,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,16.0,13.762,44.33,61.184,False
+2026,OR,governor,governor,WHITE,82.0,82.634,55.092,52.392,True
+2026,OR,governor,governor,BLACK,1.0,1.661,,93.28,True
+2026,OR,governor,governor,HISPANIC,7.0,6.207,,69.216,True
+2026,OR,governor,governor,ASIAN+OTHER,11.0,9.498,52.577,60.317,True
+2026,OR,governor,governor,45-64,31.0,33.088,55.67,49.525,True
+2026,OR,governor,governor,65+,35.0,28.578,49.0,44.322,True
+2026,OR,governor,governor,18-24+25-44,34.0,38.334,60.638,67.344,True
+2026,OR,governor,governor,WHITE x COLLEGE,39.0,38.379,73.0,70.036,True
+2026,OR,governor,governor,WHITE x NONCOLLEGE,43.0,44.255,38.947,37.092,True
+2026,OR,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,7.534,,73.119,True
+2026,OR,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,9.0,9.832,,61.695,True
+2026,OR,senate,governor,WHITE,82.0,82.634,60.022,52.392,False
+2026,OR,senate,governor,BLACK,1.0,1.661,,93.28,False
+2026,OR,senate,governor,HISPANIC,6.0,6.207,,69.216,False
+2026,OR,senate,governor,ASIAN+OTHER,11.0,9.498,59.184,60.317,False
+2026,OR,senate,governor,45-64,31.0,33.088,60.825,49.525,False
+2026,OR,senate,governor,65+,35.0,28.578,52.525,44.322,False
+2026,OR,senate,governor,18-24+25-44,34.0,38.334,67.021,67.344,False
+2026,OR,senate,governor,WHITE x COLLEGE,39.0,38.379,78.571,70.036,False
+2026,OR,senate,governor,WHITE x NONCOLLEGE,43.0,44.255,43.158,37.092,False
+2026,OR,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,7.534,,73.119,False
+2026,OR,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,9.0,9.832,,61.695,False
+2026,PA,governor,governor,WHITE,83.0,78.681,56.712,55.627,True
+2026,PA,governor,governor,BLACK,6.0,11.196,93.561,92.616,True
+2026,PA,governor,governor,HISPANIC,4.0,4.964,71.51,69.622,True
+2026,PA,governor,governor,ASIAN+OTHER,6.0,5.159,76.531,72.08,True
+2026,PA,governor,governor,45-64,33.0,35.509,56.566,56.95,True
+2026,PA,governor,governor,65+,35.0,29.269,57.576,52.571,True
+2026,PA,governor,governor,18-24+25-44,31.0,35.222,70.408,72.974,True
+2026,PA,governor,governor,WHITE x COLLEGE,38.0,37.297,68.0,68.466,True
+2026,PA,governor,governor,WHITE x NONCOLLEGE,46.0,41.384,47.475,44.056,True
+2026,PA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,7.0,7.944,80.412,81.072,True
+2026,PA,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,9.0,13.375,81.633,83.017,True
+2026,RI,governor,governor,WHITE,84.0,79.964,79.578,80.429,True
+2026,RI,governor,governor,BLACK,4.0,4.792,,95.308,True
+2026,RI,governor,governor,HISPANIC,5.0,9.533,,84.73,True
+2026,RI,governor,governor,ASIAN+OTHER,7.0,5.711,,76.537,True
+2026,RI,governor,governor,45-64,34.0,35.519,75.0,75.569,True
+2026,RI,governor,governor,65+,40.0,31.796,80.822,80.083,True
+2026,RI,governor,governor,18-24+25-44,26.0,32.686,88.312,88.802,True
+2026,RI,governor,governor,WHITE x COLLEGE,49.0,43.851,81.944,83.848,True
+2026,RI,governor,governor,WHITE x NONCOLLEGE,36.0,36.113,76.562,76.276,True
+2026,RI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,7.709,,81.229,True
+2026,RI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,7.0,12.327,,87.236,True
+2026,RI,senate,governor,WHITE,84.0,79.964,67.231,80.429,False
+2026,RI,senate,governor,BLACK,4.0,4.792,,95.308,False
+2026,RI,senate,governor,HISPANIC,5.0,9.533,,84.73,False
+2026,RI,senate,governor,ASIAN+OTHER,7.0,5.711,,76.537,False
+2026,RI,senate,governor,45-64,34.0,35.519,60.204,75.569,False
+2026,RI,senate,governor,65+,40.0,31.796,71.717,80.083,False
+2026,RI,senate,governor,18-24+25-44,26.0,32.686,78.889,88.802,False
+2026,RI,senate,governor,WHITE x COLLEGE,49.0,43.851,73.196,83.848,False
+2026,RI,senate,governor,WHITE x NONCOLLEGE,36.0,36.113,60.417,76.276,False
+2026,RI,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,8.0,7.709,,81.229,False
+2026,RI,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,7.0,12.327,,87.236,False
+2026,SC,governor,governor,WHITE,74.0,67.106,37.562,30.209,True
+2026,SC,governor,governor,BLACK,19.0,25.887,,90.379,True
+2026,SC,governor,governor,HISPANIC,5.0,3.209,,64.11,True
+2026,SC,governor,governor,ASIAN+OTHER,4.0,3.799,,54.327,True
+2026,SC,governor,governor,45-64,34.0,34.452,45.455,43.582,True
+2026,SC,governor,governor,65+,41.0,29.257,41.414,35.44,True
+2026,SC,governor,governor,18-24+25-44,25.0,36.291,61.856,61.738,True
+2026,SC,governor,governor,WHITE x COLLEGE,34.0,32.033,48.485,39.974,True
+2026,SC,governor,governor,WHITE x NONCOLLEGE,40.0,35.073,28.283,21.29,True
+2026,SC,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,9.0,9.907,79.592,80.854,True
+2026,SC,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,17.0,22.987,76.768,84.86,True
+2026,SC,senate,governor,WHITE,74.0,67.106,42.497,30.209,False
+2026,SC,senate,governor,BLACK,19.0,25.887,,90.379,False
+2026,SC,senate,governor,HISPANIC,5.0,3.209,,64.11,False
+2026,SC,senate,governor,ASIAN+OTHER,4.0,3.799,,54.327,False
+2026,SC,senate,governor,45-64,34.0,34.452,48.98,43.582,False
+2026,SC,senate,governor,65+,41.0,29.257,45.455,35.44,False
+2026,SC,senate,governor,18-24+25-44,25.0,36.291,69.474,61.738,False
+2026,SC,senate,governor,WHITE x COLLEGE,34.0,32.033,54.639,39.974,False
+2026,SC,senate,governor,WHITE x NONCOLLEGE,40.0,35.073,32.323,21.29,False
+2026,SC,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,9.0,9.907,78.788,80.854,False
+2026,SC,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,17.0,22.987,81.25,84.86,False
+2026,SD,governor,governor,WHITE,89.0,90.696,33.921,33.673,True
+2026,SD,governor,governor,BLACK,-1.0,1.188,,89.513,True
+2026,SD,governor,governor,HISPANIC,2.0,1.703,,65.613,True
+2026,SD,governor,governor,ASIAN+OTHER,8.0,6.412,,58.871,True
+2026,SD,governor,governor,45-64,35.0,36.719,35.0,37.738,True
+2026,SD,governor,governor,65+,34.0,34.994,29.0,32.147,True
+2026,SD,governor,governor,18-24+25-44,32.0,28.288,46.0,40.266,True
+2026,SD,governor,governor,WHITE x COLLEGE,34.0,40.773,46.0,35.202,True
+2026,SD,governor,governor,WHITE x NONCOLLEGE,55.0,49.924,26.0,32.425,True
+2026,SD,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,3.0,3.214,,54.564,True
+2026,SD,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,7.0,6.09,,69.009,True
+2026,TN,governor,governor,WHITE,79.0,76.814,41.58,38.587,True
+2026,TN,governor,governor,BLACK,12.0,15.903,,90.112,True
+2026,TN,governor,governor,HISPANIC,4.0,3.008,,66.137,True
+2026,TN,governor,governor,ASIAN+OTHER,5.0,4.275,,49.313,True
+2026,TN,governor,governor,45-64,35.0,38.0,47.059,40.06,True
+2026,TN,governor,governor,65+,37.0,27.006,38.202,44.4,True
+2026,TN,governor,governor,18-24+25-44,28.0,34.994,63.441,59.596,True
+2026,TN,governor,governor,WHITE x COLLEGE,36.0,37.229,46.067,47.611,True
+2026,TN,governor,governor,WHITE x NONCOLLEGE,43.0,39.585,37.647,30.101,True
+2026,TN,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,9.0,9.253,,76.385,True
+2026,TN,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,12.0,13.933,67.742,81.534,True
+2026,TN,senate,governor,WHITE,79.0,76.814,36.024,38.587,False
+2026,TN,senate,governor,BLACK,11.0,15.903,,90.112,False
+2026,TN,senate,governor,HISPANIC,4.0,3.008,,66.137,False
+2026,TN,senate,governor,ASIAN+OTHER,5.0,4.275,,49.313,False
+2026,TN,senate,governor,45-64,35.0,38.0,42.857,40.06,False
+2026,TN,senate,governor,65+,37.0,27.006,36.735,44.4,False
+2026,TN,senate,governor,18-24+25-44,28.0,34.994,54.639,59.596,False
+2026,TN,senate,governor,WHITE x COLLEGE,36.0,37.229,41.414,47.611,False
+2026,TN,senate,governor,WHITE x NONCOLLEGE,43.0,39.585,31.633,30.101,False
+2026,TN,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,9.0,9.253,,76.385,False
+2026,TN,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,12.0,13.933,68.041,81.534,False
+2026,TX,governor,governor,WHITE,55.0,53.31,40.514,35.834,True
+2026,TX,governor,governor,BLACK,12.0,14.102,89.542,83.792,True
+2026,TX,governor,governor,HISPANIC,24.0,24.954,66.005,71.38,True
+2026,TX,governor,governor,ASIAN+OTHER,9.0,7.635,55.556,64.311,True
+2026,TX,governor,governor,45-64,35.0,36.854,47.959,49.738,True
+2026,TX,governor,governor,65+,30.0,22.498,42.424,36.256,True
+2026,TX,governor,governor,18-24+25-44,35.0,40.648,69.388,66.803,True
+2026,TX,governor,governor,WHITE x COLLEGE,28.0,28.211,51.515,45.679,True
+2026,TX,governor,governor,WHITE x NONCOLLEGE,28.0,25.099,30.612,24.769,True
+2026,TX,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,18.0,18.045,70.707,72.502,True
+2026,TX,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,27.0,28.646,69.388,74.9,True
+2026,TX,senate,governor,WHITE,55.0,53.31,42.486,35.834,False
+2026,TX,senate,governor,BLACK,12.0,14.102,92.133,83.792,False
+2026,TX,senate,governor,HISPANIC,24.0,24.954,69.515,71.38,False
+2026,TX,senate,governor,ASIAN+OTHER,9.0,7.635,58.763,64.311,False
+2026,TX,senate,governor,45-64,35.0,36.854,50.0,49.738,False
+2026,TX,senate,governor,65+,30.0,22.498,44.444,36.256,False
+2026,TX,senate,governor,18-24+25-44,36.0,40.648,72.449,66.803,False
+2026,TX,senate,governor,WHITE x COLLEGE,28.0,28.211,52.041,45.679,False
+2026,TX,senate,governor,WHITE x NONCOLLEGE,28.0,25.099,32.653,24.769,False
+2026,TX,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,18.0,18.045,75.51,72.502,False
+2026,TX,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,27.0,28.646,71.429,74.9,False
+2026,VA,senate,house,WHITE,74.0,68.069,53.84,48.588,False
+2026,VA,senate,house,BLACK,13.0,17.332,,91.595,False
+2026,VA,senate,house,HISPANIC,5.0,5.671,,76.415,False
+2026,VA,senate,house,ASIAN+OTHER,9.0,8.928,65.0,81.176,False
+2026,VA,senate,house,45-64,36.0,35.311,58.586,58.313,False
+2026,VA,senate,house,65+,33.0,25.427,59.0,43.416,False
+2026,VA,senate,house,18-24+25-44,31.0,39.262,66.667,73.605,False
+2026,VA,senate,house,WHITE x COLLEGE,41.0,37.169,65.0,62.017,False
+2026,VA,senate,house,WHITE x NONCOLLEGE,34.0,30.9,41.414,32.434,False
+2026,VA,senate,house,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,15.0,15.078,81.818,86.656,False
+2026,VA,senate,house,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,10.0,16.853,80.0,85.387,False
+2026,VT,governor,governor,WHITE,92.0,93.37,45.191,45.415,True
+2026,VT,governor,governor,BLACK,-1.0,0.879,,89.156,True
+2026,VT,governor,governor,HISPANIC,1.0,1.821,,66.686,True
+2026,VT,governor,governor,ASIAN+OTHER,7.0,3.93,,55.037,True
+2026,VT,governor,governor,45-64,29.0,34.372,38.384,39.161,True
+2026,VT,governor,governor,65+,38.0,32.464,39.394,40.862,True
+2026,VT,governor,governor,18-24+25-44,32.0,33.163,62.887,59.822,True
+2026,VT,governor,governor,WHITE x COLLEGE,49.0,48.752,56.566,59.161,True
+2026,VT,governor,governor,WHITE x NONCOLLEGE,44.0,44.618,33.673,30.395,True
+2026,VT,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,4.0,3.677,,65.644,True
+2026,VT,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,4.0,2.952,,59.163,True
+2026,WI,governor,governor,WHITE,87.0,87.787,51.172,50.706,True
+2026,WI,governor,governor,BLACK,4.0,4.3,,88.848,True
+2026,WI,governor,governor,HISPANIC,4.0,3.481,,74.62,True
+2026,WI,governor,governor,ASIAN+OTHER,6.0,4.431,67.677,69.049,True
+2026,WI,governor,governor,45-64,34.0,33.812,46.465,47.643,True
+2026,WI,governor,governor,65+,31.0,27.706,48.0,42.164,True
+2026,WI,governor,governor,18-24+25-44,35.0,38.482,66.667,68.084,True
+2026,WI,governor,governor,WHITE x COLLEGE,36.0,37.133,63.636,62.088,True
+2026,WI,governor,governor,WHITE x NONCOLLEGE,52.0,50.654,43.434,42.362,True
+2026,WI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,5.0,4.268,70.0,74.905,True
+2026,WI,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,8.0,7.945,73.737,79.061,True
+2026,WV,senate,house,WHITE,93.0,91.624,38.1,38.338,False
+2026,WV,senate,house,BLACK,1.0,3.089,,86.61,False
+2026,WV,senate,house,HISPANIC,3.0,1.629,,66.141,False
+2026,WV,senate,house,ASIAN+OTHER,3.0,3.658,,50.734,False
+2026,WV,senate,house,45-64,32.0,36.211,39.13,36.643,False
+2026,WV,senate,house,65+,47.0,33.521,31.633,29.205,False
+2026,WV,senate,house,18-24+25-44,21.0,30.268,57.143,58.4,False
+2026,WV,senate,house,WHITE x COLLEGE,37.0,38.062,51.546,56.089,False
+2026,WV,senate,house,WHITE x NONCOLLEGE,56.0,53.562,29.897,25.724,False
+2026,WV,senate,house,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,2.0,3.468,,71.602,False
+2026,WV,senate,house,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,5.0,4.907,,63.679,False
+2026,WY,governor,governor,WHITE,90.0,88.413,17.296,14.695,True
+2026,WY,governor,governor,BLACK,-2.0,0.794,,76.073,True
+2026,WY,governor,governor,HISPANIC,6.0,5.743,,37.816,True
+2026,WY,governor,governor,ASIAN+OTHER,3.0,5.05,,26.947,True
+2026,WY,governor,governor,45-64,31.0,35.094,12.644,14.547,True
+2026,WY,governor,governor,65+,39.0,34.839,17.949,10.54,True
+2026,WY,governor,governor,18-24+25-44,29.0,30.067,,27.776,True
+2026,WY,governor,governor,WHITE x COLLEGE,36.0,40.007,16.854,24.266,True
+2026,WY,governor,governor,WHITE x NONCOLLEGE,55.0,48.406,18.293,6.784,True
+2026,WY,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,4.0,4.209,,43.436,True
+2026,WY,governor,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,6.0,7.377,,31.286,True
+2026,WY,senate,governor,WHITE,91.0,88.413,33.861,14.695,False
+2026,WY,senate,governor,BLACK,-2.0,0.794,,76.073,False
+2026,WY,senate,governor,HISPANIC,6.0,5.743,,37.816,False
+2026,WY,senate,governor,ASIAN+OTHER,3.0,5.05,,26.947,False
+2026,WY,senate,governor,45-64,32.0,35.094,34.343,14.547,False
+2026,WY,senate,governor,65+,39.0,34.839,31.313,10.54,False
+2026,WY,senate,governor,18-24+25-44,29.0,30.067,,27.776,False
+2026,WY,senate,governor,WHITE x COLLEGE,35.0,40.007,52.525,24.266,False
+2026,WY,senate,governor,WHITE x NONCOLLEGE,55.0,48.406,22.222,6.784,False
+2026,WY,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x COLLEGE,4.0,4.209,,43.436,False
+2026,WY,senate,governor,BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE,6.0,7.377,,31.286,False
