@@ -29,12 +29,9 @@ def api(path, body=None):
     return json.loads(result.stdout) if result.stdout else None
 
 
-def public_pointer(repository, tag, file):
-    def public_api(path):
-        with urlopen("https://api.github.com/" + path, timeout=15) as response:
-            return json.load(response)
-
-    commit = data_commit(repository, tag, public_api)
+def public_pointer(repository, tag, file, request=None):
+    # Authenticated lookup: anonymous API calls share a 60/hour runner IP budget.
+    commit = data_commit(repository, tag, request or api)
     with urlopen(f"https://raw.githubusercontent.com/{repository}/{commit}/{file}", timeout=15) as response:
         return json.load(response)
 

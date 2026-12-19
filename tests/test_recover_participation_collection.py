@@ -98,3 +98,19 @@ def test_recovery_requires_an_exact_publication_handoff(handoff, clock_offset, e
                                handoff=lambda now: recovery.published_handoff(now, read))
     assert result["decision"] == expected
     assert transport.call_count == (3 if expected == "dispatched" else 2)
+
+
+
+def test_public_pointer_ref_lookup_uses_authenticated_request(monkeypatch):
+    import io
+    calls = []
+
+    def request(path):
+        calls.append(path)
+        return {"object": {"type": "commit", "sha": "a" * 40}}
+
+    opened = Mock(return_value=io.BytesIO(b'{"contract": "x"}'))
+    monkeypatch.setattr(recovery, "urlopen", opened)
+    assert recovery.public_pointer("owner/repo", "results-data", "latest.json", request) == {"contract": "x"}
+    assert calls == ["repos/owner/repo/git/ref/tags/results-data"]
+    assert opened.call_args[0][0] == "https://raw.githubusercontent.com/owner/repo/" + "a" * 40 + "/latest.json"
