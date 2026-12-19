@@ -75,6 +75,15 @@ younger electorate. North Carolina's official records side with the model (White
 model 75.0% to 68.8%; exit poll 74% to 73%). Used as evidence, 2024 exit polls made the 2024 test estimates worse,
 so they are used only as a check.
 
+**December 19, population on election day** ([analysis](../data/switching-analysis/20261217-national-05/)): earlier
+versions paired each election with an ACS 5-year file centered two to four years earlier, which undercounted 2026
+citizen adults and missed the aging electorate. Census population estimates (Vintage 2025), rolled to each election
+date, now set county totals by age band while ACS keeps the race mix; state 2026 citizen adults then match the
+independent UF voting-eligible population within 1.2% on average (3.5% before). Of three population treatments, a rule
+fixed before comparing results (official race and 65+ shifts, held-out county turnout, the 2024 test) picked this one.
+Who voted now explains about 28% (26-33%) of the swing, versus 33% in the earlier versions; the alternative
+treatments give 33%, so 28-33% is the honest range.
+
 ## Why current estimates are not reliable
 
 Before-and-after vote totals fit many different stories, including one with no

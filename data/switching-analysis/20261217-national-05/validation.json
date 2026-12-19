@@ -1,0 +1,891 @@
+{
+ "ces_2022": {
+  "with_ces": {
+   "age": {
+    "bias_pp": -0.559144,
+    "cells": 117,
+    "mae_pp": 2.182119,
+    "sampling_only_mae_pp": 3.050029,
+    "share_within_2se": 0.965812
+   },
+   "all": {
+    "bias_pp": -0.624284,
+    "cells": 284,
+    "mae_pp": 2.483006,
+    "sampling_only_mae_pp": 2.852309,
+    "share_within_2se": 0.943662
+   },
+   "education": {
+    "bias_pp": -0.610102,
+    "cells": 87,
+    "mae_pp": 2.587262,
+    "sampling_only_mae_pp": 2.723994,
+    "share_within_2se": 0.954023
+   },
+   "race": {
+    "bias_pp": -0.734976,
+    "cells": 80,
+    "mae_pp": 2.809674,
+    "sampling_only_mae_pp": 2.702688,
+    "share_within_2se": 0.9
+   }
+  },
+  "without_ces": {
+   "age": {
+    "bias_pp": -0.383125,
+    "cells": 117,
+    "mae_pp": 4.201835,
+    "sampling_only_mae_pp": 3.050029,
+    "share_within_2se": 0.854701
+   },
+   "all": {
+    "bias_pp": 0.607966,
+    "cells": 284,
+    "mae_pp": 7.48223,
+    "sampling_only_mae_pp": 2.852309,
+    "share_within_2se": 0.56338
+   },
+   "education": {
+    "bias_pp": 0.943617,
+    "cells": 87,
+    "mae_pp": 11.982621,
+    "sampling_only_mae_pp": 2.723994,
+    "share_within_2se": 0.172414
+   },
+   "race": {
+    "bias_pp": 1.692417,
+    "cells": 80,
+    "mae_pp": 7.385634,
+    "sampling_only_mae_pp": 2.702688,
+    "share_within_2se": 0.5625
+   }
+  }
+ },
+ "county_holdout": {
+  "2022": {
+   "turnout_mae_pp": {
+    "model": 3.575376,
+    "state_average": 5.37314
+   },
+   "two_party_share_mae_pp": {
+    "model": 10.287552,
+    "state_average": 13.06849
+   },
+   "units": 3095
+  },
+  "2026": {
+   "turnout_mae_pp": {
+    "model": 3.238093,
+    "state_average": 4.823988
+   },
+   "two_party_share_mae_pp": {
+    "model": 9.541897,
+    "state_average": 13.053697
+   },
+   "units": 3095
+  }
+ },
+ "exit_polls": {
+  "bias_2022_logit": {
+   "18-24+25-44": {
+    "choice": -0.024,
+    "polls": 11,
+    "share": -0.047
+   },
+   "45-64": {
+    "choice": -0.056,
+    "polls": 11,
+    "share": 0.08
+   },
+   "65+": {
+    "choice": 0.12,
+    "polls": 11,
+    "share": -0.044
+   },
+   "ASIAN+OTHER": {
+    "choice": -0.375,
+    "polls": 11,
+    "share": -0.063
+   },
+   "BLACK": {
+    "choice": 0.588,
+    "polls": 11,
+    "share": 0.18
+   },
+   "BLACK+HISPANIC+ASIAN+OTHER x COLLEGE": {
+    "choice": 0.112,
+    "polls": 11,
+    "share": 0.113
+   },
+   "BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE": {
+    "choice": 0.044,
+    "polls": 11,
+    "share": 0.15
+   },
+   "HISPANIC": {
+    "choice": -0.04,
+    "polls": 11,
+    "share": 0.391
+   },
+   "WHITE": {
+    "choice": -0.016,
+    "polls": 11,
+    "share": -0.134
+   },
+   "WHITE x COLLEGE": {
+    "choice": -0.079,
+    "polls": 11,
+    "share": 0.02
+   },
+   "WHITE x NONCOLLEGE": {
+    "choice": 0.047,
+    "polls": 11,
+    "share": -0.092
+   }
+  },
+  "change_2022_to_2026": {
+   "choice": {
+    "cells": 101,
+    "correlation": 0.626,
+    "mae_pp": 3.948,
+    "mean_exit_change_pp": 7.013,
+    "mean_model_change_pp": 6.956,
+    "same_direction": 0.832,
+    "states": 11
+   },
+   "share": {
+    "cells": 120,
+    "correlation": 0.33,
+    "mae_pp": 2.832,
+    "mean_exit_change_pp": 0.008,
+    "mean_model_change_pp": -0.001,
+    "same_direction": 0.567,
+    "states": 11
+   }
+  },
+  "composition_change_states_polled_both_years": {
+   "by_group": {
+    "18-24+25-44": {
+     "exit_change_pp": -0.77,
+     "model_change_pp": 0.54,
+     "states": 11
+    },
+    "45-64": {
+     "exit_change_pp": -2.59,
+     "model_change_pp": -3.01,
+     "states": 11
+    },
+    "65+": {
+     "exit_change_pp": 3.32,
+     "model_change_pp": 2.47,
+     "states": 11
+    },
+    "ASIAN+OTHER": {
+     "exit_change_pp": 3.18,
+     "model_change_pp": 1.21,
+     "states": 11
+    },
+    "BLACK": {
+     "exit_change_pp": -1.59,
+     "model_change_pp": 1.71,
+     "states": 11
+    },
+    "BLACK+HISPANIC+ASIAN+OTHER x COLLEGE": {
+     "exit_change_pp": 1.59,
+     "model_change_pp": 2.63,
+     "states": 11
+    },
+    "BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE": {
+     "exit_change_pp": -1.45,
+     "model_change_pp": 1.54,
+     "states": 11
+    },
+    "HISPANIC": {
+     "exit_change_pp": -0.95,
+     "model_change_pp": 1.26,
+     "states": 11
+    },
+    "WHITE": {
+     "exit_change_pp": -0.59,
+     "model_change_pp": -4.17,
+     "states": 11
+    },
+    "WHITE x COLLEGE": {
+     "exit_change_pp": 1.41,
+     "model_change_pp": 2.05,
+     "states": 11
+    },
+    "WHITE x NONCOLLEGE": {
+     "exit_change_pp": -1.27,
+     "model_change_pp": -6.23,
+     "states": 11
+    }
+   },
+   "states": [
+    "AZ",
+    "FL",
+    "GA",
+    "MI",
+    "NC",
+    "NH",
+    "NV",
+    "OH",
+    "PA",
+    "TX",
+    "WI"
+   ]
+  },
+  "levels_2022": {
+   "choice": {
+    "cells": 101,
+    "mae_pp": 3.471,
+    "mean_model_minus_exit_pp": {
+     "18-24+25-44": 0.55,
+     "45-64": 1.39,
+     "65+": -2.88,
+     "ASIAN+OTHER": 9.2,
+     "BLACK": -7.58,
+     "BLACK+HISPANIC+ASIAN+OTHER x COLLEGE": -2.7,
+     "BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE": -0.53,
+     "HISPANIC": 1.03,
+     "WHITE": 0.4,
+     "WHITE x COLLEGE": 1.88,
+     "WHITE x NONCOLLEGE": -0.75
+    }
+   },
+   "share": {
+    "cells": 121,
+    "mae_pp": 1.797,
+    "mean_model_minus_exit_pp": {
+     "18-24+25-44": 1.03,
+     "45-64": -1.87,
+     "65+": 0.92,
+     "ASIAN+OTHER": 0.32,
+     "BLACK": -0.47,
+     "BLACK+HISPANIC+ASIAN+OTHER x COLLEGE": -0.63,
+     "BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE": -1.3,
+     "HISPANIC": -1.96,
+     "WHITE": 1.66,
+     "WHITE x COLLEGE": -0.41,
+     "WHITE x NONCOLLEGE": 2.24
+    }
+   }
+  },
+  "levels_2026_bias_corrected": {
+   "choice": {
+    "cells": 332,
+    "mae_pp": 5.434,
+    "mean_model_minus_exit_pp": {
+     "18-24+25-44": -0.71,
+     "45-64": -1.21,
+     "65+": -0.95,
+     "ASIAN+OTHER": -5.97,
+     "BLACK": 2.69,
+     "BLACK+HISPANIC+ASIAN+OTHER x COLLEGE": 3.22,
+     "BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE": 7.8,
+     "HISPANIC": 2.31,
+     "WHITE": -3.49,
+     "WHITE x COLLEGE": -4.33,
+     "WHITE x NONCOLLEGE": -3.81
+    }
+   },
+   "share": {
+    "cells": 481,
+    "mae_pp": 3.084,
+    "mean_model_minus_exit_pp": {
+     "18-24+25-44": 2.16,
+     "45-64": 0.32,
+     "65+": -2.7,
+     "ASIAN+OTHER": -1.66,
+     "BLACK": 5.0,
+     "BLACK+HISPANIC+ASIAN+OTHER x COLLEGE": 1.31,
+     "BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE": 3.64,
+     "HISPANIC": 2.41,
+     "WHITE": -4.18,
+     "WHITE x COLLEGE": 0.29,
+     "WHITE x NONCOLLEGE": -4.62
+    }
+   }
+  },
+  "levels_2026_raw": {
+   "choice": {
+    "cells": 332,
+    "mae_pp": 5.268,
+    "mean_model_minus_exit_pp": {
+     "18-24+25-44": -0.2,
+     "45-64": 0.11,
+     "65+": -3.71,
+     "ASIAN+OTHER": 1.86,
+     "BLACK": -3.56,
+     "BLACK+HISPANIC+ASIAN+OTHER x COLLEGE": 1.12,
+     "BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE": 6.93,
+     "HISPANIC": 3.2,
+     "WHITE": -3.12,
+     "WHITE x COLLEGE": -2.58,
+     "WHITE x NONCOLLEGE": -4.87
+    }
+   },
+   "share": {
+    "cells": 481,
+    "mae_pp": 2.442,
+    "mean_model_minus_exit_pp": {
+     "18-24+25-44": 3.14,
+     "45-64": -1.46,
+     "65+": -1.68,
+     "ASIAN+OTHER": -1.19,
+     "BLACK": 3.57,
+     "BLACK+HISPANIC+ASIAN+OTHER x COLLEGE": 0.43,
+     "BLACK+HISPANIC+ASIAN+OTHER x NONCOLLEGE": 2.06,
+     "HISPANIC": 0.32,
+     "WHITE": -2.06,
+     "WHITE x COLLEGE": -0.15,
+     "WHITE x NONCOLLEGE": -2.47
+    }
+   }
+  },
+  "note": "NBC News / National Election Pool state exit polls; shares of voters and two-party Democratic shares by harmonized group",
+  "states": {
+   "2022": 11,
+   "2026": 45
+  },
+  "test_on_2024": {
+   "other_states": {
+    "exit_updated": {
+     "choice_mae_pp": 5.069297,
+     "education_choice_mae_pp": 6.212211,
+     "turnout_mae_pp": 3.924729
+    },
+    "stable_bias": {
+     "choice_mae_pp": 4.798331,
+     "education_choice_mae_pp": 5.246493,
+     "turnout_mae_pp": 3.937932
+    }
+   },
+   "polled_states": {
+    "exit_updated": {
+     "choice_mae_pp": 4.649596,
+     "education_choice_mae_pp": 5.70832,
+     "turnout_mae_pp": 3.924881
+    },
+    "stable_bias": {
+     "choice_mae_pp": 4.488312,
+     "education_choice_mae_pp": 5.345143,
+     "turnout_mae_pp": 2.991877
+    }
+   }
+  }
+ },
+ "official_composition": {
+  "LA|BLACK": {
+   "2022": {
+    "bias_pp": 4.990857,
+    "correlation": 0.957544,
+    "statewide_model_pct": 30.060445,
+    "statewide_official_pct": 25.069588,
+    "units": 64,
+    "weighted_mae_pp": 5.129391
+   },
+   "2026": {
+    "bias_pp": 5.995611,
+    "correlation": 0.950355,
+    "statewide_model_pct": 36.881347,
+    "statewide_official_pct": 30.885736,
+    "units": 64,
+    "weighted_mae_pp": 6.021472
+   },
+   "change": {
+    "bias_pp": 0.928233,
+    "correlation": 0.354548,
+    "statewide_model_change_pp": 6.820902,
+    "statewide_official_change_pp": 5.816148,
+    "units": 64,
+    "weighted_mae_pp": 1.436424
+   }
+  },
+  "LA|WHITE": {
+   "2022": {
+    "bias_pp": -4.173558,
+    "correlation": 0.955306,
+    "statewide_model_pct": 66.844351,
+    "statewide_official_pct": 71.017909,
+    "units": 64,
+    "weighted_mae_pp": 4.260049
+   },
+   "2026": {
+    "bias_pp": -4.856709,
+    "correlation": 0.941038,
+    "statewide_model_pct": 59.232643,
+    "statewide_official_pct": 64.089351,
+    "units": 64,
+    "weighted_mae_pp": 5.032096
+   },
+   "change": {
+    "bias_pp": -0.695462,
+    "correlation": 0.312366,
+    "statewide_model_change_pp": -7.611708,
+    "statewide_official_change_pp": -6.928558,
+    "units": 64,
+    "weighted_mae_pp": 1.536757
+   }
+  },
+  "NC|BLACK": {
+   "2022": {
+    "bias_pp": 0.945972,
+    "correlation": 0.935379,
+    "statewide_model_pct": 18.41066,
+    "statewide_official_pct": 17.464688,
+    "units": 100,
+    "weighted_mae_pp": 1.712767
+   },
+   "2026": {
+    "bias_pp": 1.373329,
+    "correlation": 0.935299,
+    "statewide_model_pct": 21.916976,
+    "statewide_official_pct": 20.543647,
+    "units": 100,
+    "weighted_mae_pp": 2.063769
+   },
+   "change": {
+    "bias_pp": 0.395164,
+    "correlation": 0.770015,
+    "statewide_model_change_pp": 3.506316,
+    "statewide_official_change_pp": 3.078959,
+    "units": 100,
+    "weighted_mae_pp": 0.710597
+   }
+  },
+  "NC|HISPANIC": {
+   "2022": {
+    "bias_pp": 1.245965,
+    "correlation": 0.85315,
+    "statewide_model_pct": 3.150575,
+    "statewide_official_pct": 1.904609,
+    "units": 100,
+    "weighted_mae_pp": 1.248254
+   },
+   "2026": {
+    "bias_pp": 0.406315,
+    "correlation": 0.90567,
+    "statewide_model_pct": 4.339409,
+    "statewide_official_pct": 3.933094,
+    "units": 100,
+    "weighted_mae_pp": 0.620976
+   },
+   "change": {
+    "bias_pp": -0.84502,
+    "correlation": 0.607643,
+    "statewide_model_change_pp": 1.188834,
+    "statewide_official_change_pp": 2.028485,
+    "units": 100,
+    "weighted_mae_pp": 0.894614
+   }
+  },
+  "NC|WHITE": {
+   "2022": {
+    "bias_pp": -2.194656,
+    "correlation": 0.941531,
+    "statewide_model_pct": 75.099086,
+    "statewide_official_pct": 77.293741,
+    "units": 100,
+    "weighted_mae_pp": 2.553354
+   },
+   "2026": {
+    "bias_pp": -1.82155,
+    "correlation": 0.940683,
+    "statewide_model_pct": 69.398725,
+    "statewide_official_pct": 71.220276,
+    "units": 100,
+    "weighted_mae_pp": 2.287099
+   },
+   "change": {
+    "bias_pp": 0.387708,
+    "correlation": 0.786441,
+    "statewide_model_change_pp": -5.700361,
+    "statewide_official_change_pp": -6.073465,
+    "units": 100,
+    "weighted_mae_pp": 1.037782
+   }
+  },
+  "NC|age": {
+   "2022": {
+    "model_pct": {
+     "18-24": 6.407841,
+     "25-44": 26.174015,
+     "45-64": 36.001348,
+     "65+": 31.416795
+    },
+    "official_pct": {
+     "Age 18 - 25": 6.164427,
+     "Age 26 - 40": 16.617766,
+     "Age 41 - 65": 46.041398,
+     "Age Over 66": 31.176409
+    }
+   },
+   "2026": {
+    "model_pct": {
+     "18-24": 7.202125,
+     "25-44": 26.65287,
+     "45-64": 33.098231,
+     "65+": 33.046775
+    },
+    "official_pct": {
+     "Age 18 - 25": 7.974416,
+     "Age 26 - 40": 17.718854,
+     "Age 41 - 65": 42.085516,
+     "Age Over 66": 32.221213
+    }
+   },
+   "note": "Official NC age bands (18-25, 26-40, 41-65, 66+) differ from the model bands (18-24, 25-44, 45-64, 65+)"
+  },
+  "notes": "Shares of voters. NC excludes voters with undesignated race; NC Hispanic is ethnicity HL. LA records race only, so LA WHITE is compared with modeled WHITE + HISPANIC. Official counts are credited voters, not the contest totals used as model voters."
+ },
+ "party_layer_vs_nc_precinct_model": {
+  "note": "NC Senate: party layer with county party totals only vs precinct model with the official party x race x age joint",
+  "party_layer": {
+   "composition_pp": 9.020001,
+   "modeled_change_pp": 23.322082
+  },
+  "precinct_model": {
+   "composition_pp": 9.271337,
+   "modeled_change_pp": 22.686003
+  }
+ },
+ "party_registration_only_test": {
+  "note": "Voters by party estimated from county registration alone vs official voters by party; registration-only estimates are not used",
+  "states": {
+   "LA": {
+    "observed": {
+     "composition_pp": 7.65194,
+     "modeled_change_pp": 31.425659,
+     "voter_share_by_party_pct": {
+      "2022": [
+       38.661,
+       42.117,
+       19.222
+      ],
+      "2026": [
+       37.962,
+       40.193,
+       21.845
+      ]
+     }
+    },
+    "registration": {
+     "composition_pp": 10.499064,
+     "modeled_change_pp": 31.435069,
+     "voter_share_by_party_pct": {
+      "2022": [
+       32.082,
+       41.859,
+       26.059
+      ],
+      "2026": [
+       32.668,
+       38.114,
+       29.218
+      ]
+     }
+    }
+   },
+   "MD": {
+    "observed": {
+     "composition_pp": 6.682672,
+     "modeled_change_pp": 3.327505,
+     "voter_share_by_party_pct": {
+      "2022": [
+       55.933,
+       28.117,
+       15.95
+      ],
+      "2026": [
+       57.44,
+       24.374,
+       18.187
+      ]
+     }
+    },
+    "registration": {
+     "composition_pp": 4.077528,
+     "modeled_change_pp": 3.390589,
+     "voter_share_by_party_pct": {
+      "2022": [
+       58.921,
+       25.448,
+       15.631
+      ],
+      "2026": [
+       58.653,
+       23.86,
+       17.487
+      ]
+     }
+    }
+   },
+   "NC": {
+    "observed": {
+     "composition_pp": 9.020001,
+     "modeled_change_pp": 23.322082,
+     "voter_share_by_party_pct": {
+      "2022": [
+       33.967,
+       34.412,
+       31.621
+      ],
+      "2026": [
+       34.509,
+       29.229,
+       36.262
+      ]
+     }
+    },
+    "registration": {
+     "composition_pp": 4.475679,
+     "modeled_change_pp": 23.446377,
+     "voter_share_by_party_pct": {
+      "2022": [
+       37.468,
+       32.979,
+       29.553
+      ],
+      "2026": [
+       35.183,
+       30.889,
+       33.928
+      ]
+     }
+    }
+   }
+  }
+ },
+ "population_2026_vs_independent_vep": {
+  "acs_only": {
+   "total_ratio": 0.965758,
+   "weighted_mean_abs_pct": 3.468792
+  },
+  "note": "State citizen adults (model denominators) vs the UF 2026 voting-eligible population used in the 2026 participation release",
+  "with_population_estimates": {
+   "total_ratio": 1.009983,
+   "weighted_mean_abs_pct": 1.191011
+  }
+ },
+ "population_treatment": {
+  "note": "Who voted is sensitive to how population is dated. Variants: age = Census estimates set county totals by age band (ACS race mix kept); race_age = estimates set race x age totals; acs = ACS 5-year files alone. Pre-set rule: lowest mean of each metric divided by the best value; the primary run uses the first mode in POPULATION_MODES.",
+  "primary": "age",
+  "selected_by_rule": "age",
+  "variants": {
+   "acs": {
+    "decomposition": {
+     "differential_turnout_pp": 4.509998,
+     "observed_change_pp": 15.065424,
+     "population_change_pp": 0.388279,
+     "vote_choice_pp": 10.167147
+    },
+    "metrics": {
+     "age_65_change_error_pp": 2.909092,
+     "county_holdout_turnout_mae_pp": 3.674494,
+     "race_composition_change_error_pp": 0.147167,
+     "test_2024_turnout_change_mae_pp": 4.004095
+    },
+    "score": 4.003676
+   },
+   "age": {
+    "decomposition": {
+     "differential_turnout_pp": 4.017742,
+     "observed_change_pp": 15.069461,
+     "population_change_pp": 0.235541,
+     "vote_choice_pp": 10.816179
+    },
+    "metrics": {
+     "age_65_change_error_pp": 0.585176,
+     "county_holdout_turnout_mae_pp": 3.238093,
+     "race_composition_change_error_pp": 0.665603,
+     "test_2024_turnout_change_mae_pp": 3.886548
+    },
+    "score": 2.276885
+   },
+   "race_age": {
+    "decomposition": {
+     "differential_turnout_pp": 4.240574,
+     "observed_change_pp": 15.028238,
+     "population_change_pp": 0.761078,
+     "vote_choice_pp": 10.026585
+    },
+    "metrics": {
+     "age_65_change_error_pp": 0.226394,
+     "county_holdout_turnout_mae_pp": 3.405842,
+     "race_composition_change_error_pp": 1.036513,
+     "test_2024_turnout_change_mae_pp": 3.912208
+    },
+    "score": 2.525379
+   }
+  }
+ },
+ "pseudo_2026_test_on_2024": {
+  "choice_change_vs_ces": {
+   "ecological_only": {
+    "age": {
+     "cells": 112,
+     "mae_pp": 4.378282
+    },
+    "all": {
+     "cells": 278,
+     "mae_pp": 7.863531
+    },
+    "education": {
+     "cells": 87,
+     "mae_pp": 13.541917
+    },
+    "race": {
+     "cells": 79,
+     "mae_pp": 6.551228
+    }
+   },
+   "panel_prior": {
+    "age": {
+     "cells": 112,
+     "mae_pp": 4.902867
+    },
+    "all": {
+     "cells": 278,
+     "mae_pp": 6.83815
+    },
+    "education": {
+     "cells": 87,
+     "mae_pp": 9.958242
+    },
+    "race": {
+     "cells": 79,
+     "mae_pp": 6.145793
+    }
+   },
+   "stable_bias": {
+    "age": {
+     "cells": 112,
+     "mae_pp": 4.791503
+    },
+    "all": {
+     "cells": 278,
+     "mae_pp": 5.086001
+    },
+    "education": {
+     "cells": 87,
+     "mae_pp": 4.764866
+    },
+    "race": {
+     "cells": 79,
+     "mae_pp": 5.857173
+    }
+   }
+  },
+  "choice_vs_ces2024": {
+   "ecological_only": {
+    "age": {
+     "bias_pp": 0.218125,
+     "cells": 116,
+     "mae_pp": 4.418742,
+     "sampling_only_mae_pp": 2.956602,
+     "share_within_2se": 0.75
+    },
+    "all": {
+     "bias_pp": 1.276581,
+     "cells": 288,
+     "mae_pp": 8.382078,
+     "sampling_only_mae_pp": 2.817883,
+     "share_within_2se": 0.493056
+    },
+    "education": {
+     "bias_pp": 1.161348,
+     "cells": 89,
+     "mae_pp": 14.864472,
+     "sampling_only_mae_pp": 2.701579,
+     "share_within_2se": 0.078652
+    },
+    "race": {
+     "bias_pp": 2.879434,
+     "cells": 83,
+     "mae_pp": 6.970198,
+     "sampling_only_mae_pp": 2.748722,
+     "share_within_2se": 0.578313
+    }
+   },
+   "panel_prior": {
+    "age": {
+     "bias_pp": 0.073303,
+     "cells": 116,
+     "mae_pp": 4.503097,
+     "sampling_only_mae_pp": 2.956602,
+     "share_within_2se": 0.775862
+    },
+    "all": {
+     "bias_pp": 0.637916,
+     "cells": 288,
+     "mae_pp": 6.721076,
+     "sampling_only_mae_pp": 2.817883,
+     "share_within_2se": 0.590278
+    },
+    "education": {
+     "bias_pp": 0.798264,
+     "cells": 89,
+     "mae_pp": 11.095672,
+     "sampling_only_mae_pp": 2.701579,
+     "share_within_2se": 0.179775
+    },
+    "race": {
+     "bias_pp": 1.255074,
+     "cells": 83,
+     "mae_pp": 5.13007,
+     "sampling_only_mae_pp": 2.748722,
+     "share_within_2se": 0.771084
+    }
+   },
+   "stable_bias": {
+    "age": {
+     "bias_pp": -0.470638,
+     "cells": 116,
+     "mae_pp": 4.324371,
+     "sampling_only_mae_pp": 2.956602,
+     "share_within_2se": 0.793103
+    },
+    "all": {
+     "bias_pp": -0.189263,
+     "cells": 288,
+     "mae_pp": 4.718674,
+     "sampling_only_mae_pp": 2.817883,
+     "share_within_2se": 0.739583
+    },
+    "education": {
+     "bias_pp": -0.225539,
+     "cells": 89,
+     "mae_pp": 5.268661,
+     "sampling_only_mae_pp": 2.701579,
+     "share_within_2se": 0.651685
+    },
+    "race": {
+     "bias_pp": 0.242881,
+     "cells": 83,
+     "mae_pp": 4.680001,
+     "sampling_only_mae_pp": 2.748722,
+     "share_within_2se": 0.759036
+    }
+   }
+  },
+  "turnout_vs_cps2024": {
+   "ecological_only": {
+    "cells": 384,
+    "change_mae_pp": 4.30796,
+    "level_mae_pp": 4.452608
+   },
+   "panel_prior": {
+    "cells": 384,
+    "change_mae_pp": 4.144773,
+    "level_mae_pp": 4.049433
+   },
+   "stable_bias": {
+    "cells": 384,
+    "change_mae_pp": 3.886548,
+    "level_mae_pp": 3.735909
+   }
+  },
+  "units": 3097
+ }
+}

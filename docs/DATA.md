@@ -2,16 +2,16 @@
 
 ## Switching vs stay-home: all 50 states and DC
 
-[National county model, current version](../data/switching-analysis/20261217-national-04/) (registered party in
-NC, LA, MD and CO; 2026 exit-poll checks in 45 states; earlier versions
-[03](../data/switching-analysis/20261217-national-03/), [02](../data/switching-analysis/20261217-national-02/) and
-[01](../data/switching-analysis/20261217-national-01/)): turnout and two-party vote
-choice for 40 groups (race x age x college degree) in 3,098 county units, fitted to 2022 and 2026 county
-results and anchored to CPS 2022 and CES 2022. Who voted explains about 33% (31-36%) of the +15.0-point
-swing; vote choice within groups about two thirds. Differential turnout helped Democrats in every state,
-most in Louisiana, Alabama and Mississippi. Includes state, group and county tables, validation against
-official NC and LA counts, a 2024 pseudo-test, a county map and the complete ZIP (pinned inputs, code,
-tests, offline `reproduce.py`) as a GitHub release asset.
+[National county model, current version](../data/switching-analysis/20261217-national-05/) (population dated to
+each election day; registered party in NC, LA, MD and CO; 2026 exit-poll checks in 45 states; earlier versions
+[04](../data/switching-analysis/20261217-national-04/), [03](../data/switching-analysis/20261217-national-03/),
+[02](../data/switching-analysis/20261217-national-02/) and [01](../data/switching-analysis/20261217-national-01/)):
+turnout and two-party vote choice for 40 groups (race x age x college degree) in 3,098 county units, fitted to 2022
+and 2026 county results and anchored to CPS 2022 and CES 2022. Who voted explains about 28% (26-33%) of the
++15.0-point swing, and 28-33% across three ways of dating the population; vote choice within groups about 72%.
+Differential turnout helped Democrats in every state, most in Louisiana, Alabama and Mississippi. Includes state,
+group and county tables, validation against official NC and LA counts, a 2024 pseudo-test, a county map and the
+complete ZIP (pinned inputs, code, tests, offline `reproduce.py`) as a GitHub release asset.
 
 ## Switching vs stay-home: North Carolina hierarchical model
 

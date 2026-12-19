@@ -24,7 +24,7 @@ from pathlib import Path
 
 import numpy as np
 
-from scripts.switching_national_acs import AGES, EDUCATION, GROUPS, RACES, cvap
+from scripts.switching_national_acs import AGES, EDUCATION, GROUPS, POPEST_FILE, RACES, cvap, popest_targets, read_popest
 
 YEARS = ('2022', '2026')
 ACS = {'2022':'acs5-2022-county-extract.zip', '2026':'acs5-2024-county-extract.zip'}
@@ -130,10 +130,27 @@ def npr_units(race, state):
     return {g:dict(u, voters=u['total']) for g, u in out.items()}
 
 
-def assemble(raw, house_csv=None):
+_POPEST = {}
+
+
+POPULATION_MODES = ('age', 'race_age', 'acs')   # first is primary, chosen by population_selection
+
+
+def population_(inputs, election, vintage, mode=None):
+    """Citizen adults by unit x group on an election date: ACS citizenship and education, rescaled to Census population
+    estimates (Vintage 2025) for that date. mode 'age' rescales county totals by age band (ACS race mix kept), 'race_age'
+    rescales race x age totals, 'acs' uses the ACS 5-year files alone."""
+    mode = mode or POPULATION_MODES[0]; path = Path(inputs) / POPEST_FILE; targets = None
+    if path.exists() and mode != 'acs':
+        if str(path) not in _POPEST:_POPEST[str(path)] = read_popest(path)
+        targets = popest_targets(_POPEST[str(path)], election)
+    return cvap(Path(inputs) / ACS[vintage], targets, mode=mode)
+
+
+def assemble(raw, house_csv=None, pop_mode=None):
     house_csv = house_csv or Path(raw) / HOUSE_CSV
     chosen, results = contest_table(raw)
-    population = {y:cvap(Path(raw) / ACS[y]) for y in YEARS}
+    population = {y:population_(raw, y, y, pop_mode) for y in YEARS}
     if house_csv and Path(house_csv).exists():
         house, tainted = house_results(house_csv, set(chosen))
         bad = tainted['2022'] | tainted['2026']
@@ -551,8 +568,8 @@ def survey_scores(fits, states, cells, minimum=50):
     return out
 
 
-def rows_2024(inputs, data, states):
-    population = cvap(Path(inputs) / ACS['2026'])
+def rows_2024(inputs, data, states, pop_mode=None):
+    population = population_(inputs, '2024', '2026', pop_mode)
     for g, fips in MERGED.items():population[g] = sum(population['0500000US' + f] for f in fips if '0500000US' + f in population)
     pres = {}
     with zipfile.ZipFile(Path(inputs) / 'npr-2024.zip') as archive:
@@ -603,9 +620,9 @@ def exit_test_2024(inputs, data, states, a22, e22, polls, bias22, steps=4000):
     return out
 
 
-def pseudo_2024(inputs, data, states, a22, e22, cells22, cells24, steps=4000):
+def pseudo_2024(inputs, data, states, a22, e22, cells22, cells24, steps=4000, pop_mode=None):
     """Estimate 2024 groups without 2024 surveys by three methods; score against CES 2024 and CPS 2024."""
-    population = cvap(Path(inputs) / ACS['2026'])
+    population = population_(inputs, '2024', '2026', pop_mode)
     for g, fips in MERGED.items():population[g] = sum(population['0500000US' + f] for f in fips if '0500000US' + f in population)
     pres = {}
     with zipfile.ZipFile(Path(inputs) / 'npr-2024.zip') as archive:
@@ -760,6 +777,35 @@ def tables(chosen, data, states, a22, b26, panel26, draws):
 
 
 
+
+def selection_metrics(official, holdout, pseudo):
+    race = float(np.mean([abs(official[k]['change']['statewide_model_change_pp'] - official[k]['change']['statewide_official_change_pp'])
+                          for k in ('NC|WHITE', 'NC|BLACK', 'NC|HISPANIC', 'LA|WHITE', 'LA|BLACK')]))
+    age = official['NC|age']
+    old = abs((age['2026']['model_pct']['65+'] - age['2022']['model_pct']['65+']) - (age['2026']['official_pct']['Age Over 66'] - age['2022']['official_pct']['Age Over 66']))
+    return dict(race_composition_change_error_pp=r6(race), age_65_change_error_pp=r6(old), county_holdout_turnout_mae_pp=holdout['2026']['turnout_mae_pp']['model'],
+                test_2024_turnout_change_mae_pp=pseudo['turnout_vs_cps2024']['stable_bias']['change_mae_pp'])
+
+
+def population_variant(inputs, mode):
+    """Refit and validate under another population treatment (no bootstrap)."""
+    chosen, data = assemble(inputs, pop_mode=mode); states = sorted({r['state'] for r in data['2022']})
+    cps = cps_terms(Path(inputs) / CPS_FILE, data['2022'], states)
+    cells22, cells24 = read_cells(Path(inputs) / CES_FILES['2022']), read_cells(Path(inputs) / CES_FILES['2024']); ces = ces_terms(cells22, states)
+    a22 = anchored_year(data['2022'], states, cps=cps, ces=ces); e22 = fit_year(data['2022'], states); e26 = fit_year(data['2026'], states)
+    b26 = stable_bias_year(data['2026'], states, a22, e22, e26)
+    metrics = selection_metrics(official_validation(inputs, data, {'2022':a22, '2026':b26}), county_holdout(data, states, cps, ces),
+                                pseudo_2024(inputs, data, states, a22, e22, cells22, cells24, pop_mode=mode))
+    return dict(metrics=metrics, decomposition={k:r6(v) for k, v in decompose(a22['N'], b26['N'], a22['T'], b26['T'], a22['S'], b26['S']).items()})
+
+
+def population_selection(results):
+    """Pre-set rule: lowest mean of each metric divided by the best variant's value."""
+    keys = list(next(iter(results.values()))['metrics']); best = {k:min(r['metrics'][k] for r in results.values()) for k in keys}
+    for r in results.values():r['score'] = r6(np.mean([r['metrics'][k] / best[k] for k in keys]))
+    return min(results, key=lambda m:results[m]['score'])
+
+
 def party_tables(point, draws, scope_rows, chosen):
     interval = lambda v:[r6(np.percentile(v, 5)), r6(np.percentile(v, 95))] if v else [None, None]
     base = {r['scope']:r for r in scope_rows}; rows = []
@@ -830,6 +876,16 @@ def build(inputs, output, workers=8, draws=DRAWS, validate=True):
                 note='Voters by party estimated from county registration alone vs official voters by party; registration-only estimates are not used',
                 states=party.registration_test({'2022':a22, '2026':b26, 'states':states}, data, party_ctx['counts'], party_ctx['priors'], party_ctx['cells'],
                                                turnout_cells, GROUPS, RACES))
+        if (inputs / POPEST_FILE).exists():
+            primary = dict(metrics=selection_metrics(validation['official_composition'], validation['county_holdout'], validation['pseudo_2026_test_on_2024']),
+                           decomposition={k:r6(v) for k, v in decompose(a22['N'], b26['N'], a22['T'], b26['T'], a22['S'], b26['S']).items()})
+            variants = {POPULATION_MODES[0]:primary, **{m:population_variant(inputs, m) for m in POPULATION_MODES[1:]}}
+            chosen_mode = population_selection(variants)
+            validation['population_treatment'] = dict(
+                note=('Who voted is sensitive to how population is dated. Variants: age = Census estimates set county totals by age band '
+                      '(ACS race mix kept); race_age = estimates set race x age totals; acs = ACS 5-year files alone. Pre-set rule: lowest mean of '
+                      'each metric divided by the best value; the primary run uses the first mode in POPULATION_MODES.'),
+                primary=POPULATION_MODES[0], selected_by_rule=chosen_mode, variants=variants)
         exit_zip = inputs / 'exit-sources' / 'nbc-exit-polls.zip'
         if exit_zip.exists():
             from scripts import switching_national_exit as exitpolls
@@ -840,6 +896,19 @@ def build(inputs, output, workers=8, draws=DRAWS, validate=True):
             validation['exit_polls']['composition_change_states_polled_both_years'] = exitpolls.composition_change(polls, {'2022':a22, '2026':b26}, states, INDEX)
             validation['exit_polls']['test_on_2024'] = exit_test_2024(inputs, data, states, a22, e22, polls, bias22)
             write_csv(output / 'exit-poll-comparison.csv', exitpolls.comparison_rows(polls, {'2022':a22, '2026':b26}, states, offices, INDEX))
+        vep = inputs / 'reference' / 'uf2026-state-vep.csv'
+        if vep.exists():
+            with open(vep, newline='') as stream:frame = {r['state']:float(r['vep']) for r in csv.DictReader(stream)}
+            unadjusted = cvap(inputs / ACS['2026']); adjusted = population_(inputs, '2026', '2026')
+            rows = []
+            for st in states:
+                g = '0400000US' + FIPS[st]
+                if st in frame and g in adjusted:rows.append((st, unadjusted[g].sum() / frame[st] - 1, adjusted[g].sum() / frame[st] - 1, frame[st]))
+            w = np.array([r[3] for r in rows])
+            validation['population_2026_vs_independent_vep'] = dict(
+                note='State citizen adults (model denominators) vs the UF 2026 voting-eligible population used in the 2026 participation release',
+                acs_only=dict(weighted_mean_abs_pct=r6(100 * np.average(np.abs([r[1] for r in rows]), weights=w)), total_ratio=r6(sum(unadjusted['0400000US' + FIPS[r[0]]].sum() for r in rows) / w.sum())),
+                with_population_estimates=dict(weighted_mean_abs_pct=r6(100 * np.average(np.abs([r[2] for r in rows]), weights=w)), total_ratio=r6(sum(adjusted['0400000US' + FIPS[r[0]]].sum() for r in rows) / w.sum())))
         reference = inputs / 'reference' / 'nc-model-01-summary.json'
         if party_point and 'NC' in party_point['states'] and reference.exists():
             nc = json.loads(reference.read_text())['statewide_decomposition']; layer = party_point['states']['NC']
@@ -855,11 +924,12 @@ def build(inputs, output, workers=8, draws=DRAWS, validate=True):
                       cross_office=[s for s in states if '/' in chosen[s]]),
         national=national, same_office=scope_rows[1], party_adjusted=party_rows[0] if party_rows else None, groups=[g for g in group_rows if g['scope'] == 'All 50 states and DC'],
         bootstrap=dict(draws=len(draws_out), resampling='counties within states; CES and CPS cells redrawn binomially'),
-        method=dict(groups='race (5) x age (4) x college degree (2) = 40', turnout='county voters / ACS citizen adults; CPS 2022 anchors',
+        method=dict(groups='race (5) x age (4) x college degree (2) = 40', turnout='county voters / citizen adults; CPS 2022 anchors',
+                    population='Census population estimates (Vintage 2025) rolled to each election date set county totals by age band; ACS 5-year race mix, citizenship and college degree',
                     calibration='both years: group effects fixed, unit effects and a per-state shift refitted so modeled results match official results',
                     choice='county two-party results; CES 2022 validated-voter anchors', year_2026='stable-bias: anchored 2022 effects plus the change '
                     'between unanchored 2022 and 2026 fits; county effects refitted to 2026 (chosen by the 2024 pseudo-test)'),
-        interpretation=dict(population_change='change in citizen adults by group (ACS 2018-22 vs 2020-24)',
+        interpretation=dict(population_change='change in citizen adults by group between election dates (Census population estimates by age, ACS race mix, citizenship and degree)',
                             differential_turnout='change in group turnout rates (who stayed home or showed up)',
                             vote_choice='change in each group\'s two-party Democratic share; includes switching, candidate effects, ticket-splitting '
                                         'and changes in which members of a group voted'),

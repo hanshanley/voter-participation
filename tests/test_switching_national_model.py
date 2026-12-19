@@ -72,3 +72,13 @@ def test_cps_shift_cancels_overreporting(tmp_path):
     rows = [dict(state='AA', voters=40.0, trials=100.0)]
     (s, mask, k, n), = model.cps_terms(path, rows, ['AA'])
     assert abs(k / n - 0.4) < 1e-9 and mask.sum() == len([g for g in model.GROUPS if g[0] == 'WHITE'])
+
+
+def test_population_estimates_roll_forward_with_capped_growth():
+    from scripts import switching_national_acs as acs
+    base = np.ones((5, 5)) * 100.0
+    popest = {'g':{4:base, 5:base * 1.02, 6:base * 1.04, 7:base * 1.04 * 1.10}}
+    t26 = acs.popest_targets(popest, '2026')['g']; t22 = acs.popest_targets(popest, '2022')['g']
+    years = acs.ELECTION_DATES['2026'] - acs.POPEST_YEARS[7]
+    assert np.allclose(t26, base * 1.04 * 1.10 * 1.05 ** years)          # 10% growth capped at 5% a year
+    assert np.allclose(t22, base * 1.02 ** (acs.ELECTION_DATES['2022'] - acs.POPEST_YEARS[4]))

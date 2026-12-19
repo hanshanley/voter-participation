@@ -82,7 +82,7 @@ def state_chart(rows, out):
     ax.legend(loc='lower right', frameon=False, fontsize=12)
     fig.text(0.02, 0.018, 'Blue bars: 5-95% bootstrap range for the turnout contribution. Same office both years: governor (36 states), US Senate (KY, LA, NC), '
              'US House (DC and 10 states).\n* Different offices: North Dakota (2022 Senate, 2026 House; its 2022 House race had no Democrat). Groups: race x age x college degree.\n'
-             'Source: NPR/AP and state county results; ACS 5-year; CES 2022 and CPS 2022 anchors. Ecological estimates; individual switching is not observed.',
+             'Source: NPR/AP and state county results; ACS 5-year and Census population estimates; CES and CPS 2022 anchors. Ecological estimates; individual switching is not observed.',
              fontsize=10.5, color=MUTED)
     save(fig, out, 'state-swing-composition-vs-choice')
     return [dict(state=r['scope'], composition_pp=round(c, 3), vote_choice_pp=round(v, 3), total_pp=round(t, 3)) for r, c, v, t in zip(rows, comp, choice, total)]
@@ -153,7 +153,7 @@ def county_map(raw, out):
     bar.outline.set_visible(False); bar.ax.tick_params(labelsize=11, length=0)
     bar.set_ticks([-limit, 0, limit], labels=[f'{-limit:.0f} toward R', '0', f'+{limit:.0f} toward D'])
     fig.text(0.02, 0.03, 'Grey: no comparable results (House districts without both parties). Alaska and Connecticut are modeled statewide. Colors capped at the '
-             '98th percentile.\nSource: NPR/AP and state county results; ACS 5-year; turnout by race x age x college degree anchored to CPS 2022. Ecological estimates.',
+             '98th percentile.\nSource: NPR/AP and state county results; ACS and Census population estimates; turnout by race x age x college degree anchored to CPS 2022.',
              fontsize=10.5, color=MUTED)
     save(fig, out, 'county-turnout-contribution-map')
     return shown
