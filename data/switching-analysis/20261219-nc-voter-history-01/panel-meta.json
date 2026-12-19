@@ -1,0 +1,29 @@
+{
+ "conflicts": {
+  "born_2005_or_later_with_2022_credit": 19
+ },
+ "duplicate_general_credits": {
+  "1": 126,
+  "2": 218,
+  "3": 60,
+  "4": 90,
+  "5": 12
+ },
+ "history_rows": 35000771,
+ "inputs": {
+  "ncvhis_Statewide.zip": "1f7e688088bad855136f017af6955fdbef840261727c34bafdaa1b3aead807a5",
+  "ncvoter_Statewide.zip": "8e448e2dcfefad0e518a92b36d669b37c94642b83ad21d9795a6a208b27ebcb2"
+ },
+ "matched_to_registration": 5151872,
+ "panel_people": 5154214,
+ "registration_rows": 8952275,
+ "voting_method_2026": {
+  "ABSENTEE BY MAIL": 108655,
+  "EARLY VOTING CURBSIDE": 110347,
+  "EARLY VOTING IN-PERSON": 2618599,
+  "ELECTION DAY CURBSIDE": 21795,
+  "ELECTION DAY IN-PERSON": 1345386,
+  "PROVISIONAL": 19568,
+  "TRANSFER": 18009
+ }
+}

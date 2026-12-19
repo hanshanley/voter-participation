@@ -1,0 +1,60 @@
+{
+ "bundled": {
+  "continuing-voters-party-2022-by-2026.csv": {
+   "bytes": 169,
+   "sha256": "e4ed8605d2f42f6ed092edae24940846ad4cfdd10c4b0f6c664b4800686b4a35"
+  },
+  "decomposition.json": {
+   "bytes": 4792,
+   "sha256": "c17fdfcbed378ddcf6bbb374456cb1ead3388b1743ae63ce8a6ff2e30c2d7aef"
+  },
+  "national05/group-turnout-and-vote.csv": {
+   "bytes": 81445,
+   "sha256": "93da94f6efd24160010e8bbfac7ffab3707a00b24603963626d453a2a93585ef"
+  },
+  "national05/party-composition.csv": {
+   "bytes": 1077,
+   "sha256": "b5dbb3802f3758f284956fcb1b89b833deba3ca06a2d72d278174a789d1baec6"
+  },
+  "panel-meta.json": {
+   "bytes": 731,
+   "sha256": "0696748be3ddf5146ca8e57732ba099060ccb7057b87ecc065bc76d1a2c1a62c"
+  },
+  "transitions-by-county-party.csv": {
+   "bytes": 37818,
+   "sha256": "eae5aee0a10878aaebc39827910c1fccd7e931f19f1e8bee5790a4c9051a38db"
+  },
+  "transitions-by-party-gender.csv": {
+   "bytes": 988,
+   "sha256": "d7d207b04c450a966c1d03898596b47d0e3798477560d1bd98aa592afddc6ce3"
+  },
+  "transitions-by-party-race-age.csv": {
+   "bytes": 11720,
+   "sha256": "47cb645ae366c0ab9a4ba79c35e06b0212f86b4f4414db4cca7413f9f5559bad"
+  },
+  "transitions-statewide.csv": {
+   "bytes": 6737,
+   "sha256": "9c001a49262b980ffd8597f850baf38a4bc9b1bd317ffba51d2472baa9fb4839"
+  }
+ },
+ "national05_release": "https://github.com/hanshanley/voter-participation/releases/download/switching-analysis-20261217-national-05/complete-analysis.zip",
+ "ncsbe_originals_not_redistributed": {
+  "ncvhis_Statewide.zip": {
+   "bytes": 345455246,
+   "last_modified": "December 14, 2026",
+   "sha256": "1f7e688088bad855136f017af6955fdbef840261727c34bafdaa1b3aead807a5",
+   "url": "https://s3.amazonaws.com/dl.ncsbe.gov/data/ncvhis_Statewide.zip"
+  },
+  "ncvoter_Statewide.zip": {
+   "bytes": 513381968,
+   "sha256": "8e448e2dcfefad0e518a92b36d669b37c94642b83ad21d9795a6a208b27ebcb2",
+   "url": "https://s3.amazonaws.com/dl.ncsbe.gov/data/ncvoter_Statewide.zip"
+  }
+ },
+ "panel_meta": {
+  "history_rows": 35000771,
+  "matched_to_registration": 5151872,
+  "panel_people": 5154214,
+  "registration_rows": 8952275
+ }
+}

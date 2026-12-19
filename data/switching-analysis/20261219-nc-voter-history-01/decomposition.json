@@ -1,0 +1,225 @@
+{
+ "counts": {
+  "continuing": 2877938,
+  "dropoff": 911855,
+  "new_age": 97984,
+  "new_other": 230312,
+  "returning": 1036125,
+  "voters_2022": 3789793,
+  "voters_2026": 4242359
+ },
+ "national05_race_share_pct": {
+  "2022": {
+   "ASIAN": 1.423851,
+   "BLACK": 18.420262,
+   "HISPANIC": 3.152176,
+   "OTHER": 1.917401,
+   "WHITE": 75.08631
+  },
+  "2026": {
+   "ASIAN": 1.809491,
+   "BLACK": 21.926806,
+   "HISPANIC": 4.341014,
+   "OTHER": 2.535967,
+   "WHITE": 69.386722
+  }
+ },
+ "official_swing_pp": 23.441614,
+ "party_race_variant": {
+  "dem_two_party_pct": {
+   "2022/DEM/ASIAN": 97.894,
+   "2022/DEM/BLACK": 92.666,
+   "2022/DEM/HISPANIC": 82.266,
+   "2022/DEM/OTHER": 76.843,
+   "2022/DEM/WHITE": 91.333,
+   "2022/OTHER/ASIAN": 81.866,
+   "2022/OTHER/BLACK": 55.105,
+   "2022/OTHER/HISPANIC": 31.064,
+   "2022/OTHER/OTHER": 24.376,
+   "2022/OTHER/WHITE": 50.583,
+   "2022/REP/ASIAN": 10.054,
+   "2022/REP/BLACK": 2.95,
+   "2022/REP/HISPANIC": 1.104,
+   "2022/REP/OTHER": 0.792,
+   "2022/REP/WHITE": 2.472,
+   "2026/DEM/ASIAN": 99.729,
+   "2026/DEM/BLACK": 96.257,
+   "2026/DEM/HISPANIC": 92.99,
+   "2026/DEM/OTHER": 84.693,
+   "2026/DEM/WHITE": 96.728,
+   "2026/OTHER/ASIAN": 96.775,
+   "2026/OTHER/BLACK": 67.671,
+   "2026/OTHER/HISPANIC": 51.92,
+   "2026/OTHER/OTHER": 31.052,
+   "2026/OTHER/WHITE": 70.643,
+   "2026/REP/ASIAN": 41.544,
+   "2026/REP/BLACK": 4.723,
+   "2026/REP/HISPANIC": 2.494,
+   "2026/REP/OTHER": 1.055,
+   "2026/REP/WHITE": 5.391
+  },
+  "dropoff_pp": 2.6633,
+  "entry_pp": 4.5389,
+  "reregistration_pp": -1.5736,
+  "vote_choice_residual_pp": 17.813,
+  "who_voted_pp": 7.2022,
+  "who_voted_share_pct": 30.72
+ },
+ "party_share_pct": {
+  "2022_electorate": {
+   "DEM": 33.9162,
+   "OTHER": 31.6563,
+   "REP": 34.4275
+  },
+  "2026_electorate": {
+   "DEM": 34.4903,
+   "OTHER": 36.2726,
+   "REP": 29.2371
+  },
+  "continuing_2022_party": {
+   "DEM": 35.5504,
+   "OTHER": 31.4137,
+   "REP": 33.0359
+  },
+  "continuing_2026_party": {
+   "DEM": 33.3413,
+   "OTHER": 33.5758,
+   "REP": 33.083
+  },
+  "dropoff": {
+   "DEM": 28.7586,
+   "OTHER": 32.4219,
+   "REP": 38.8194
+  },
+  "entrants": {
+   "DEM": 36.914,
+   "OTHER": 41.9609,
+   "REP": 21.1251
+  }
+ },
+ "party_variants": {
+  "2022_choice": {
+   "check_total_pp": 5.46946,
+   "dropoff_by_registration_status_pp": {
+    "A": 2.8453,
+    "I": -0.1056,
+    "NOT_IN_REGISTRATION_FILE": -0.0037,
+    "R": -0.0078
+   },
+   "dropoff_pp": 2.7282,
+   "entry_by_type_pp": {
+    "NEW_AGE": 0.4505,
+    "NEW_OTHER": 0.8085,
+    "RETURNING": 3.4105
+   },
+   "entry_pp": 4.6695,
+   "margin_by_party": {
+    "DEM": 86.1753,
+    "OTHER": 0.9286,
+    "REP": -95.0185
+   },
+   "reregistration_pp": -1.9283,
+   "vote_choice_residual_pp": 17.9722,
+   "who_voted_pp": 7.3978,
+   "who_voted_share_pct": 31.56
+  },
+  "2026_choice": {
+   "check_total_pp": 6.88623,
+   "dropoff_by_registration_status_pp": {
+    "A": 2.7611,
+    "I": -0.1399,
+    "NOT_IN_REGISTRATION_FILE": -0.0041,
+    "R": 0.0663
+   },
+   "dropoff_pp": 2.6834,
+   "entry_by_type_pp": {
+    "NEW_AGE": 0.5766,
+    "NEW_OTHER": 0.9758,
+    "RETURNING": 3.9593
+   },
+   "entry_pp": 5.5117,
+   "margin_by_party": {
+    "DEM": 94.1773,
+    "OTHER": 37.6222,
+    "REP": -88.7943
+   },
+   "reregistration_pp": -1.3088,
+   "vote_choice_residual_pp": 16.5554,
+   "who_voted_pp": 8.195,
+   "who_voted_share_pct": 34.96
+  },
+  "mean_of_2022_and_2026": {
+   "check_total_pp": 6.177845,
+   "dropoff_by_registration_status_pp": {
+    "A": 2.8032,
+    "I": -0.1227,
+    "NOT_IN_REGISTRATION_FILE": -0.0039,
+    "R": 0.0293
+   },
+   "dropoff_pp": 2.7058,
+   "entry_by_type_pp": {
+    "NEW_AGE": 0.5135,
+    "NEW_OTHER": 0.8922,
+    "RETURNING": 3.6849
+   },
+   "entry_pp": 5.0906,
+   "margin_by_party": {
+    "DEM": 90.1763,
+    "OTHER": 19.2754,
+    "REP": -91.9064
+   },
+   "reregistration_pp": -1.6186,
+   "vote_choice_residual_pp": 17.2638,
+   "who_voted_pp": 7.7964,
+   "who_voted_share_pct": 33.26
+  }
+ },
+ "race_share_pct": {
+  "2022": {
+   "ASIAN": 1.2448,
+   "BLACK": 17.4701,
+   "HISPANIC": 1.9517,
+   "OTHER": 2.0625,
+   "WHITE": 77.2709
+  },
+  "2026": {
+   "ASIAN": 1.7952,
+   "BLACK": 20.5637,
+   "HISPANIC": 3.937,
+   "OTHER": 2.4878,
+   "WHITE": 71.2163
+  }
+ },
+ "race_variants": {
+  "2022_choice": {
+   "composition_pp": 3.3793,
+   "margin_by_race": {
+    "ASIAN": 48.0367,
+    "BLACK": 67.6873,
+    "HISPANIC": -8.1986,
+    "OTHER": -20.9112,
+    "WHITE": -21.0191
+   }
+  },
+  "2026_choice": {
+   "composition_pp": 3.2598,
+   "margin_by_race": {
+    "ASIAN": 78.6256,
+    "BLACK": 77.5052,
+    "HISPANIC": 26.7936,
+    "OTHER": -8.4919,
+    "WHITE": 1.0987
+   }
+  },
+  "mean_of_2022_and_2026": {
+   "composition_pp": 3.3195,
+   "margin_by_race": {
+    "ASIAN": 63.3312,
+    "BLACK": 72.5963,
+    "HISPANIC": 9.2975,
+    "OTHER": -14.7015,
+    "WHITE": -9.9602
+   }
+  }
+ }
+}

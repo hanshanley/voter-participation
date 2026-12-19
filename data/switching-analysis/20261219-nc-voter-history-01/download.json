@@ -1,0 +1,47 @@
+{
+ "README.txt": {
+  "bytes": 6032,
+  "sha256": "29b3ad2adfbeb42f7cbf63d7b58cd7a006d73c535d6ed79a4be7aecb4017e661"
+ },
+ "complete-analysis.zip": {
+  "bytes": 61420,
+  "sha256": "b4e5e734c0ebd6537aac137c6d195525d44a7f9fd0ee38fb9e752d0b71a8e36b",
+  "url": "https://github.com/hanshanley/voter-participation/releases/download/switching-analysis-20261219-nc-voter-history-01/complete-analysis.zip"
+ },
+ "continuing-voters-party-2022-by-2026.csv": {
+  "bytes": 169,
+  "sha256": "e4ed8605d2f42f6ed092edae24940846ad4cfdd10c4b0f6c664b4800686b4a35"
+ },
+ "decomposition.json": {
+  "bytes": 4792,
+  "sha256": "c17fdfcbed378ddcf6bbb374456cb1ead3388b1743ae63ce8a6ff2e30c2d7aef"
+ },
+ "input-pins.json": {
+  "bytes": 2094,
+  "sha256": "7d32e08196635afdffa141a434e3801bcc8a12c0f789c779a752ff74aec26488"
+ },
+ "panel-meta.json": {
+  "bytes": 731,
+  "sha256": "0696748be3ddf5146ca8e57732ba099060ccb7057b87ecc065bc76d1a2c1a62c"
+ },
+ "reproduce.py": {
+  "bytes": 1406,
+  "sha256": "81d913a01802e7934076c88d88f86a4506223e01f1ac18d76b079b7cfddb8bef"
+ },
+ "transitions-by-county-party.csv": {
+  "bytes": 37818,
+  "sha256": "eae5aee0a10878aaebc39827910c1fccd7e931f19f1e8bee5790a4c9051a38db"
+ },
+ "transitions-by-party-gender.csv": {
+  "bytes": 988,
+  "sha256": "d7d207b04c450a966c1d03898596b47d0e3798477560d1bd98aa592afddc6ce3"
+ },
+ "transitions-by-party-race-age.csv": {
+  "bytes": 11720,
+  "sha256": "47cb645ae366c0ab9a4ba79c35e06b0212f86b4f4414db4cca7413f9f5559bad"
+ },
+ "transitions-statewide.csv": {
+  "bytes": 6737,
+  "sha256": "9c001a49262b980ffd8597f850baf38a4bc9b1bd317ffba51d2472baa9fb4839"
+ }
+}
