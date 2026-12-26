@@ -136,7 +136,7 @@ class GitPublisher:
                         body = response.read(expected["bytes"] + 1)
                     break
                 except urllib.error.HTTPError as error:
-                    if error.code != 429 or retries == 2:
+                    if error.code not in {429, 500, 502, 503, 504} or retries == 2:
                         raise
                     headers = error.headers or {}
                     retry_after = headers.get("Retry-After")

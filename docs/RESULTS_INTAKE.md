@@ -482,6 +482,11 @@ the complete analysis ZIP, the rolling model seed, and exact predecessor binding
 If the publisher stops before either a source checkpoint or a runtime stage is
 durable, the unfinished work may need to run again.
 
+Anonymous verification of immutable GitHub files retries HTTP 429, 500, 502,
+503 and 504 responses, sharing at most two retries and five minutes of backoff
+across the batch. Only the unavailable file is requested again; byte-count and
+checksum failures still stop activation immediately.
+
 The separate website health workflow checks scheduled successes and source-to-site
 lag. It opens or updates one issue for repeated failures, a missed three-hour
 success window, a runtime/catalog mismatch, or a revision not active after two
