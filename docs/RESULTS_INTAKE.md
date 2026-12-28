@@ -483,9 +483,12 @@ If the publisher stops before either a source checkpoint or a runtime stage is
 durable, the unfinished work may need to run again.
 
 Anonymous verification of immutable GitHub files retries HTTP 429, 500, 502,
-503 and 504 responses, sharing at most two retries and five minutes of backoff
-across the batch. Only the unavailable file is requested again; byte-count and
-checksum failures still stop activation immediately.
+503 and 504 responses, dropped connections and timeouts. Waits grow from 30
+seconds to at most three minutes (or honor a longer `Retry-After`), sharing at
+most six retries and ten minutes of backoff across the batch, because
+`raw.githubusercontent.com` can refuse connections (`503 Backend.max_conn
+reached`) for several minutes. Only the unavailable file is requested again;
+byte-count and checksum failures still stop activation immediately.
 
 The separate website health workflow checks scheduled successes and source-to-site
 lag. It opens or updates one issue for repeated failures, a missed three-hour

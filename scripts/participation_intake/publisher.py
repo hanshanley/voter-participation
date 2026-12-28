@@ -1,6 +1,7 @@
 """Hash-addressed data publication; never touches a website worktree or build."""
 
 from email.utils import parsedate_to_datetime
+import http.client
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -14,6 +15,13 @@ from .contract import IntakeError, encoded, pin, digest
 
 
 CATALOG_CONTRACT = "participation.dataset_catalog.v1"
+TRANSIENT_HTTP = {429, 500, 502, 503, 504}
+VERIFY_RETRIES = 6
+VERIFY_WAIT_SECONDS = 600
+
+
+def backoff(retries):
+    return min(30 * 2**retries, 180)
 
 
 def validate_dataset(root):
@@ -126,7 +134,8 @@ class GitPublisher:
     def verify_files(self, commit, files):
         base = f"https://raw.githubusercontent.com/{self.github_repository}/{commit}/"
         verified = []
-        # Share the retry budget across the whole batch, not per file.
+        # Share the retry budget across the whole batch, not per file. GitHub's raw
+        # file service can refuse connections (503 Backend.max_conn) for minutes.
         retries = 0
         waited = 0
         for name, expected in sorted(files.items()):
@@ -136,7 +145,7 @@ class GitPublisher:
                         body = response.read(expected["bytes"] + 1)
                     break
                 except urllib.error.HTTPError as error:
-                    if error.code not in {429, 500, 502, 503, 504} or retries == 2:
+                    if error.code not in TRANSIENT_HTTP or retries == VERIFY_RETRIES:
                         raise
                     headers = error.headers or {}
                     retry_after = headers.get("Retry-After")
@@ -149,13 +158,17 @@ class GitPublisher:
                             delay = max(delay, int(headers["X-RateLimit-Reset"]) - time.time())
                     except (ValueError, TypeError, OverflowError, KeyError):
                         raise error from None
-                    delay = max(60 * 2**retries, delay)
-                    if waited + delay > 300:
+                    delay = max(backoff(retries), delay)
+                    if waited + delay > VERIFY_WAIT_SECONDS:
                         raise
-                    retries += 1
-                    waited += delay
                     error.close()
-                    time.sleep(delay)
+                except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
+                    delay = backoff(retries)
+                    if retries == VERIFY_RETRIES or waited + delay > VERIFY_WAIT_SECONDS:
+                        raise
+                retries += 1
+                waited += delay
+                time.sleep(delay)
             if pin(body) != expected:
                 raise IntakeError("publication_integrity", "Anonymous immutable data verification failed: " + name)
             verified.append(name)

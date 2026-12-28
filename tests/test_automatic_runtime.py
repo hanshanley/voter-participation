@@ -33,13 +33,14 @@ def test_anonymous_verification_retries_only_unavailable_file(monkeypatch, tmp_p
 
 
 @pytest.mark.parametrize("code,headers,delays", [
-    (429, {}, [60, 120]),
-    (500, {}, [60, 120]),
-    (502, {}, [60, 120]),
-    (503, {}, [60, 120]),
-    (504, {}, [60, 120]),
-    (429, {"Retry-After": "301"}, []),
-    (503, {"Retry-After": "301"}, []),
+    (429, {}, [30, 60, 120, 180, 180]),
+    (500, {}, [30, 60, 120, 180, 180]),
+    (502, {}, [30, 60, 120, 180, 180]),
+    (503, {}, [30, 60, 120, 180, 180]),
+    (504, {}, [30, 60, 120, 180, 180]),
+    (503, {"Retry-After": "301"}, [301]),
+    (429, {"Retry-After": "601"}, []),
+    (503, {"Retry-After": "601"}, []),
     (503, {"Retry-After": "invalid"}, []),
     (429, {"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "2000"}, []),
     (403, {}, []),
@@ -68,17 +69,51 @@ def test_anonymous_verification_shares_retry_budget_across_files(monkeypatch, tm
         seen.append(name)
         if seen.count(name) == 1:
             raise publisher.urllib.error.HTTPError(
-                url, {"a": 429, "b": 503, "c": 502}[name], "unavailable", {}, None)
+                url, {"a": 429, "b": 503, "c": 502, "d": 500, "e": 504, "f": 503}[name],
+                "unavailable", {}, None)
         return io.BytesIO(b"public")
 
     monkeypatch.setattr(publisher.urllib.request, "urlopen", open_file)
     monkeypatch.setattr(publisher.time, "sleep", sleeps.append)
     with pytest.raises(publisher.urllib.error.HTTPError) as error:
         publisher.GitPublisher(tmp_path).verify_files(
-            "commit", dict.fromkeys(("a", "b", "c"), pin(b"public")))
-    assert error.value.code == 502
-    assert seen == ["a", "a", "b", "b", "c"]
-    assert sleeps == [60, 120]
+            "commit", dict.fromkeys("abcdef", pin(b"public")))
+    assert error.value.code == 503
+    assert seen == ["a", "a", "b", "b", "c", "c", "d", "d", "e", "e", "f"]
+    assert sleeps == [30, 60, 120, 180, 180]
+
+
+def test_anonymous_verification_outlasts_minutes_of_raw_connection_limits(monkeypatch, tmp_path):
+    seen, sleeps = [], []
+
+    def open_file(url, *, timeout):
+        seen.append(url)
+        if len(seen) <= 4:
+            raise publisher.urllib.error.HTTPError(url, 503, "Backend.max_conn reached", {}, None)
+        return io.BytesIO(b"public")
+
+    monkeypatch.setattr(publisher.urllib.request, "urlopen", open_file)
+    monkeypatch.setattr(publisher.time, "sleep", sleeps.append)
+    assert publisher.GitPublisher(tmp_path).verify_files("commit", {"a": pin(b"public")}) == ["a"]
+    assert sleeps == [30, 60, 120, 180]
+
+
+@pytest.mark.parametrize("failure", [
+    publisher.urllib.error.URLError(ConnectionResetError("reset")),
+    TimeoutError("timed out"),
+    publisher.http.client.RemoteDisconnected("closed"),
+])
+def test_anonymous_verification_retries_dropped_connections(monkeypatch, tmp_path, failure):
+    sleeps = []
+
+    def reject(url, *, timeout):
+        raise failure
+
+    monkeypatch.setattr(publisher.urllib.request, "urlopen", reject)
+    monkeypatch.setattr(publisher.time, "sleep", sleeps.append)
+    with pytest.raises(type(failure)):
+        publisher.GitPublisher(tmp_path).verify_files("commit", {"a": pin(b"public")})
+    assert sleeps == [30, 60, 120, 180, 180]
 
 
 def test_anonymous_verification_rejects_changed_bytes_after_retry(monkeypatch, tmp_path):
@@ -95,7 +130,7 @@ def test_anonymous_verification_rejects_changed_bytes_after_retry(monkeypatch, t
     with pytest.raises(publisher.IntakeError, match="Anonymous immutable data verification failed"):
         publisher.GitPublisher(tmp_path).verify_files("commit", {"a": pin(b"public")})
     assert len(seen) == 2
-    assert sleeps == [60]
+    assert sleeps == [30]
 
 
 def test_current_only_updates_matching_fresh_native_measure_and_preserves_every_other_frame():
