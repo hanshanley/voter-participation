@@ -1,3 +1,8 @@
+import gzip
+import json
+from unittest.mock import Mock
+from urllib.error import HTTPError
+
 import pytest
 
 from scripts import new_mexico_precinct_reference_audit as audit
@@ -51,6 +56,42 @@ def test_reference_inventory_fails_closed(tmp_path):
 def test_symbolic_checkpoint_pointer_is_rejected_without_fetch():
     with pytest.raises(ValueError, match="commit-pinned"):
         audit.accepted_entries("https://raw.githubusercontent.com/hanshanley/voter-participation/results-data/latest.json")
+
+
+POINTER = "https://raw.githubusercontent.com/hanshanley/voter-participation/" + "a" * 40 + "/latest.json"
+
+
+def test_rate_limited_checkpoint_retries_only_the_failed_read(monkeypatch):
+    from scripts import automatic_runtime as runtime
+
+    name = "granular-source-queries.json.gz"
+    body = gzip.compress(json.dumps({key: {} for key in audit.history.FEEDS}).encode())
+    pointer = {"base_url": "pinned/", "version": "v", "files": {name: runtime.pin(body)}}
+    resolve = Mock(side_effect=[HTTPError(POINTER, 429, "Busy", {}, None), pointer])
+    fetch = Mock(side_effect=[HTTPError(name, 429, "Busy", {"Retry-After": "12"}, None), body])
+    sleeps = []
+    monkeypatch.setattr(runtime, "results_pointer", resolve)
+    monkeypatch.setattr(runtime, "fetch", fetch)
+    monkeypatch.setattr(audit.time, "sleep", sleeps.append)
+    entries, version = audit.accepted_entries(POINTER)
+    assert version == "v" and set(entries) == set(audit.history.FEEDS)
+    assert sleeps == [60, 12]
+    assert [call.args for call in resolve.call_args_list] == [(POINTER,)] * 2
+    assert [call.args for call in fetch.call_args_list] == [("pinned/" + name, runtime.pin(body))] * 2
+
+
+@pytest.mark.parametrize("code,headers,expected", [
+    (429, {}, [60, 120]), (429, {"Retry-After": "181"}, []), (403, {}, []),
+])
+def test_checkpoint_stops_on_persistent_or_permanent_error(monkeypatch, code, headers, expected):
+    from scripts import automatic_runtime as runtime
+
+    sleeps = []
+    monkeypatch.setattr(audit.time, "sleep", sleeps.append)
+    monkeypatch.setattr(runtime, "results_pointer", Mock(side_effect=HTTPError(POINTER, code, "Busy", headers, None)))
+    with pytest.raises(HTTPError):
+        audit.accepted_entries(POINTER)
+    assert sleeps == expected
 
 
 def test_replay_preserves_source_status_but_not_polling_metadata():

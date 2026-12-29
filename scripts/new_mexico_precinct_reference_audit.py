@@ -6,6 +6,9 @@ import hashlib
 import io
 import json
 import re
+import sys
+import time
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -220,17 +223,36 @@ def build(entries, references):
 
 
 def accepted_entries(pointer_url):
+    from scripts.automatic_health import retry_delay
     from scripts.automatic_runtime import fetch, results_pointer, uncompressed
 
     if not re.fullmatch(r"https://raw\.githubusercontent\.com/hanshanley/voter-participation/"
                         r"[a-f0-9]{40}/latest\.json", pointer_url):
         raise ValueError("Use the exact commit-pinned accepted results pointer")
-    pointer = results_pointer(pointer_url)
+    # Share two retries across both reads within the ten-minute audit job.
+    retries = waited = 0
+
+    def read_checkpoint(reader, url, *args, **kwargs):
+        nonlocal retries, waited
+        while True:
+            try:
+                return reader(url, *args, **kwargs)
+            except urllib.error.HTTPError as error:
+                delay = retry_delay(error, retries)
+                if delay is None or retries >= 2 or waited + delay > 180:
+                    raise
+                error.close()
+                print(f"GitHub rate limited {url}. Retrying in {delay:.0f}s.", file=sys.stderr)
+                retries += 1
+                waited += delay
+                time.sleep(delay)
+
+    pointer = read_checkpoint(results_pointer, pointer_url)
     name = "granular-source-queries.json.gz"
     pin = pointer["files"].get(name)
     if not isinstance(pin, dict) or set(pin) != {"bytes", "sha256"}:
         raise ValueError("Accepted checkpoint lacks the granular query pin")
-    body = fetch(pointer["base_url"] + name, pin, maximum=80_000_000)
+    body = read_checkpoint(fetch, pointer["base_url"] + name, pin, maximum=80_000_000)
     entries = json.loads(uncompressed(body))
     return {key: entries[key] for key in history.FEEDS if key in entries}, pointer["version"]
 
